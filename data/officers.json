@@ -1,0 +1,1738 @@
+[
+  {
+    "id": "0x00",
+    "addr": "$A7F0",
+    "stats_hex": "0a0a003b420100000101010101010101002425ff",
+    "term": "0xFF",
+    "en": "Pirate Force",
+    "vi": "Hải Tặc"
+  },
+  {
+    "id": "0x01",
+    "addr": "$A7F0",
+    "stats_hex": "0a0a003b420100000101010101010101002425ff",
+    "term": "0xFF",
+    "en": "Pirate Force",
+    "vi": "Hải Tặc"
+  },
+  {
+    "id": "0x02",
+    "addr": "$A811",
+    "stats_hex": "0a0a003c420100000101010101010101002325ff",
+    "term": "0xFF",
+    "en": "Brigand Force",
+    "vi": "Sơn Tặc"
+  },
+  {
+    "id": "0x03",
+    "addr": "$A833",
+    "stats_hex": "0a0a003b810100000101010101010101803025ff",
+    "term": "0xFF",
+    "en": "Bandit Force",
+    "vi": "Thảo Khấu"
+  },
+  {
+    "id": "0x04",
+    "addr": "$A854",
+    "stats_hex": "14140046420200000101010101010101803dcfff",
+    "term": "0xFF",
+    "en": "Rebel Force",
+    "vi": "Loạn Quân"
+  },
+  {
+    "id": "0x05",
+    "addr": "$A874",
+    "stats_hex": "8c14012180001b1b025bb4afb6b1f8f942373cff",
+    "term": "0xFF",
+    "en": "Zhou Chao",
+    "vi": "Chu Triều"
+  },
+  {
+    "id": "0x06",
+    "addr": "$A874",
+    "stats_hex": "8c14012180001b1b025bb4afb6b1f8f942373cff",
+    "term": "0xFF",
+    "en": "Zhou Chao",
+    "vi": "Chu Triều"
+  },
+  {
+    "id": "0x07",
+    "addr": "$A874",
+    "stats_hex": "8c14012180001b1b025bb4afb6b1f8f942373cff",
+    "term": "0xFF",
+    "en": "Zhou Chao",
+    "vi": "Chu Triều"
+  },
+  {
+    "id": "0x08",
+    "addr": "$A874",
+    "stats_hex": "8c14012180001b1b025bb4afb6b1f8f942373cff",
+    "term": "0xFF",
+    "en": "Zhou Chao",
+    "vi": "Chu Triều"
+  },
+  {
+    "id": "0x09",
+    "addr": "$A892",
+    "stats_hex": "6e28012280001b1b0437aeafb0b1b2b3036c72ff",
+    "term": "0xFF",
+    "en": "Wang Gui",
+    "vi": "Vương Quĩ"
+  },
+  {
+    "id": "0x0A",
+    "addr": "$A8AF",
+    "stats_hex": "5064013f40000303072cd8cddacfdcd104735cff",
+    "term": "0xFF",
+    "en": "Song Ren",
+    "vi": "Tống Nhân"
+  },
+  {
+    "id": "0x0B",
+    "addr": "$A8CC",
+    "stats_hex": "3c280128c0000202031ebabbecb7b2bf037374ff",
+    "term": "0xFF",
+    "en": "Song Yong",
+    "vi": "Tống Dũng"
+  },
+  {
+    "id": "0x0C",
+    "addr": "$A8EA",
+    "stats_hex": "5d88010d45031b1b0742fafbfcfdfeff090f11ff",
+    "term": "0xFF",
+    "en": "Zhang Jao",
+    "vi": "Trương Giác"
+  },
+  {
+    "id": "0x0D",
+    "addr": "$A908",
+    "stats_hex": "44900140050318180728cccdcee1e2e3030f12ff",
+    "term": "0xFF",
+    "en": "Zhang Bao",
+    "vi": "Trương Bảo"
+  },
+  {
+    "id": "0x0E",
+    "addr": "$A926",
+    "stats_hex": "6622014304031515044eb4b5b0edc4b3050f13ff",
+    "term": "0xFF",
+    "en": "Zhang Liang",
+    "vi": "Trương Lương"
+  },
+  {
+    "id": "0x0F",
+    "addr": "$A946",
+    "stats_hex": "4c22014484020d0d045ac0c1c8c9b8b3063d3e3f",
+    "term": "0xFF",
+    "en": "Ma Yuan Yi",
+    "vi": "Mã Nguyên Nghĩa"
+  },
+  {
+    "id": "0x10",
+    "addr": "$A965",
+    "stats_hex": "5544010c84010f0f0432b4b5b0edc4b307757677",
+    "term": "0xFF",
+    "en": "Cheng Yuan Zhi",
+    "vi": "Trình Viễn Chí"
+  },
+  {
+    "id": "0x11",
+    "addr": "$A988",
+    "stats_hex": "632d0225440418180442babbc2c9c4b3086f44ff",
+    "term": "0xFF",
+    "en": "Li Su",
+    "vi": "Lý Túc"
+  },
+  {
+    "id": "0x12",
+    "addr": "$A9A2",
+    "stats_hex": "80480243c4041f1f055ac6c7f2c9c4b3025478ff",
+    "term": "0xFF",
+    "en": "Guo Ji",
+    "vi": "Quách Tị"
+  },
+  {
+    "id": "0x13",
+    "addr": "$A9BD",
+    "stats_hex": "7848022504041e1e0543eaebb0c3c4b3046f79ff",
+    "term": "0xFF",
+    "en": "Li Jue",
+    "vi": "Lý Thôi"
+  },
+  {
+    "id": "0x14",
+    "addr": "$A9D8",
+    "stats_hex": "a224022304042020017ef0f1f2f3f4f5016567ff",
+    "term": "0xFF",
+    "en": "Hua Xiong",
+    "vi": "Hoa Hùng"
+  },
+  {
+    "id": "0x15",
+    "addr": "$A9F6",
+    "stats_hex": "9924022984041e1e016eb4b5ecb1cacb047a7bff",
+    "term": "0xFF",
+    "en": "Fen Chou",
+    "vi": "Phàn Trù"
+  },
+  {
+    "id": "0x16",
+    "addr": "$AA13",
+    "stats_hex": "5a2d0229c4041818043cf0f1bcc3c4c5057c7dff",
+    "term": "0xFF",
+    "en": "Hu Zhen",
+    "vi": "Hồ Chẩn"
+  },
+  {
+    "id": "0x17",
+    "addr": "$AA2F",
+    "stats_hex": "12c8024284041c1c0a64d2d9d4dbd6dd046f6eff",
+    "term": "0xFF",
+    "en": "Li Ru",
+    "vi": "Lý Nho"
+  },
+  {
+    "id": "0x18",
+    "addr": "$AA49",
+    "stats_hex": "75b4024544041d1d0964dedfdadbe2e3456d31ff",
+    "term": "0xFF",
+    "en": "Cai Yong",
+    "vi": "Sái Ung"
+  },
+  {
+    "id": "0x19",
+    "addr": "$AA66",
+    "stats_hex": "9324022684041c1c0161eaebc8b1b2cb060f14ff",
+    "term": "0xFF",
+    "en": "Zhang Ji",
+    "vi": "Trương Tế"
+  },
+  {
+    "id": "0x1A",
+    "addr": "$AA83",
+    "stats_hex": "12dc024744041f1f0ab4dedfe0e1e8e9062851ff",
+    "term": "0xFF",
+    "en": "Jia Xu",
+    "vi": "Giả Hủ"
+  },
+  {
+    "id": "0x1B",
+    "addr": "$AA9E",
+    "stats_hex": "8e98034386062f2f0a7f3c3d3e3f4041093435ff",
+    "term": "0xFF",
+    "en": "Yuan Shu",
+    "vi": "Viên Thuật"
+  },
+  {
+    "id": "0x1C",
+    "addr": "$AABB",
+    "stats_hex": "b71c032485052929015baeafb0edeeef070f17ff",
+    "term": "0xFF",
+    "en": "Zhang Xun",
+    "vi": "Trương Huân"
+  },
+  {
+    "id": "0x1D",
+    "addr": "$AAD9",
+    "stats_hex": "c02f0343450527270178c0c1c8edb2c5088a8bff",
+    "term": "0xFF",
+    "en": "Ji Ling",
+    "vi": "Kỉ Linh"
+  },
+  {
+    "id": "0x1E",
+    "addr": "$AAF5",
+    "stats_hex": "8e4c0328050528280678c0c1ecedb2b3028c8dff",
+    "term": "0xFF",
+    "en": "Lei Bo",
+    "vi": "Lôi Bạc"
+  },
+  {
+    "id": "0x1F",
+    "addr": "$AB10",
+    "stats_hex": "552f031ac5052424043ff0f1b0c3cac504878aff",
+    "term": "0xFF",
+    "en": "Chen Ji",
+    "vi": "Trần Kỉ"
+  },
+  {
+    "id": "0x20",
+    "addr": "$AB2C",
+    "stats_hex": "554c0318c50528280543b4afb6c3c4b904138aff",
+    "term": "0xFF",
+    "en": "Liang Ji",
+    "vi": "Lương Kỉ"
+  },
+  {
+    "id": "0x21",
+    "addr": "$AB49",
+    "stats_hex": "4c390317850525250438aeb5c8b7b2b3056f85ff",
+    "term": "0xFF",
+    "en": "Li Feng",
+    "vi": "Lý Phong"
+  },
+  {
+    "id": "0x22",
+    "addr": "$AB65",
+    "stats_hex": "551c034485052323013faeb5b6f3f4b306138eff",
+    "term": "0xFF",
+    "en": "Liang Gang",
+    "vi": "Lương Cương"
+  },
+  {
+    "id": "0x23",
+    "addr": "$AB84",
+    "stats_hex": "4c390310050521210538aeafb0c9becb47873aff",
+    "term": "0xFF",
+    "en": "Chen Lan",
+    "vi": "Trần Lan"
+  },
+  {
+    "id": "0x24",
+    "addr": "$ABA1",
+    "stats_hex": "72260321450526260160eaebf2f3f4b308183aff",
+    "term": "0xFF",
+    "en": "Han Xian",
+    "vi": "Hàn Tiêm"
+  },
+  {
+    "id": "0x25",
+    "addr": "$ABBE",
+    "stats_hex": "858e0345050528280977e4e5e6cfd0d103348fff",
+    "term": "0xFF",
+    "en": "Yuan Yin",
+    "vi": "Viên Dận"
+  },
+  {
+    "id": "0x26",
+    "addr": "$ABDB",
+    "stats_hex": "aa960426c6053d3d0fa1363738393a3b093436ff",
+    "term": "0xFF",
+    "en": "Yuan Shao",
+    "vi": "Viên Thiệu"
+  },
+  {
+    "id": "0x27",
+    "addr": "$ABF9",
+    "stats_hex": "aa8c042506063c3c0e99eaebc8f7cac502346aff",
+    "term": "0xFF",
+    "en": "Yuan Shang",
+    "vi": "Viên Thượng"
+  },
+  {
+    "id": "0x28",
+    "addr": "$AC18",
+    "stats_hex": "a0820421c6053b3b0d88c0c1ecc9c4c503347eff",
+    "term": "0xFF",
+    "en": "Yuan Tan",
+    "vi": "Viên Đàm"
+  },
+  {
+    "id": "0x29",
+    "addr": "$AC35",
+    "stats_hex": "8c78041086053a3a0c70c0afbcc3c4b304347fff",
+    "term": "0xFF",
+    "en": "Yuan Xi",
+    "vi": "Viên Hy"
+  },
+  {
+    "id": "0x2A",
+    "addr": "$AC51",
+    "stats_hex": "5a500444060430300840c6c7b0c3c4cb053d08ff",
+    "term": "0xFF",
+    "en": "Ma Yan",
+    "vi": "Mã Diên"
+  },
+  {
+    "id": "0x2B",
+    "addr": "$AC6C",
+    "stats_hex": "645a041ac60531310950babbf2b1b8b9060f15ff",
+    "term": "0xFF",
+    "en": "Zhang Yi",
+    "vi": "Trương Nghĩa"
+  },
+  {
+    "id": "0x2C",
+    "addr": "$AC89",
+    "stats_hex": "b4280418060438380190c6c7c8c9cacb010792ff",
+    "term": "0xFF",
+    "en": "Yan Liang",
+    "vi": "Nhan Lương"
+  },
+  {
+    "id": "0x2D",
+    "addr": "$ACA7",
+    "stats_hex": "be280423c60439390198b4b5b6b7b8b9015253ff",
+    "term": "0xFF",
+    "en": "Wen Hun",
+    "vi": "Văn Xú"
+  },
+  {
+    "id": "0x2E",
+    "addr": "$ACC3",
+    "stats_hex": "3c820447c60536360b30cccde0e1d6d7058081ff",
+    "term": "0xFF",
+    "en": "Shen Pei",
+    "vi": "Thẩm Phối"
+  },
+  {
+    "id": "0x2F",
+    "addr": "$ACE0",
+    "stats_hex": "d2960443460537370dccaeb5bcb1b8b3070f16ff",
+    "term": "0xFF",
+    "en": "Zhang He",
+    "vi": "Trương Cáp"
+  },
+  {
+    "id": "0x30",
+    "addr": "$ACFD",
+    "stats_hex": "28b40447460539390e64ccd3d4e7e8d1078283ff",
+    "term": "0xFF",
+    "en": "Ju Shou",
+    "vi": "Thư Thụ"
+  },
+  {
+    "id": "0x31",
+    "addr": "$AD19",
+    "stats_hex": "78a00412460534340e6cccd3d4e7e8d1018485ff",
+    "term": "0xFF",
+    "en": "Tian Feng",
+    "vi": "Điền Phong"
+  },
+  {
+    "id": "0x32",
+    "addr": "$AD37",
+    "stats_hex": "28aa0442060536360f64dedfcecfdcdd084586ff",
+    "term": "0xFF",
+    "en": "Xu Shou",
+    "vi": "Hứa Du"
+  },
+  {
+    "id": "0x33",
+    "addr": "$AD53",
+    "stats_hex": "b45a0421460537370190c6c7c2c9f8f9015455ff",
+    "term": "0xFF",
+    "en": "Guo Tu",
+    "vi": "Quách Đồ"
+  },
+  {
+    "id": "0x34",
+    "addr": "$AD6E",
+    "stats_hex": "14aa0448850436360f46e4e5dacfd0dd028788ff",
+    "term": "0xFF",
+    "en": "Chen Lin",
+    "vi": "Trần Lâm"
+  },
+  {
+    "id": "0x35",
+    "addr": "$AD8B",
+    "stats_hex": "7e9d054586073c3c10a0e4e5dacfd0dd060247ff",
+    "term": "0xFF",
+    "en": "Liu Du",
+    "vi": "Lưu Độ"
+  },
+  {
+    "id": "0x36",
+    "addr": "$ADA6",
+    "stats_hex": "7e7e0546060738380e8ceaebb0f3f4f5080208ff",
+    "term": "0xFF",
+    "en": "Liu Yang",
+    "vi": "Lưu Hiền"
+  },
+  {
+    "id": "0x37",
+    "addr": "$ADC3",
+    "stats_hex": "5aa00644c90b47470d82f0f1c2b1b8b9056f26ff",
+    "term": "0xFF",
+    "en": "Li Yan",
+    "vi": "Lý Nghiêm"
+  },
+  {
+    "id": "0x38",
+    "addr": "$ADDE",
+    "stats_hex": "501e011a830210100128f0f1b0c3cac503182cff",
+    "term": "0xFF",
+    "en": "Han Zhong",
+    "vi": "Hàn Trung"
+  },
+  {
+    "id": "0x39",
+    "addr": "$ADFC",
+    "stats_hex": "5e9d014740000a0a0e36d8dfd4cfdcd707879aff",
+    "term": "0xFF",
+    "en": "Chen Deng",
+    "vi": "Trần Đăng"
+  },
+  {
+    "id": "0x3A",
+    "addr": "$ADFC",
+    "stats_hex": "5e9d014740000a0a0e36d8dfd4cfdcd707879aff",
+    "term": "0xFF",
+    "en": "Chen Deng",
+    "vi": "Trần Đăng"
+  },
+  {
+    "id": "0x3B",
+    "addr": "$ADFC",
+    "stats_hex": "5e9d014740000a0a0e36d8dfd4cfdcd707879aff",
+    "term": "0xFF",
+    "en": "Chen Deng",
+    "vi": "Trần Đăng"
+  },
+  {
+    "id": "0x3C",
+    "addr": "$AE1A",
+    "stats_hex": "499d014140000b0b0e46d2cde0d5e8e9089c9dff",
+    "term": "0xFF",
+    "en": "Mi Zhe",
+    "vi": "My Chúc"
+  },
+  {
+    "id": "0x3D",
+    "addr": "$AE1A",
+    "stats_hex": "499d014140000b0b0e46d2cde0d5e8e9089c9dff",
+    "term": "0xFF",
+    "en": "Mi Zhe",
+    "vi": "My Chúc"
+  },
+  {
+    "id": "0x3E",
+    "addr": "$AE35",
+    "stats_hex": "932a0524460737370e93baf1f2c9f4bf025657ff",
+    "term": "0xFF",
+    "en": "Jin Xuan",
+    "vi": "Kim Toàn"
+  },
+  {
+    "id": "0x3F",
+    "addr": "$AE52",
+    "stats_hex": "5e9d0527c60735351055ded9e6dbe8d1029e77ff",
+    "term": "0xFF",
+    "en": "Gong Zhi",
+    "vi": "Củng Chí"
+  },
+  {
+    "id": "0x40",
+    "addr": "$AE6F",
+    "stats_hex": "887e0525c6073a3a0e88c6c7c2f3c4c543183fff",
+    "term": "0xFF",
+    "en": "Han Xuan",
+    "vi": "Hàn Huyền"
+  },
+  {
+    "id": "0x41",
+    "addr": "$AE8C",
+    "stats_hex": "eb93050b460738800f4c545556575859092b2cff",
+    "term": "0xFF",
+    "en": "Huang Zhong",
+    "vi": "Hoàng Trung"
+  },
+  {
+    "id": "0x42",
+    "addr": "$AEAC",
+    "stats_hex": "e488050ec607373701e4aeb5ecedb8b3010608ff",
+    "term": "0xFF",
+    "en": "Wei Yan",
+    "vi": "Ngụy Diên"
+  },
+  {
+    "id": "0x43",
+    "addr": "$AEC8",
+    "stats_hex": "a82a0525c607353506a0babbb0bdf8f9833298ff",
+    "term": "0xFF",
+    "en": "Yang Ling",
+    "vi": "Dương Linh"
+  },
+  {
+    "id": "0x44",
+    "addr": "$AEE6",
+    "stats_hex": "882a052946073535017beaebbcc3c4cb058799ff",
+    "term": "0xFF",
+    "en": "Chen Ying",
+    "vi": "Trần Ung"
+  },
+  {
+    "id": "0x45",
+    "addr": "$AF04",
+    "stats_hex": "6e6e0629090a4a4a1173c0c1c2c3c4c5460235ff",
+    "term": "0xFF",
+    "en": "Liu Kui",
+    "vi": "Lưu Quĩ"
+  },
+  {
+    "id": "0x46",
+    "addr": "$AF04",
+    "stats_hex": "6e6e0629090a4a4a1173c0c1c2c3c4c5460235ff",
+    "term": "0xFF",
+    "en": "Liu Kui",
+    "vi": "Lưu Quĩ"
+  },
+  {
+    "id": "0x47",
+    "addr": "$AF20",
+    "stats_hex": "6e6e0628490a4f4f1173c0c1c8c3f8f9070209ff",
+    "term": "0xFF",
+    "en": "Liu Zheng",
+    "vi": "Lưu Chương"
+  },
+  {
+    "id": "0x48",
+    "addr": "$AF3E",
+    "stats_hex": "9a840625890a4c4c019aeaebbcedf8f908595aff",
+    "term": "0xFF",
+    "en": "Meng Da",
+    "vi": "Mạnh Đạt"
+  },
+  {
+    "id": "0x49",
+    "addr": "$AF5A",
+    "stats_hex": "cfa50619490a4a4a01cfeaebf2edf4b9010f1bff",
+    "term": "0xFF",
+    "en": "Zhang Ren",
+    "vi": "Trương Nhiệm"
+  },
+  {
+    "id": "0x4A",
+    "addr": "$AF78",
+    "stats_hex": "84630622c90a49490a78f0f1f6f3f8f902020aff",
+    "term": "0xFF",
+    "en": "Liu Xun",
+    "vi": "Lưu Tuần"
+  },
+  {
+    "id": "0x4B",
+    "addr": "$AF94",
+    "stats_hex": "a5630624490a48480a9dbabbb6f7f8b383329fff",
+    "term": "0xFF",
+    "en": "Yang Huai",
+    "vi": "Dương Hoài"
+  },
+  {
+    "id": "0x4C",
+    "addr": "$AFB2",
+    "stats_hex": "b08f0623490a4c4c0fb0f0f1f6f7f8c5843994ff",
+    "term": "0xFF",
+    "en": "Wu Yi",
+    "vi": "Ngô Ý"
+  },
+  {
+    "id": "0x4D",
+    "addr": "$AFCC",
+    "stats_hex": "b4630646c90a484809c3b4b5b6edeeefc5393aff",
+    "term": "0xFF",
+    "en": "Wu Lan",
+    "vi": "Ngô Lan"
+  },
+  {
+    "id": "0x4E",
+    "addr": "$AFE7",
+    "stats_hex": "b8580622490a494901cfeaebecc9f4f5068ca0ff",
+    "term": "0xFF",
+    "en": "Lei Tong",
+    "vi": "Lôi Đồng"
+  },
+  {
+    "id": "0x4F",
+    "addr": "$B004",
+    "stats_hex": "cf9a0623090a4a4a11cfc6c7bcb1b2bf012607ff",
+    "term": "0xFF",
+    "en": "Yan Yan",
+    "vi": "Nghiêm Nhan"
+  },
+  {
+    "id": "0x50",
+    "addr": "$B020",
+    "stats_hex": "63b00648c90a45451163e4cde0e1d0e901020bff",
+    "term": "0xFF",
+    "en": "Liu Ba",
+    "vi": "Lưu Ba"
+  },
+  {
+    "id": "0x51",
+    "addr": "$B03B",
+    "stats_hex": "2cc6061c090a494912b4d8dfd4cfdcd7030f1cff",
+    "term": "0xFF",
+    "en": "Zhang Song",
+    "vi": "Trương Tùng"
+  },
+  {
+    "id": "0x52",
+    "addr": "$B05A",
+    "stats_hex": "42c60612890a484812b4d8e5cee7dcd7086369ff",
+    "term": "0xFF",
+    "en": "Fa Zheng",
+    "vi": "Pháp Chính"
+  },
+  {
+    "id": "0x53",
+    "addr": "$B077",
+    "stats_hex": "42a5060d890a4646104bd8cddacfdcd1032b31ff",
+    "term": "0xFF",
+    "en": "Huang Quan",
+    "vi": "Hoàng Quyền"
+  },
+  {
+    "id": "0x54",
+    "addr": "$B096",
+    "stats_hex": "87840627c90a47470d3ee4e5e6cfd0d1046ca2ff",
+    "term": "0xFF",
+    "en": "Wang Lei",
+    "vi": "Vương Lũy"
+  },
+  {
+    "id": "0x55",
+    "addr": "$B0B3",
+    "stats_hex": "00000720000000000100010101010101003032ff",
+    "term": "0xFF",
+    "en": "Sun Ce",
+    "vi": "Tôn Sách"
+  },
+  {
+    "id": "0x56",
+    "addr": "$B0B3",
+    "stats_hex": "00000720000000000100010101010101003032ff",
+    "term": "0xFF",
+    "en": "Sun Ce",
+    "vi": "Tôn Sách"
+  },
+  {
+    "id": "0x57",
+    "addr": "$B0CE",
+    "stats_hex": "e4cf070f120e6f6f19e44e4f50515253093031ff",
+    "term": "0xFF",
+    "en": "Sun Quan",
+    "vi": "Tôn Quyền"
+  },
+  {
+    "id": "0x58",
+    "addr": "$B0EB",
+    "stats_hex": "d2b40724cd0c676710a8b4b5c2bdbec5073038ff",
+    "term": "0xFF",
+    "en": "Sun Yu",
+    "vi": "Tôn Du"
+  },
+  {
+    "id": "0x59",
+    "addr": "$B106",
+    "stats_hex": "d773071b8d0c6c6c0ec3b4b5b6c9cacb0830a1ff",
+    "term": "0xFF",
+    "en": "Sun Huan",
+    "vi": "Tôn Hoàn"
+  },
+  {
+    "id": "0x5A",
+    "addr": "$B123",
+    "stats_hex": "ac2e07460d0c6b6b0aa5babbf2bdb8b90230a3ff",
+    "term": "0xFF",
+    "en": "Sun Yi",
+    "vi": "Tôn Dực"
+  },
+  {
+    "id": "0x5B",
+    "addr": "$B13E",
+    "stats_hex": "d25f07210b0c6262018fc6c7c2b7b8c5033ba5ff",
+    "term": "0xFF",
+    "en": "Zhu Zhi",
+    "vi": "Chu Trị"
+  },
+  {
+    "id": "0x5C",
+    "addr": "$B15A",
+    "stats_hex": "b42d07180b0c636301c3c6c7ecc9b8b90437a6ff",
+    "term": "0xFF",
+    "en": "Zhou Tai",
+    "vi": "Chu Thái"
+  },
+  {
+    "id": "0x5D",
+    "addr": "$B177",
+    "stats_hex": "e67b070e4b0c6b6b01d18a8b8c8d8e8f09894d4e",
+    "term": "0xFF",
+    "en": "Tai Si Ci",
+    "vi": "Thái Sử Từ"
+  },
+  {
+    "id": "0x5E",
+    "addr": "$B195",
+    "stats_hex": "cf670717cb0c60600ecfc0c1ecf7c4f5012b62ff",
+    "term": "0xFF",
+    "en": "Huang Gai",
+    "vi": "Hoàng Cái"
+  },
+  {
+    "id": "0x5F",
+    "addr": "$B1B3",
+    "stats_hex": "b95a07238b0c52520ba1c0c1ecc3f4f505a709ff",
+    "term": "0xFF",
+    "en": "Fan Zhang",
+    "vi": "Phan Chương"
+  },
+  {
+    "id": "0x60",
+    "addr": "$B1D1",
+    "stats_hex": "a16707264b0c55550ba1f0f1b6b7c4c506a840ff",
+    "term": "0xFF",
+    "en": "Ling Tong",
+    "vi": "Lăng Thống"
+  },
+  {
+    "id": "0x61",
+    "addr": "$B1EF",
+    "stats_hex": "b6730744cb0c54540cacaeafb6bdb2b907c1aaff",
+    "term": "0xFF",
+    "en": "Jang Qin",
+    "vi": "Tưởng Khâm"
+  },
+  {
+    "id": "0x62",
+    "addr": "$B20C",
+    "stats_hex": "a173071bcb0c53530c9ac6c7bcb1b2bf0887abff",
+    "term": "0xFF",
+    "en": "Chen Wu",
+    "vi": "Trần Vũ"
+  },
+  {
+    "id": "0x63",
+    "addr": "$B228",
+    "stats_hex": "7cc007478b0c5a5a1458d2d3d4e1e2e305acadff",
+    "term": "0xFF",
+    "en": "Bu Xi",
+    "vi": "Bộ Chất"
+  },
+  {
+    "id": "0x64",
+    "addr": "$B242",
+    "stats_hex": "b47307190b0c55550b7eaeafb0b1b2b3021827ff",
+    "term": "0xFF",
+    "en": "Han Dang",
+    "vi": "Hàn Đương"
+  },
+  {
+    "id": "0x65",
+    "addr": "$B25F",
+    "stats_hex": "78da07274b0c585819c75a5b5c5d5e5f094344ff",
+    "term": "0xFF",
+    "en": "Lu Su",
+    "vi": "Lỗ Túc"
+  },
+  {
+    "id": "0x66",
+    "addr": "$B279",
+    "stats_hex": "c3e607090b0e58581bd1303132333435093738ff",
+    "term": "0xFF",
+    "en": "Zhou Yu",
+    "vi": "Chu Du"
+  },
+  {
+    "id": "0x67",
+    "addr": "$B295",
+    "stats_hex": "8cf0071c4b0c5d5d18b2a2a3a4a5a6a7090f1dff",
+    "term": "0xFF",
+    "en": "Zhang Zhao",
+    "vi": "Trương Chiêu"
+  },
+  {
+    "id": "0x68",
+    "addr": "$B2B4",
+    "stats_hex": "71d30747cb0c636318bbded9e6dbe8d1060f1eff",
+    "term": "0xFF",
+    "en": "Zhang Hong",
+    "vi": "Trương Hoành"
+  },
+  {
+    "id": "0x69",
+    "addr": "$B2D3",
+    "stats_hex": "d7f007484b0c656519b4ccd3ced5d0d7014142ff",
+    "term": "0xFF",
+    "en": "Lu Sun",
+    "vi": "Lục Tốn"
+  },
+  {
+    "id": "0x6A",
+    "addr": "$B2EE",
+    "stats_hex": "78d207400b0c606017a8decdd4e7dcd70875aeff",
+    "term": "0xFF",
+    "en": "Chen Pu",
+    "vi": "Trình Phổ"
+  },
+  {
+    "id": "0x6B",
+    "addr": "$B30A",
+    "stats_hex": "457307278b0c6060146ededfdadbe2e306b0afff",
+    "term": "0xFF",
+    "en": "Xue Zong",
+    "vi": "Tiết Tông"
+  },
+  {
+    "id": "0x6C",
+    "addr": "$B327",
+    "stats_hex": "a0c70747cb0c5454158fdedfe0e1e8e907b1b2ff",
+    "term": "0xFF",
+    "en": "Kan Ze",
+    "vi": "Khám Trạch"
+  },
+  {
+    "id": "0x6D",
+    "addr": "$B342",
+    "stats_hex": "45b807124b0c535313b0d8d9dadbdcdd02b3b4ff",
+    "term": "0xFF",
+    "en": "Wu Fan",
+    "vi": "Ngô Phạm"
+  },
+  {
+    "id": "0x6E",
+    "addr": "$B35D",
+    "stats_hex": "458a07408b0c62620e42cccde0e1d6d70826b5ff",
+    "term": "0xFF",
+    "en": "Yan Xun",
+    "vi": "Nghiêm Tuấn"
+  },
+  {
+    "id": "0x6F",
+    "addr": "$B379",
+    "stats_hex": "39a1070dcb0c64640e3ededfcecfdcdd0241b6ff",
+    "term": "0xFF",
+    "en": "Lu Ji",
+    "vi": "Lục Tích"
+  },
+  {
+    "id": "0x70",
+    "addr": "$B393",
+    "stats_hex": "000000144000000001001e1f20212223092d2eff",
+    "term": "0xFF",
+    "en": "Cao Cao",
+    "vi": "Tào Tháo"
+  },
+  {
+    "id": "0x71",
+    "addr": "$B3AF",
+    "stats_hex": "d8cc08104f0e70701dfa424344454647092d2fff",
+    "term": "0xFF",
+    "en": "Cao Pi",
+    "vi": "Tào Phi"
+  },
+  {
+    "id": "0x72",
+    "addr": "$B3CA",
+    "stats_hex": "b49c08254f0e696914b4b4b5f2bdbeb3032d5cff",
+    "term": "0xFF",
+    "en": "Cao Ren",
+    "vi": "Tào Nhân"
+  },
+  {
+    "id": "0x73",
+    "addr": "$B3E6",
+    "stats_hex": "9c3c08430f0e65650f9cbabbecb7b2bf042d5dff",
+    "term": "0xFF",
+    "en": "Cao Hong",
+    "vi": "Tào Hồng"
+  },
+  {
+    "id": "0x74",
+    "addr": "$B403",
+    "stats_hex": "b45408210f0e6e6e10b4c0c1c8c9b8b3452d34ff",
+    "term": "0xFF",
+    "en": "Cao Ang",
+    "vi": "Tào Ngang"
+  },
+  {
+    "id": "0x75",
+    "addr": "$B41F",
+    "stats_hex": "a8300826cf0e686801a8b4b5ecb1cacb062d5eff",
+    "term": "0xFF",
+    "en": "Cao Chun",
+    "vi": "Tào Thuần"
+  },
+  {
+    "id": "0x76",
+    "addr": "$B43C",
+    "stats_hex": "a86c08178f0e6a6a12afc6c7f2c9b2b9072d5fff",
+    "term": "0xFF",
+    "en": "Cao Xiu",
+    "vi": "Tào Hưu"
+  },
+  {
+    "id": "0x77",
+    "addr": "$B458",
+    "stats_hex": "c0c0081b0f0e636319c8dedfe0e1e2e3012d6bff",
+    "term": "0xFF",
+    "en": "Cao Zhen",
+    "vi": "Tào Chân"
+  },
+  {
+    "id": "0x78",
+    "addr": "$B475",
+    "stats_hex": "e41808264f0f707001ed7e7f80818283094546ff",
+    "term": "0xFF",
+    "en": "Xu Zhu",
+    "vi": "Hứa Chử"
+  },
+  {
+    "id": "0x79",
+    "addr": "$B490",
+    "stats_hex": "de3008250f0f707001e178797a7b7c7d092021ff",
+    "term": "0xFF",
+    "en": "Dian Wei",
+    "vi": "Điển Vi"
+  },
+  {
+    "id": "0x7A",
+    "addr": "$B4AD",
+    "stats_hex": "ccc0081a4f0e686819d484858687888909494a4b",
+    "term": "0xFF",
+    "en": "Xia Hou Dun",
+    "vi": "Hạ Hầu Đôn"
+  },
+  {
+    "id": "0x7B",
+    "addr": "$B4CD",
+    "stats_hex": "cca808288f0e646418d472737475767709494a4c",
+    "term": "0xFF",
+    "en": "Xia Hou Yuan",
+    "vi": "Hạ Hầu Uyên"
+  },
+  {
+    "id": "0x7C",
+    "addr": "$B4EE",
+    "stats_hex": "a8480843cf0f78780ca8aeafb6f3f4b308b7b8ff",
+    "term": "0xFF",
+    "en": "Le Xin",
+    "vi": "Nhạc Tiến"
+  },
+  {
+    "id": "0x7D",
+    "addr": "$B509",
+    "stats_hex": "9c6c08240f0f7373109cf0f1c2b1b8b9026f20ff",
+    "term": "0xFF",
+    "en": "Li Dian",
+    "vi": "Lý Điển"
+  },
+  {
+    "id": "0x7E",
+    "addr": "$B525",
+    "stats_hex": "c8300819cf0f797901b4f0f1bcc3c4c503b9baff",
+    "term": "0xFF",
+    "en": "Yu Jin",
+    "vi": "Vu Cấm"
+  },
+  {
+    "id": "0x7F",
+    "addr": "$B540",
+    "stats_hex": "3cb408480f0f6c6c15b4e4e5e6e7e8e903020cff",
+    "term": "0xFF",
+    "en": "Liu Ye",
+    "vi": "Lưu Diệp"
+  },
+  {
+    "id": "0x80",
+    "addr": "$B55B",
+    "stats_hex": "cc2408188f0f707001d4aeaff6f7f8f904bb56ff",
+    "term": "0xFF",
+    "en": "Niu Jin",
+    "vi": "Ngưu Kim"
+  },
+  {
+    "id": "0x81",
+    "addr": "$B577",
+    "stats_hex": "b45408170f0f777714b4eaebbcedf8f9450633ff",
+    "term": "0xFF",
+    "en": "Wei Xu",
+    "vi": "Ngụy Tục"
+  },
+  {
+    "id": "0x82",
+    "addr": "$B592",
+    "stats_hex": "c06c081fcf0f6e6e15c0c0c1ecc9c4c5064abcff",
+    "term": "0xFF",
+    "en": "Hou Cheng",
+    "vi": "Hầu Thành"
+  },
+  {
+    "id": "0x83",
+    "addr": "$B5B0",
+    "stats_hex": "e8d8081b4f0e67671bed48494a4b4c4d090f1fff",
+    "term": "0xFF",
+    "en": "Zhang Liao",
+    "vi": "Trương Liêu"
+  },
+  {
+    "id": "0x84",
+    "addr": "$B5CF",
+    "stats_hex": "b454080ccf0e6c6c11b4c6c7ecc9b8b907494a33",
+    "term": "0xFF",
+    "en": "Xia Hou Mao",
+    "vi": "Hạ Hầu Mậu"
+  },
+  {
+    "id": "0x85",
+    "addr": "$B5EF",
+    "stats_hex": "a8840829cf0e6c6c1aa8eaebecc9f4f528494a3e",
+    "term": "0xFF",
+    "en": "Xia Hou De",
+    "vi": "Hạ Hầu Đức"
+  },
+  {
+    "id": "0x86",
+    "addr": "$B60E",
+    "stats_hex": "9c9008268f0e6d6d159eb4b5b0edc4b302494a6a",
+    "term": "0xFF",
+    "en": "Xia Hou Shang",
+    "vi": "Hạ Hầu Thượng"
+  },
+  {
+    "id": "0x87",
+    "addr": "$B630",
+    "stats_hex": "d830080e0f0f71710ae1b4b5ecb7c4c5016c2aff",
+    "term": "0xFF",
+    "en": "Wang Shuang",
+    "vi": "Vương Song"
+  },
+  {
+    "id": "0x88",
+    "addr": "$B650",
+    "stats_hex": "b4fa0812d20f7f7f1efaa8a9aaabacad09953d94",
+    "term": "0xFF",
+    "en": "Si Ma Yi",
+    "vi": "Tư Mã Ý"
+  },
+  {
+    "id": "0x89",
+    "addr": "$B66D",
+    "stats_hex": "94d8080dcf0f74741c94ccd3ced5d0d70475bdff",
+    "term": "0xFF",
+    "en": "Cheng Yu",
+    "vi": "Trình Dục"
+  },
+  {
+    "id": "0x8A",
+    "addr": "$B68A",
+    "stats_hex": "24cc081c4f0f7676199ccccdcee1e2e3056c91ff",
+    "term": "0xFF",
+    "en": "Wang Can",
+    "vi": "Vương Xán"
+  },
+  {
+    "id": "0x8B",
+    "addr": "$B6A7",
+    "stats_hex": "844808188f0f74740f84eaebb0c3c4b303bebfff",
+    "term": "0xFF",
+    "en": "Mao Jie",
+    "vi": "Mao Giới"
+  },
+  {
+    "id": "0x8C",
+    "addr": "$B6C3",
+    "stats_hex": "a83c0825cf0f68680fa8babbc2c9c4b30473c0ff",
+    "term": "0xFF",
+    "en": "Song Xian",
+    "vi": "Tống Hiến"
+  },
+  {
+    "id": "0x8D",
+    "addr": "$B6E1",
+    "stats_hex": "b4e808404f0f79791eedd2d3d4d5d6d701953d1d",
+    "term": "0xFF",
+    "en": "Si Ma Zhao",
+    "vi": "Tư Mã Chiêu"
+  },
+  {
+    "id": "0x8E",
+    "addr": "$B700",
+    "stats_hex": "c0dc081c8f0f77771ee6d2d3d4e1e2e301953d93",
+    "term": "0xFF",
+    "en": "Si Ma Shi",
+    "vi": "Tư Mã Sư"
+  },
+  {
+    "id": "0x8F",
+    "addr": "$B71E",
+    "stats_hex": "88b408274f0f6f6f1896cccdcecfd0d106a9c2ff",
+    "term": "0xFF",
+    "en": "Jiang Gan",
+    "vi": "Tưởng Cán"
+  },
+  {
+    "id": "0x90",
+    "addr": "$B73C",
+    "stats_hex": "48e408098f0f74741abed2d9d4dbd6dd0787c3ff",
+    "term": "0xFF",
+    "en": "Chen Qun",
+    "vi": "Trần Quần"
+  },
+  {
+    "id": "0x91",
+    "addr": "$B759",
+    "stats_hex": "7ce4080d0f0f71711abed2d3d4e1e2e38832c4ff",
+    "term": "0xFF",
+    "en": "Yang Xiu",
+    "vi": "Dương Tu"
+  },
+  {
+    "id": "0x92",
+    "addr": "$B776",
+    "stats_hex": "a8540818cf0f767600a8eaebc8b1b2cb05020dff",
+    "term": "0xFF",
+    "en": "Liu Dai",
+    "vi": "Lưu Đại"
+  },
+  {
+    "id": "0x93",
+    "addr": "$B792",
+    "stats_hex": "94a8081c4f0f6767128ce4cde0e1d0e9036c90ff",
+    "term": "0xFF",
+    "en": "Wang Lang",
+    "vi": "Vương Lãng"
+  },
+  {
+    "id": "0x94",
+    "addr": "$B7B0",
+    "stats_hex": "30c00845cf0f656514a0d8e5cee7dcd70287c5ff",
+    "term": "0xFF",
+    "en": "Chen Jiao",
+    "vi": "Trần Kiểu"
+  },
+  {
+    "id": "0x95",
+    "addr": "$B7CE",
+    "stats_hex": "84dc08124f0e68681ce1e4d3e6d5e8e9032d64ff",
+    "term": "0xFF",
+    "en": "Cao Zhi",
+    "vi": "Tào Thực"
+  },
+  {
+    "id": "0x96",
+    "addr": "$B7EA",
+    "stats_hex": "f2a808240f0e6f6f01edc6c7bcc9eeef012d66ff",
+    "term": "0xFF",
+    "en": "Cao Zhang",
+    "vi": "Tào Chương"
+  },
+  {
+    "id": "0x97",
+    "addr": "$B808",
+    "stats_hex": "18e408404f0f69691cb4d8e5dae7dcdd0454c6ff",
+    "term": "0xFF",
+    "en": "Guo Jia",
+    "vi": "Quách Gia"
+  },
+  {
+    "id": "0x98",
+    "addr": "$B824",
+    "stats_hex": "d755041a000023230180f0f1bcc9b2b3073768ff",
+    "term": "0xFF",
+    "en": "Zhou Cang",
+    "vi": "Chu Thương"
+  },
+  {
+    "id": "0x99",
+    "addr": "$B824",
+    "stats_hex": "d755041a000023230180f0f1bcc9b2b3073768ff",
+    "term": "0xFF",
+    "en": "Zhou Cang",
+    "vi": "Chu Thương"
+  },
+  {
+    "id": "0x9A",
+    "addr": "$B842",
+    "stats_hex": "63f00513c7064d4d1948606162636465093940ff",
+    "term": "0xFF",
+    "en": "Pang Tong",
+    "vi": "Bàng Thống"
+  },
+  {
+    "id": "0x9B",
+    "addr": "$B842",
+    "stats_hex": "63f00513c7064d4d1948606162636465093940ff",
+    "term": "0xFF",
+    "en": "Pang Tong",
+    "vi": "Bàng Thống"
+  },
+  {
+    "id": "0x9C",
+    "addr": "$B842",
+    "stats_hex": "63f00513c7064d4d1948606162636465093940ff",
+    "term": "0xFF",
+    "en": "Pang Tong",
+    "vi": "Bàng Thống"
+  },
+  {
+    "id": "0x9D",
+    "addr": "$B842",
+    "stats_hex": "63f00513c7064d4d1948606162636465093940ff",
+    "term": "0xFF",
+    "en": "Pang Tong",
+    "vi": "Bàng Thống"
+  },
+  {
+    "id": "0x9E",
+    "addr": "$B860",
+    "stats_hex": "2a90012780000a0a0150dedfe0e1e8e90530caff",
+    "term": "0xFF",
+    "en": "Sun Gan",
+    "vi": "Tôn Càn"
+  },
+  {
+    "id": "0x9F",
+    "addr": "$B87C",
+    "stats_hex": "3bd300470000393901b4d2d3dadbd0d1063d92ff",
+    "term": "0xFF",
+    "en": "Ma Liang",
+    "vi": "Mã Lương"
+  },
+  {
+    "id": "0xA0",
+    "addr": "$B899",
+    "stats_hex": "8ac3052040003d3d01aae4e5e6e7e8e9473d3bff",
+    "term": "0xFF",
+    "en": "Ma Su",
+    "vi": "Mã Tốc"
+  },
+  {
+    "id": "0xA1",
+    "addr": "$B8B3",
+    "stats_hex": "d890004300006c6c01c6f0f1c8b1b2cb417037ff",
+    "term": "0xFF",
+    "en": "Guan Suo",
+    "vi": "Quan Sách"
+  },
+  {
+    "id": "0xA2",
+    "addr": "$B8B3",
+    "stats_hex": "d890004300006c6c01c6f0f1c8b1b2cb417037ff",
+    "term": "0xFF",
+    "en": "Guan Suo",
+    "vi": "Quan Sách"
+  },
+  {
+    "id": "0xA3",
+    "addr": "$B8B3",
+    "stats_hex": "d890004300006c6c01c6f0f1c8b1b2cb417037ff",
+    "term": "0xFF",
+    "en": "Guan Suo",
+    "vi": "Quan Sách"
+  },
+  {
+    "id": "0xA4",
+    "addr": "$B8B3",
+    "stats_hex": "d890004300006c6c01c6f0f1c8b1b2cb417037ff",
+    "term": "0xFF",
+    "en": "Guan Suo",
+    "vi": "Quan Sách"
+  },
+  {
+    "id": "0xA5",
+    "addr": "$B8D0",
+    "stats_hex": "2cc805274705353501aadecdd4e7dcd7036061ff",
+    "term": "0xFF",
+    "en": "Yi Ji",
+    "vi": "Y Tịch"
+  },
+  {
+    "id": "0xA6",
+    "addr": "$B8EA",
+    "stats_hex": "b4e10004000019190131000102030405090203ff",
+    "term": "0xFF",
+    "en": "Liu Bei",
+    "vi": "Lưu Bị"
+  },
+  {
+    "id": "0xA7",
+    "addr": "$B8EA",
+    "stats_hex": "b4e10004000019190131000102030405090203ff",
+    "term": "0xFF",
+    "en": "Liu Bei",
+    "vi": "Lưu Bị"
+  },
+  {
+    "id": "0xA8",
+    "addr": "$B8EA",
+    "stats_hex": "b4e10004000019190131000102030405090203ff",
+    "term": "0xFF",
+    "en": "Liu Bei",
+    "vi": "Lưu Bị"
+  },
+  {
+    "id": "0xA9",
+    "addr": "$B906",
+    "stats_hex": "f5b4000540008a8a013a0c0d0e0f1011097071ff",
+    "term": "0xFF",
+    "en": "Guan Yu",
+    "vi": "Quan Vũ"
+  },
+  {
+    "id": "0xAA",
+    "addr": "$B922",
+    "stats_hex": "fa4b000680009494013c121314151617090f50ff",
+    "term": "0xFF",
+    "en": "Zhang Fei",
+    "vi": "Trương Phi"
+  },
+  {
+    "id": "0xAB",
+    "addr": "$B940",
+    "stats_hex": "15070012000000000100c0c1ecf7c4f5060229ff",
+    "term": "0xFF",
+    "en": "Liu  Chan",
+    "vi": "Lưu Thiện"
+  },
+  {
+    "id": "0xAC",
+    "addr": "$B95E",
+    "stats_hex": "edaf0011c0008a8a01621e1f20212223097096ff",
+    "term": "0xFF",
+    "en": "Guan Xing",
+    "vi": "Quan Hưng"
+  },
+  {
+    "id": "0xAD",
+    "addr": "$B97C",
+    "stats_hex": "f096001d8000949401646c6d6e6f7071090f10ff",
+    "term": "0xFF",
+    "en": "Zhang Bao",
+    "vi": "Trương Bảo"
+  },
+  {
+    "id": "0xAE",
+    "addr": "$B99A",
+    "stats_hex": "bba2001f40001e1e0180aeaff6c3f4f507020eff",
+    "term": "0xFF",
+    "en": "Liu Feng",
+    "vi": "Lưu Phong"
+  },
+  {
+    "id": "0xAF",
+    "addr": "$B9B7",
+    "stats_hex": "c889004680001f1f018cf0ebf6f7f4f5087097ff",
+    "term": "0xFF",
+    "en": "Guan Ping",
+    "vi": "Quan Bình"
+  },
+  {
+    "id": "0xB0",
+    "addr": "$B9D5",
+    "stats_hex": "f5a20608090b4a850158666768696a6b493d3cff",
+    "term": "0xFF",
+    "en": "Ma Chao",
+    "vi": "Mã Siêu"
+  },
+  {
+    "id": "0xB1",
+    "addr": "$B9F1",
+    "stats_hex": "e1af060c490b494901b4aeaff6f7f8f9013d0dff",
+    "term": "0xFF",
+    "en": "Ma Dai",
+    "vi": "Mã Đại"
+  },
+  {
+    "id": "0xB2",
+    "addr": "$BA0C",
+    "stats_hex": "d4c8083fc90b484819bee4cde0e1d0e944393eff",
+    "term": "0xFF",
+    "en": "Pang De",
+    "vi": "Bàng Đức"
+  },
+  {
+    "id": "0xB3",
+    "addr": "$BA28",
+    "stats_hex": "63dc0513c08c3c003b4f0d626201780101010101",
+    "term": "0xFF",
+    "en": "10UV",
+    "vi": "10UV"
+  },
+  {
+    "id": "0xB4",
+    "addr": "$BA2D",
+    "stats_hex": "8c3c003b4f0d62620178010101010101002425ff",
+    "term": "0xFF",
+    "en": "Pirate",
+    "vi": "Hải Tặc"
+  },
+  {
+    "id": "0xB5",
+    "addr": "$BA48",
+    "stats_hex": "ff28061589065a5a01c82a2b2c2d2e2fc92a2bff",
+    "term": "0xFF",
+    "en": "Lu Bu",
+    "vi": "Lữ Bố"
+  },
+  {
+    "id": "0xB6",
+    "addr": "$BA48",
+    "stats_hex": "ff28061589065a5a01c82a2b2c2d2e2fc92a2bff",
+    "term": "0xFF",
+    "en": "Lu Bu",
+    "vi": "Lữ Bố"
+  },
+  {
+    "id": "0xB7",
+    "addr": "$BA48",
+    "stats_hex": "ff28061589065a5a01c82a2b2c2d2e2fc92a2bff",
+    "term": "0xFF",
+    "en": "Lu Bu",
+    "vi": "Lữ Bố"
+  },
+  {
+    "id": "0xB8",
+    "addr": "$BA62",
+    "stats_hex": "50af0141400013130a28e4e5e6cfd0d1c50507ff",
+    "term": "0xFF",
+    "en": "Huo Hu",
+    "vi": "Hồ Hổ"
+  },
+  {
+    "id": "0xB9",
+    "addr": "$BA7D",
+    "stats_hex": "7d280143c00014140430aeafb6bdb2b9c20611ff",
+    "term": "0xFF",
+    "en": "Yang Jin",
+    "vi": "Dương Cẩn"
+  },
+  {
+    "id": "0xBA",
+    "addr": "$BA9A",
+    "stats_hex": "5d22012204010a0a0437f0f1c2b1b8b9c3181cff",
+    "term": "0xFF",
+    "en": "Zheng Mao",
+    "vi": "Trịnh Mậu"
+  },
+  {
+    "id": "0xBB",
+    "addr": "$BAB8",
+    "stats_hex": "a2480216450520200887242526272829c90203ff",
+    "term": "0xFF",
+    "en": "Dong Zhuo",
+    "vi": "Đổng Trác"
+  },
+  {
+    "id": "0xBC",
+    "addr": "$BAD6",
+    "stats_hex": "ff4802158405202001b42a2b2c2d2e2fc92a2bff",
+    "term": "0xFF",
+    "en": "Lu Bu",
+    "vi": "Lữ Bố"
+  },
+  {
+    "id": "0xBD",
+    "addr": "$BAF0",
+    "stats_hex": "4824020e04051d1d053caeafb6f3f4b3c40204ff",
+    "term": "0xFF",
+    "en": "Dong Min",
+    "vi": "Đổng Mân"
+  },
+  {
+    "id": "0xBE",
+    "addr": "$BB0D",
+    "stats_hex": "5a75024284041919083cded9e6dbe8d1c52827ff",
+    "term": "0xFF",
+    "en": "Xu Rong",
+    "vi": "Từ Vinh"
+  },
+  {
+    "id": "0xBF",
+    "addr": "$BB29",
+    "stats_hex": "4ca1031c05052d2d0a3cd2d3dadbd0d1c22a23ff",
+    "term": "0xFF",
+    "en": "Lu Fan",
+    "vi": "Lữ Phạm"
+  },
+  {
+    "id": "0xC0",
+    "addr": "$BB44",
+    "stats_hex": "ff2400158504272701aa2a2b2c2d2e2fc92a2bff",
+    "term": "0xFF",
+    "en": "Lu Bu",
+    "vi": "Lữ Bố"
+  },
+  {
+    "id": "0xC1",
+    "addr": "$BB5E",
+    "stats_hex": "a0320429460432320188eaebc8edb2cbc52a2cff",
+    "term": "0xFF",
+    "en": "Lu Guang",
+    "vi": "Lữ Quang"
+  },
+  {
+    "id": "0xC2",
+    "addr": "$BB7B",
+    "stats_hex": "643c0443060430300755c0aff2f3c4c5c60d19ff",
+    "term": "0xFF",
+    "en": "Gao Lan",
+    "vi": "Cao Lãm"
+  },
+  {
+    "id": "0xC3",
+    "addr": "$BB97",
+    "stats_hex": "96320425460430300678babbb0edeeefc72a2dff",
+    "term": "0xFF",
+    "en": "Lu Xiang",
+    "vi": "Lữ Tường"
+  },
+  {
+    "id": "0xC4",
+    "addr": "$BBB4",
+    "stats_hex": "ff2800158705393901c82a2b2c2d2e2fc92a2bff",
+    "term": "0xFF",
+    "en": "Lu Bu",
+    "vi": "Lữ Bố"
+  },
+  {
+    "id": "0xC5",
+    "addr": "$BBCE",
+    "stats_hex": "a81f051986073a3a0196f0f1f2edeeefe8252627",
+    "term": "0xFF",
+    "en": "Xing Dao Rong",
+    "vi": "Hình Đạo Vinh"
+  },
+  {
+    "id": "0xC6",
+    "addr": "$BBF0",
+    "stats_hex": "b446061a890b40400978eaebbcedf8f9c51a1bff",
+    "term": "0xFF",
+    "en": "Leng Bao",
+    "vi": "Lãnh Bào"
+  },
+  {
+    "id": "0xC7",
+    "addr": "$BC0D",
+    "stats_hex": "8869053f86073b3b0e88babbc8c3c4cbc22123ff",
+    "term": "0xFF",
+    "en": "Zhao Fan",
+    "vi": "Triệu Phạm"
+  },
+  {
+    "id": "0xC8",
+    "addr": "$BC2A",
+    "stats_hex": "7e3f0523460736361078f0f1c2bdf4f5c31213ff",
+    "term": "0xFF",
+    "en": "Bao Long",
+    "vi": "Bào Long"
+  },
+  {
+    "id": "0xC9",
+    "addr": "$BC47",
+    "stats_hex": "ac580621890a47470a7eb4b5c2f7c4b3c40d24ff",
+    "term": "0xFF",
+    "en": "Gao Pei",
+    "vi": "Cao Phái"
+  },
+  {
+    "id": "0xCA",
+    "addr": "$BC63",
+    "stats_hex": "c367070e8b0c646401ccf0f1c8b7b8cbc52808ff",
+    "term": "0xFF",
+    "en": "Xu Sheng",
+    "vi": "Từ Thịnh"
+  },
+  {
+    "id": "0xCB",
+    "addr": "$BC80",
+    "stats_hex": "78b807094b0c6b6b1430d8e5dae7dcddc7090aff",
+    "term": "0xFF",
+    "en": "Ding Feng",
+    "vi": "Đinh Phụng"
+  },
+  {
+    "id": "0xCC",
+    "addr": "$BC9E",
+    "stats_hex": "82e107174c0c696919cf909192939495c92a2eff",
+    "term": "0xFF",
+    "en": "Lu Meng",
+    "vi": "Lữ Mông"
+  },
+  {
+    "id": "0xCD",
+    "addr": "$BCBA",
+    "stats_hex": "7dd707120b0c585819c6d2cde0d5e8e9e40e0f11",
+    "term": "0xFF",
+    "en": "Zhu Ge Jin",
+    "vi": "Gia Cát Cẩn"
+  },
+  {
+    "id": "0xCE",
+    "addr": "$BCD9",
+    "stats_hex": "7fb807428b0c5353136ecccdcecfd0d1c2140bff",
+    "term": "0xFF",
+    "en": "Gu Yong",
+    "vi": "Cố Ung"
+  },
+  {
+    "id": "0xCF",
+    "addr": "$BCF5",
+    "stats_hex": "df8c071f0b0c575701daf0f1bcc9b2b3c11d1eff",
+    "term": "0xFF",
+    "en": "Gan Ning",
+    "vi": "Cam Ninh"
+  },
+  {
+    "id": "0xD0",
+    "addr": "$BD12",
+    "stats_hex": "d86c08444f0f6e6e10e1c0afc2edeeefc12801ff",
+    "term": "0xFF",
+    "en": "Xu Huang",
+    "vi": "Từ Hoảng"
+  },
+  {
+    "id": "0xD1",
+    "addr": "$BD2F",
+    "stats_hex": "a884080ccf0f727201a8b4b5b6c9cacbc62a00ff",
+    "term": "0xFF",
+    "en": "Lu Wen",
+    "vi": "Lữ Văn"
+  },
+  {
+    "id": "0xD2",
+    "addr": "$BD4A",
+    "stats_hex": "48e4081ccf0f75751da4dedfcecfdcddc31516ff",
+    "term": "0xFF",
+    "en": "Xun Huo",
+    "vi": "Tuân Úc"
+  },
+  {
+    "id": "0xD3",
+    "addr": "$BD66",
+    "stats_hex": "60cc08474f0f6c6c1ca0d8d9dadbdcddc11517ff",
+    "term": "0xFF",
+    "en": "Xun You",
+    "vi": "Tuân Du"
+  },
+  {
+    "id": "0xD4",
+    "addr": "$BD82",
+    "stats_hex": "cce10809cf0e628f1efa969798999a9bc91f20ff",
+    "term": "0xFF",
+    "en": "Jiang Wei",
+    "vi": "Khương Duy"
+  },
+  {
+    "id": "0xD5",
+    "addr": "$BDA0",
+    "stats_hex": "7aff0007c00085850138060708090a0be90e0f10",
+    "term": "0xFF",
+    "en": "Zhu Ge Liang",
+    "vi": "Gia Cát Lượng"
+  },
+  {
+    "id": "0xD6",
+    "addr": "$BDC1",
+    "stats_hex": "49dc000a8000282801ab9c9d9e9fa0a1c92829ff",
+    "term": "0xFF",
+    "en": "Xu Zhe",
+    "vi": "Từ Thứ"
+  },
+  {
+    "id": "0xD7",
+    "addr": "$BDDC",
+    "stats_hex": "f5d8001e40008f8f014318191a1b1c1dc92122ff",
+    "term": "0xFF",
+    "en": "Zhao Yun",
+    "vi": "Triệu Vân"
+  },
+  {
+    "id": "0xD8",
+    "addr": "$BDF9",
+    "stats_hex": "5aa00621c90b42420150ccd3ced5d0d7c4182fff",
+    "term": "0xFF",
+    "en": "Tao Qian",
+    "vi": "Đào Khiêm"
+  }
+]

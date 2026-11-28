@@ -1,0 +1,4 @@
+*.nes
+*.cdl
+__pycache__/
+*.py[cod]

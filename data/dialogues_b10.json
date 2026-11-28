@@ -1,0 +1,4701 @@
+{
+  "bank": 10,
+  "pointers": [
+    {
+      "id": 0,
+      "addr": "$83E8"
+    },
+    {
+      "id": 1,
+      "addr": "$83E8"
+    },
+    {
+      "id": 2,
+      "addr": "$83F3"
+    },
+    {
+      "id": 3,
+      "addr": "$83FE"
+    },
+    {
+      "id": 4,
+      "addr": "$8408"
+    },
+    {
+      "id": 5,
+      "addr": "$841A"
+    },
+    {
+      "id": 6,
+      "addr": "$8424"
+    },
+    {
+      "id": 7,
+      "addr": "$842B"
+    },
+    {
+      "id": 8,
+      "addr": "$8432"
+    },
+    {
+      "id": 9,
+      "addr": "$8460"
+    },
+    {
+      "id": 10,
+      "addr": "$846B"
+    },
+    {
+      "id": 11,
+      "addr": "$8472"
+    },
+    {
+      "id": 12,
+      "addr": "$847B"
+    },
+    {
+      "id": 13,
+      "addr": "$848F"
+    },
+    {
+      "id": 14,
+      "addr": "$849B"
+    },
+    {
+      "id": 15,
+      "addr": "$84AB"
+    },
+    {
+      "id": 16,
+      "addr": "$84B4"
+    },
+    {
+      "id": 17,
+      "addr": "$84C1"
+    },
+    {
+      "id": 18,
+      "addr": "$84CF"
+    },
+    {
+      "id": 19,
+      "addr": "$84EB"
+    },
+    {
+      "id": 20,
+      "addr": "$84F8"
+    },
+    {
+      "id": 21,
+      "addr": "$8508"
+    },
+    {
+      "id": 22,
+      "addr": "$8517"
+    },
+    {
+      "id": 23,
+      "addr": "$8527"
+    },
+    {
+      "id": 24,
+      "addr": "$853B"
+    },
+    {
+      "id": 25,
+      "addr": "$8546"
+    },
+    {
+      "id": 26,
+      "addr": "$8553"
+    },
+    {
+      "id": 27,
+      "addr": "$8561"
+    },
+    {
+      "id": 28,
+      "addr": "$8572"
+    },
+    {
+      "id": 29,
+      "addr": "$857D"
+    },
+    {
+      "id": 30,
+      "addr": "$8589"
+    },
+    {
+      "id": 31,
+      "addr": "$8595"
+    },
+    {
+      "id": 32,
+      "addr": "$85A5"
+    },
+    {
+      "id": 33,
+      "addr": "$85BA"
+    },
+    {
+      "id": 34,
+      "addr": "$85CF"
+    },
+    {
+      "id": 35,
+      "addr": "$85CF"
+    },
+    {
+      "id": 36,
+      "addr": "$85DB"
+    },
+    {
+      "id": 37,
+      "addr": "$85E8"
+    },
+    {
+      "id": 38,
+      "addr": "$8602"
+    },
+    {
+      "id": 39,
+      "addr": "$861D"
+    },
+    {
+      "id": 40,
+      "addr": "$863A"
+    },
+    {
+      "id": 41,
+      "addr": "$8649"
+    },
+    {
+      "id": 42,
+      "addr": "$865B"
+    },
+    {
+      "id": 43,
+      "addr": "$8671"
+    },
+    {
+      "id": 44,
+      "addr": "$8687"
+    },
+    {
+      "id": 45,
+      "addr": "$8689"
+    },
+    {
+      "id": 46,
+      "addr": "$8693"
+    },
+    {
+      "id": 47,
+      "addr": "$86A4"
+    },
+    {
+      "id": 48,
+      "addr": "$86AF"
+    },
+    {
+      "id": 49,
+      "addr": "$86B8"
+    },
+    {
+      "id": 50,
+      "addr": "$86C5"
+    },
+    {
+      "id": 51,
+      "addr": "$86CC"
+    },
+    {
+      "id": 52,
+      "addr": "$86D5"
+    },
+    {
+      "id": 53,
+      "addr": "$86E0"
+    },
+    {
+      "id": 54,
+      "addr": "$86EE"
+    },
+    {
+      "id": 55,
+      "addr": "$86F7"
+    },
+    {
+      "id": 56,
+      "addr": "$870E"
+    },
+    {
+      "id": 57,
+      "addr": "$8727"
+    },
+    {
+      "id": 58,
+      "addr": "$8736"
+    },
+    {
+      "id": 59,
+      "addr": "$874B"
+    },
+    {
+      "id": 60,
+      "addr": "$8761"
+    },
+    {
+      "id": 61,
+      "addr": "$8778"
+    },
+    {
+      "id": 62,
+      "addr": "$87A1"
+    },
+    {
+      "id": 63,
+      "addr": "$87BD"
+    },
+    {
+      "id": 64,
+      "addr": "$87BD"
+    },
+    {
+      "id": 65,
+      "addr": "$87F0"
+    },
+    {
+      "id": 66,
+      "addr": "$880B"
+    },
+    {
+      "id": 67,
+      "addr": "$8835"
+    },
+    {
+      "id": 68,
+      "addr": "$883A"
+    },
+    {
+      "id": 69,
+      "addr": "$884D"
+    },
+    {
+      "id": 70,
+      "addr": "$8861"
+    },
+    {
+      "id": 71,
+      "addr": "$8869"
+    },
+    {
+      "id": 72,
+      "addr": "$887D"
+    },
+    {
+      "id": 73,
+      "addr": "$889A"
+    },
+    {
+      "id": 74,
+      "addr": "$88BA"
+    },
+    {
+      "id": 75,
+      "addr": "$88CB"
+    },
+    {
+      "id": 76,
+      "addr": "$88D6"
+    },
+    {
+      "id": 77,
+      "addr": "$88E5"
+    },
+    {
+      "id": 78,
+      "addr": "$88F4"
+    },
+    {
+      "id": 79,
+      "addr": "$8924"
+    },
+    {
+      "id": 80,
+      "addr": "$893C"
+    },
+    {
+      "id": 81,
+      "addr": "$8944"
+    },
+    {
+      "id": 82,
+      "addr": "$8952"
+    },
+    {
+      "id": 83,
+      "addr": "$896D"
+    },
+    {
+      "id": 84,
+      "addr": "$897F"
+    },
+    {
+      "id": 85,
+      "addr": "$899D"
+    },
+    {
+      "id": 86,
+      "addr": "$89B6"
+    },
+    {
+      "id": 87,
+      "addr": "$89CB"
+    },
+    {
+      "id": 88,
+      "addr": "$89E4"
+    },
+    {
+      "id": 89,
+      "addr": "$89ED"
+    },
+    {
+      "id": 90,
+      "addr": "$89FC"
+    },
+    {
+      "id": 91,
+      "addr": "$8A1C"
+    },
+    {
+      "id": 92,
+      "addr": "$8A31"
+    },
+    {
+      "id": 93,
+      "addr": "$8A54"
+    },
+    {
+      "id": 94,
+      "addr": "$8A63"
+    },
+    {
+      "id": 95,
+      "addr": "$8A6F"
+    },
+    {
+      "id": 96,
+      "addr": "$8AA4"
+    },
+    {
+      "id": 97,
+      "addr": "$8AA7"
+    },
+    {
+      "id": 98,
+      "addr": "$8ABE"
+    },
+    {
+      "id": 99,
+      "addr": "$8ACB"
+    },
+    {
+      "id": 100,
+      "addr": "$8AD7"
+    },
+    {
+      "id": 101,
+      "addr": "$8AE8"
+    },
+    {
+      "id": 102,
+      "addr": "$8AF8"
+    },
+    {
+      "id": 103,
+      "addr": "$8B10"
+    },
+    {
+      "id": 104,
+      "addr": "$8B24"
+    },
+    {
+      "id": 105,
+      "addr": "$8B43"
+    },
+    {
+      "id": 106,
+      "addr": "$8B4B"
+    },
+    {
+      "id": 107,
+      "addr": "$8B6F"
+    },
+    {
+      "id": 108,
+      "addr": "$8B8A"
+    },
+    {
+      "id": 109,
+      "addr": "$8BA9"
+    },
+    {
+      "id": 110,
+      "addr": "$8BB8"
+    },
+    {
+      "id": 111,
+      "addr": "$8BCB"
+    },
+    {
+      "id": 112,
+      "addr": "$8BDE"
+    },
+    {
+      "id": 113,
+      "addr": "$8BFE"
+    },
+    {
+      "id": 114,
+      "addr": "$8C1D"
+    },
+    {
+      "id": 115,
+      "addr": "$8C54"
+    },
+    {
+      "id": 116,
+      "addr": "$8C65"
+    },
+    {
+      "id": 117,
+      "addr": "$8C76"
+    },
+    {
+      "id": 118,
+      "addr": "$8C79"
+    },
+    {
+      "id": 119,
+      "addr": "$8C82"
+    },
+    {
+      "id": 120,
+      "addr": "$8C8A"
+    },
+    {
+      "id": 121,
+      "addr": "$8CB4"
+    },
+    {
+      "id": 122,
+      "addr": "$8CBF"
+    },
+    {
+      "id": 123,
+      "addr": "$8CD8"
+    },
+    {
+      "id": 124,
+      "addr": "$8CF2"
+    },
+    {
+      "id": 125,
+      "addr": "$8CFC"
+    },
+    {
+      "id": 126,
+      "addr": "$8D17"
+    },
+    {
+      "id": 127,
+      "addr": "$8D17"
+    },
+    {
+      "id": 128,
+      "addr": "$8D17"
+    },
+    {
+      "id": 129,
+      "addr": "$8D74"
+    },
+    {
+      "id": 130,
+      "addr": "$8E24"
+    },
+    {
+      "id": 131,
+      "addr": "$8E8F"
+    },
+    {
+      "id": 132,
+      "addr": "$8F00"
+    },
+    {
+      "id": 133,
+      "addr": "$8F09"
+    },
+    {
+      "id": 134,
+      "addr": "$8F2D"
+    },
+    {
+      "id": 135,
+      "addr": "$8F32"
+    },
+    {
+      "id": 136,
+      "addr": "$8F3A"
+    },
+    {
+      "id": 137,
+      "addr": "$8F53"
+    },
+    {
+      "id": 138,
+      "addr": "$8F62"
+    },
+    {
+      "id": 139,
+      "addr": "$8F6B"
+    },
+    {
+      "id": 140,
+      "addr": "$901D"
+    },
+    {
+      "id": 141,
+      "addr": "$9036"
+    },
+    {
+      "id": 142,
+      "addr": "$9072"
+    },
+    {
+      "id": 143,
+      "addr": "$907D"
+    },
+    {
+      "id": 144,
+      "addr": "$909D"
+    },
+    {
+      "id": 145,
+      "addr": "$90AE"
+    },
+    {
+      "id": 146,
+      "addr": "$90E4"
+    },
+    {
+      "id": 147,
+      "addr": "$90FD"
+    },
+    {
+      "id": 148,
+      "addr": "$9120"
+    },
+    {
+      "id": 149,
+      "addr": "$914D"
+    },
+    {
+      "id": 150,
+      "addr": "$9172"
+    },
+    {
+      "id": 151,
+      "addr": "$9194"
+    },
+    {
+      "id": 152,
+      "addr": "$91A8"
+    },
+    {
+      "id": 153,
+      "addr": "$91D1"
+    },
+    {
+      "id": 154,
+      "addr": "$9284"
+    },
+    {
+      "id": 155,
+      "addr": "$9296"
+    },
+    {
+      "id": 156,
+      "addr": "$92E2"
+    },
+    {
+      "id": 157,
+      "addr": "$92EC"
+    },
+    {
+      "id": 158,
+      "addr": "$9329"
+    },
+    {
+      "id": 159,
+      "addr": "$9334"
+    },
+    {
+      "id": 160,
+      "addr": "$933A"
+    },
+    {
+      "id": 161,
+      "addr": "$9347"
+    },
+    {
+      "id": 162,
+      "addr": "$935D"
+    },
+    {
+      "id": 163,
+      "addr": "$935D"
+    },
+    {
+      "id": 164,
+      "addr": "$938A"
+    },
+    {
+      "id": 165,
+      "addr": "$93A6"
+    },
+    {
+      "id": 166,
+      "addr": "$93B4"
+    },
+    {
+      "id": 167,
+      "addr": "$93F8"
+    },
+    {
+      "id": 168,
+      "addr": "$9421"
+    },
+    {
+      "id": 169,
+      "addr": "$9444"
+    },
+    {
+      "id": 170,
+      "addr": "$9475"
+    },
+    {
+      "id": 171,
+      "addr": "$948E"
+    },
+    {
+      "id": 172,
+      "addr": "$94D3"
+    },
+    {
+      "id": 173,
+      "addr": "$94E1"
+    },
+    {
+      "id": 174,
+      "addr": "$954B"
+    },
+    {
+      "id": 175,
+      "addr": "$958C"
+    },
+    {
+      "id": 176,
+      "addr": "$959F"
+    },
+    {
+      "id": 177,
+      "addr": "$95BC"
+    },
+    {
+      "id": 178,
+      "addr": "$95E1"
+    },
+    {
+      "id": 179,
+      "addr": "$960A"
+    },
+    {
+      "id": 180,
+      "addr": "$9664"
+    },
+    {
+      "id": 181,
+      "addr": "$9674"
+    },
+    {
+      "id": 182,
+      "addr": "$9683"
+    },
+    {
+      "id": 183,
+      "addr": "$968B"
+    },
+    {
+      "id": 184,
+      "addr": "$96BD"
+    },
+    {
+      "id": 185,
+      "addr": "$96DA"
+    },
+    {
+      "id": 186,
+      "addr": "$96FC"
+    },
+    {
+      "id": 187,
+      "addr": "$9711"
+    },
+    {
+      "id": 188,
+      "addr": "$9711"
+    },
+    {
+      "id": 189,
+      "addr": "$9733"
+    },
+    {
+      "id": 190,
+      "addr": "$973F"
+    },
+    {
+      "id": 191,
+      "addr": "$9760"
+    },
+    {
+      "id": 192,
+      "addr": "$97AC"
+    },
+    {
+      "id": 193,
+      "addr": "$97AC"
+    },
+    {
+      "id": 194,
+      "addr": "$97C8"
+    },
+    {
+      "id": 195,
+      "addr": "$97E5"
+    },
+    {
+      "id": 196,
+      "addr": "$97FD"
+    },
+    {
+      "id": 197,
+      "addr": "$9827"
+    },
+    {
+      "id": 198,
+      "addr": "$982A"
+    },
+    {
+      "id": 199,
+      "addr": "$983C"
+    },
+    {
+      "id": 200,
+      "addr": "$985F"
+    },
+    {
+      "id": 201,
+      "addr": "$985F"
+    },
+    {
+      "id": 202,
+      "addr": "$985F"
+    },
+    {
+      "id": 203,
+      "addr": "$9873"
+    },
+    {
+      "id": 204,
+      "addr": "$9873"
+    },
+    {
+      "id": 205,
+      "addr": "$98E0"
+    },
+    {
+      "id": 206,
+      "addr": "$9905"
+    },
+    {
+      "id": 207,
+      "addr": "$9917"
+    },
+    {
+      "id": 208,
+      "addr": "$9948"
+    },
+    {
+      "id": 209,
+      "addr": "$9948"
+    },
+    {
+      "id": 210,
+      "addr": "$99C3"
+    },
+    {
+      "id": 211,
+      "addr": "$99D5"
+    },
+    {
+      "id": 212,
+      "addr": "$9A21"
+    },
+    {
+      "id": 213,
+      "addr": "$9A75"
+    },
+    {
+      "id": 214,
+      "addr": "$9A9D"
+    },
+    {
+      "id": 215,
+      "addr": "$9ABA"
+    },
+    {
+      "id": 216,
+      "addr": "$9AEC"
+    },
+    {
+      "id": 217,
+      "addr": "$9B0E"
+    },
+    {
+      "id": 218,
+      "addr": "$9B25"
+    },
+    {
+      "id": 219,
+      "addr": "$9B4B"
+    },
+    {
+      "id": 220,
+      "addr": "$9B60"
+    },
+    {
+      "id": 221,
+      "addr": "$9B79"
+    },
+    {
+      "id": 222,
+      "addr": "$9B8C"
+    },
+    {
+      "id": 223,
+      "addr": "$9B9B"
+    },
+    {
+      "id": 224,
+      "addr": "$9BA5"
+    },
+    {
+      "id": 225,
+      "addr": "$9BB0"
+    },
+    {
+      "id": 226,
+      "addr": "$9BC8"
+    },
+    {
+      "id": 227,
+      "addr": "$9BDA"
+    },
+    {
+      "id": 228,
+      "addr": "$9BED"
+    },
+    {
+      "id": 229,
+      "addr": "$9C86"
+    },
+    {
+      "id": 230,
+      "addr": "$9CA3"
+    },
+    {
+      "id": 231,
+      "addr": "$9CC1"
+    },
+    {
+      "id": 232,
+      "addr": "$9CDD"
+    },
+    {
+      "id": 233,
+      "addr": "$9D0D"
+    },
+    {
+      "id": 234,
+      "addr": "$9D32"
+    },
+    {
+      "id": 235,
+      "addr": "$9D6A"
+    },
+    {
+      "id": 236,
+      "addr": "$9D70"
+    },
+    {
+      "id": 237,
+      "addr": "$9D7A"
+    },
+    {
+      "id": 238,
+      "addr": "$9D9E"
+    },
+    {
+      "id": 239,
+      "addr": "$9DBF"
+    },
+    {
+      "id": 240,
+      "addr": "$9DE6"
+    },
+    {
+      "id": 241,
+      "addr": "$9DFB"
+    },
+    {
+      "id": 242,
+      "addr": "$9E0E"
+    },
+    {
+      "id": 243,
+      "addr": "$9E4B"
+    },
+    {
+      "id": 244,
+      "addr": "$9E75"
+    },
+    {
+      "id": 245,
+      "addr": "$9EAA"
+    },
+    {
+      "id": 246,
+      "addr": "$9ED0"
+    },
+    {
+      "id": 247,
+      "addr": "$9F67"
+    },
+    {
+      "id": 248,
+      "addr": "$9F6F"
+    },
+    {
+      "id": 249,
+      "addr": "$9F89"
+    },
+    {
+      "id": 250,
+      "addr": "$9F9D"
+    },
+    {
+      "id": 251,
+      "addr": "$9FB7"
+    },
+    {
+      "id": 252,
+      "addr": "$9FC7"
+    },
+    {
+      "id": 253,
+      "addr": "$9FCD"
+    },
+    {
+      "id": 254,
+      "addr": "$9FE5"
+    },
+    {
+      "id": 255,
+      "addr": "$9FFC"
+    },
+    {
+      "id": 256,
+      "addr": "$A016"
+    },
+    {
+      "id": 257,
+      "addr": "$A054"
+    },
+    {
+      "id": 258,
+      "addr": "$A078"
+    },
+    {
+      "id": 259,
+      "addr": "$A09C"
+    },
+    {
+      "id": 260,
+      "addr": "$A0B2"
+    },
+    {
+      "id": 261,
+      "addr": "$A0D4"
+    },
+    {
+      "id": 262,
+      "addr": "$A14B"
+    },
+    {
+      "id": 263,
+      "addr": "$A171"
+    },
+    {
+      "id": 264,
+      "addr": "$A1AD"
+    },
+    {
+      "id": 265,
+      "addr": "$A1C9"
+    },
+    {
+      "id": 266,
+      "addr": "$A1DF"
+    },
+    {
+      "id": 267,
+      "addr": "$A221"
+    },
+    {
+      "id": 268,
+      "addr": "$A23C"
+    },
+    {
+      "id": 269,
+      "addr": "$A25B"
+    },
+    {
+      "id": 270,
+      "addr": "$A26A"
+    },
+    {
+      "id": 271,
+      "addr": "$A289"
+    },
+    {
+      "id": 272,
+      "addr": "$A298"
+    },
+    {
+      "id": 273,
+      "addr": "$A2B7"
+    },
+    {
+      "id": 274,
+      "addr": "$A2F6"
+    },
+    {
+      "id": 275,
+      "addr": "$A30A"
+    },
+    {
+      "id": 276,
+      "addr": "$A320"
+    },
+    {
+      "id": 277,
+      "addr": "$A339"
+    },
+    {
+      "id": 278,
+      "addr": "$A341"
+    },
+    {
+      "id": 279,
+      "addr": "$A383"
+    },
+    {
+      "id": 280,
+      "addr": "$A3A8"
+    },
+    {
+      "id": 281,
+      "addr": "$A3D5"
+    },
+    {
+      "id": 282,
+      "addr": "$A3F0"
+    },
+    {
+      "id": 283,
+      "addr": "$A3F9"
+    },
+    {
+      "id": 284,
+      "addr": "$A408"
+    },
+    {
+      "id": 285,
+      "addr": "$A40D"
+    },
+    {
+      "id": 286,
+      "addr": "$A42C"
+    },
+    {
+      "id": 287,
+      "addr": "$A465"
+    },
+    {
+      "id": 288,
+      "addr": "$A47F"
+    },
+    {
+      "id": 289,
+      "addr": "$A4AD"
+    },
+    {
+      "id": 290,
+      "addr": "$A4F8"
+    },
+    {
+      "id": 291,
+      "addr": "$A529"
+    },
+    {
+      "id": 292,
+      "addr": "$A551"
+    },
+    {
+      "id": 293,
+      "addr": "$A575"
+    },
+    {
+      "id": 294,
+      "addr": "$A59D"
+    },
+    {
+      "id": 295,
+      "addr": "$A5E8"
+    },
+    {
+      "id": 296,
+      "addr": "$A60C"
+    },
+    {
+      "id": 297,
+      "addr": "$A630"
+    },
+    {
+      "id": 298,
+      "addr": "$A64E"
+    },
+    {
+      "id": 299,
+      "addr": "$A6B3"
+    },
+    {
+      "id": 300,
+      "addr": "$A6C1"
+    },
+    {
+      "id": 301,
+      "addr": "$A6E5"
+    },
+    {
+      "id": 302,
+      "addr": "$A733"
+    },
+    {
+      "id": 303,
+      "addr": "$A7BB"
+    },
+    {
+      "id": 304,
+      "addr": "$A7F0"
+    },
+    {
+      "id": 305,
+      "addr": "$A815"
+    },
+    {
+      "id": 306,
+      "addr": "$A835"
+    },
+    {
+      "id": 307,
+      "addr": "$A84C"
+    },
+    {
+      "id": 308,
+      "addr": "$A86C"
+    },
+    {
+      "id": 309,
+      "addr": "$A87E"
+    },
+    {
+      "id": 310,
+      "addr": "$A88D"
+    },
+    {
+      "id": 311,
+      "addr": "$A8AC"
+    },
+    {
+      "id": 312,
+      "addr": "$A8B5"
+    },
+    {
+      "id": 313,
+      "addr": "$A8BF"
+    },
+    {
+      "id": 314,
+      "addr": "$A8D7"
+    },
+    {
+      "id": 315,
+      "addr": "$A8E1"
+    },
+    {
+      "id": 316,
+      "addr": "$A8F6"
+    },
+    {
+      "id": 317,
+      "addr": "$A924"
+    },
+    {
+      "id": 318,
+      "addr": "$A92E"
+    },
+    {
+      "id": 319,
+      "addr": "$A940"
+    },
+    {
+      "id": 320,
+      "addr": "$A94B"
+    },
+    {
+      "id": 321,
+      "addr": "$A988"
+    },
+    {
+      "id": 322,
+      "addr": "$A998"
+    },
+    {
+      "id": 323,
+      "addr": "$A9B5"
+    },
+    {
+      "id": 324,
+      "addr": "$A9C6"
+    },
+    {
+      "id": 325,
+      "addr": "$A9DC"
+    },
+    {
+      "id": 326,
+      "addr": "$AA2B"
+    },
+    {
+      "id": 327,
+      "addr": "$AA37"
+    },
+    {
+      "id": 328,
+      "addr": "$AA4F"
+    },
+    {
+      "id": 329,
+      "addr": "$AA60"
+    },
+    {
+      "id": 330,
+      "addr": "$AA9F"
+    },
+    {
+      "id": 331,
+      "addr": "$AAB3"
+    },
+    {
+      "id": 332,
+      "addr": "$AAB3"
+    },
+    {
+      "id": 333,
+      "addr": "$AACA"
+    },
+    {
+      "id": 334,
+      "addr": "$AAEF"
+    },
+    {
+      "id": 335,
+      "addr": "$AAFC"
+    },
+    {
+      "id": 336,
+      "addr": "$AB51"
+    },
+    {
+      "id": 337,
+      "addr": "$AB6F"
+    },
+    {
+      "id": 338,
+      "addr": "$AB9B"
+    },
+    {
+      "id": 339,
+      "addr": "$ABB9"
+    },
+    {
+      "id": 340,
+      "addr": "$ABCB"
+    },
+    {
+      "id": 341,
+      "addr": "$ABE9"
+    },
+    {
+      "id": 342,
+      "addr": "$AC24"
+    },
+    {
+      "id": 343,
+      "addr": "$AC3E"
+    },
+    {
+      "id": 344,
+      "addr": "$AC82"
+    },
+    {
+      "id": 345,
+      "addr": "$ACBC"
+    },
+    {
+      "id": 346,
+      "addr": "$ACC9"
+    },
+    {
+      "id": 347,
+      "addr": "$ACE5"
+    },
+    {
+      "id": 348,
+      "addr": "$AD07"
+    },
+    {
+      "id": 349,
+      "addr": "$AD1C"
+    },
+    {
+      "id": 350,
+      "addr": "$AD4D"
+    },
+    {
+      "id": 351,
+      "addr": "$AD9A"
+    },
+    {
+      "id": 352,
+      "addr": "$ADBE"
+    },
+    {
+      "id": 353,
+      "addr": "$ADC8"
+    },
+    {
+      "id": 354,
+      "addr": "$ADF0"
+    },
+    {
+      "id": 355,
+      "addr": "$AE0D"
+    },
+    {
+      "id": 356,
+      "addr": "$AE4B"
+    },
+    {
+      "id": 357,
+      "addr": "$AE68"
+    },
+    {
+      "id": 358,
+      "addr": "$AE82"
+    },
+    {
+      "id": 359,
+      "addr": "$AE8C"
+    },
+    {
+      "id": 360,
+      "addr": "$AE96"
+    },
+    {
+      "id": 361,
+      "addr": "$AEA8"
+    },
+    {
+      "id": 362,
+      "addr": "$AEBD"
+    },
+    {
+      "id": 363,
+      "addr": "$AECD"
+    },
+    {
+      "id": 364,
+      "addr": "$AEEF"
+    },
+    {
+      "id": 365,
+      "addr": "$AF25"
+    },
+    {
+      "id": 366,
+      "addr": "$AF42"
+    },
+    {
+      "id": 367,
+      "addr": "$AF54"
+    },
+    {
+      "id": 368,
+      "addr": "$AF75"
+    },
+    {
+      "id": 369,
+      "addr": "$AFA0"
+    },
+    {
+      "id": 370,
+      "addr": "$AFAB"
+    },
+    {
+      "id": 371,
+      "addr": "$AFB4"
+    },
+    {
+      "id": 372,
+      "addr": "$AFE0"
+    },
+    {
+      "id": 373,
+      "addr": "$B023"
+    },
+    {
+      "id": 374,
+      "addr": "$B057"
+    },
+    {
+      "id": 375,
+      "addr": "$B05F"
+    },
+    {
+      "id": 376,
+      "addr": "$B067"
+    },
+    {
+      "id": 377,
+      "addr": "$B087"
+    },
+    {
+      "id": 378,
+      "addr": "$B091"
+    },
+    {
+      "id": 379,
+      "addr": "$B0CE"
+    },
+    {
+      "id": 380,
+      "addr": "$B0FB"
+    },
+    {
+      "id": 381,
+      "addr": "$B119"
+    },
+    {
+      "id": 382,
+      "addr": "$B142"
+    },
+    {
+      "id": 383,
+      "addr": "$B163"
+    },
+    {
+      "id": 384,
+      "addr": "$B16D"
+    },
+    {
+      "id": 385,
+      "addr": "$B1A6"
+    },
+    {
+      "id": 386,
+      "addr": "$B1B4"
+    },
+    {
+      "id": 387,
+      "addr": "$B1D8"
+    },
+    {
+      "id": 388,
+      "addr": "$B1FC"
+    },
+    {
+      "id": 389,
+      "addr": "$B205"
+    },
+    {
+      "id": 390,
+      "addr": "$B245"
+    },
+    {
+      "id": 391,
+      "addr": "$B26E"
+    },
+    {
+      "id": 392,
+      "addr": "$B276"
+    },
+    {
+      "id": 393,
+      "addr": "$B2ED"
+    },
+    {
+      "id": 394,
+      "addr": "$B2ED"
+    },
+    {
+      "id": 395,
+      "addr": "$B348"
+    },
+    {
+      "id": 396,
+      "addr": "$B36E"
+    },
+    {
+      "id": 397,
+      "addr": "$B38F"
+    },
+    {
+      "id": 398,
+      "addr": "$B3A5"
+    },
+    {
+      "id": 399,
+      "addr": "$B3EA"
+    },
+    {
+      "id": 400,
+      "addr": "$B41D"
+    },
+    {
+      "id": 401,
+      "addr": "$B47B"
+    },
+    {
+      "id": 402,
+      "addr": "$B4F3"
+    },
+    {
+      "id": 403,
+      "addr": "$B4F3"
+    },
+    {
+      "id": 404,
+      "addr": "$B509"
+    },
+    {
+      "id": 405,
+      "addr": "$B522"
+    },
+    {
+      "id": 406,
+      "addr": "$B52C"
+    },
+    {
+      "id": 407,
+      "addr": "$B541"
+    },
+    {
+      "id": 408,
+      "addr": "$B550"
+    },
+    {
+      "id": 409,
+      "addr": "$B57F"
+    },
+    {
+      "id": 410,
+      "addr": "$B587"
+    },
+    {
+      "id": 411,
+      "addr": "$B5A6"
+    },
+    {
+      "id": 412,
+      "addr": "$B610"
+    },
+    {
+      "id": 413,
+      "addr": "$B62E"
+    },
+    {
+      "id": 414,
+      "addr": "$B654"
+    },
+    {
+      "id": 415,
+      "addr": "$B670"
+    },
+    {
+      "id": 416,
+      "addr": "$B679"
+    },
+    {
+      "id": 417,
+      "addr": "$B6C8"
+    },
+    {
+      "id": 418,
+      "addr": "$B6DA"
+    },
+    {
+      "id": 419,
+      "addr": "$B702"
+    },
+    {
+      "id": 420,
+      "addr": "$B712"
+    },
+    {
+      "id": 421,
+      "addr": "$B71C"
+    },
+    {
+      "id": 422,
+      "addr": "$B737"
+    },
+    {
+      "id": 423,
+      "addr": "$B755"
+    },
+    {
+      "id": 424,
+      "addr": "$B77D"
+    },
+    {
+      "id": 425,
+      "addr": "$B787"
+    },
+    {
+      "id": 426,
+      "addr": "$B797"
+    },
+    {
+      "id": 427,
+      "addr": "$B797"
+    },
+    {
+      "id": 428,
+      "addr": "$B797"
+    },
+    {
+      "id": 429,
+      "addr": "$B797"
+    },
+    {
+      "id": 430,
+      "addr": "$B7AE"
+    },
+    {
+      "id": 431,
+      "addr": "$B7C0"
+    },
+    {
+      "id": 432,
+      "addr": "$B821"
+    },
+    {
+      "id": 433,
+      "addr": "$B82B"
+    },
+    {
+      "id": 434,
+      "addr": "$B883"
+    },
+    {
+      "id": 435,
+      "addr": "$B89B"
+    },
+    {
+      "id": 436,
+      "addr": "$B8D5"
+    },
+    {
+      "id": 437,
+      "addr": "$B8E0"
+    },
+    {
+      "id": 438,
+      "addr": "$B912"
+    },
+    {
+      "id": 439,
+      "addr": "$B93A"
+    },
+    {
+      "id": 440,
+      "addr": "$B97C"
+    },
+    {
+      "id": 441,
+      "addr": "$B99E"
+    },
+    {
+      "id": 442,
+      "addr": "$B9A1"
+    },
+    {
+      "id": 443,
+      "addr": "$B9BA"
+    },
+    {
+      "id": 444,
+      "addr": "$BA0F"
+    },
+    {
+      "id": 445,
+      "addr": "$BA0F"
+    },
+    {
+      "id": 446,
+      "addr": "$BA31"
+    },
+    {
+      "id": 447,
+      "addr": "$BAE1"
+    },
+    {
+      "id": 448,
+      "addr": "$BB18"
+    },
+    {
+      "id": 449,
+      "addr": "$BB18"
+    },
+    {
+      "id": 450,
+      "addr": "$BBDD"
+    },
+    {
+      "id": 451,
+      "addr": "$BC01"
+    },
+    {
+      "id": 452,
+      "addr": "$BC23"
+    },
+    {
+      "id": 453,
+      "addr": "$BC37"
+    },
+    {
+      "id": 454,
+      "addr": "$BC4B"
+    },
+    {
+      "id": 455,
+      "addr": "$BC61"
+    },
+    {
+      "id": 456,
+      "addr": "$BC81"
+    },
+    {
+      "id": 457,
+      "addr": "$BC9B"
+    },
+    {
+      "id": 458,
+      "addr": "$BCC4"
+    },
+    {
+      "id": 459,
+      "addr": "$BCD2"
+    },
+    {
+      "id": 460,
+      "addr": "$BCDE"
+    },
+    {
+      "id": 461,
+      "addr": "$BCFA"
+    },
+    {
+      "id": 462,
+      "addr": "$BD04"
+    },
+    {
+      "id": 463,
+      "addr": "$BD35"
+    },
+    {
+      "id": 464,
+      "addr": "$BD84"
+    },
+    {
+      "id": 465,
+      "addr": "$BD8E"
+    },
+    {
+      "id": 466,
+      "addr": "$BD8E"
+    },
+    {
+      "id": 467,
+      "addr": "$BD97"
+    },
+    {
+      "id": 468,
+      "addr": "$BD9F"
+    },
+    {
+      "id": 469,
+      "addr": "$BDC0"
+    },
+    {
+      "id": 470,
+      "addr": "$BDC9"
+    },
+    {
+      "id": 471,
+      "addr": "$BDDD"
+    },
+    {
+      "id": 472,
+      "addr": "$BDE8"
+    },
+    {
+      "id": 473,
+      "addr": "$BDE8"
+    },
+    {
+      "id": 474,
+      "addr": "$BDE8"
+    },
+    {
+      "id": 475,
+      "addr": "$BDE8"
+    },
+    {
+      "id": 476,
+      "addr": "$BDE8"
+    },
+    {
+      "id": 477,
+      "addr": "$BDE8"
+    },
+    {
+      "id": 478,
+      "addr": "$BDE8"
+    },
+    {
+      "id": 479,
+      "addr": "$BDE8"
+    },
+    {
+      "id": 480,
+      "addr": "$BE30"
+    },
+    {
+      "id": 481,
+      "addr": "$BE54"
+    },
+    {
+      "id": 482,
+      "addr": "$BE90"
+    },
+    {
+      "id": 483,
+      "addr": "$BED1"
+    },
+    {
+      "id": 484,
+      "addr": "$BF0C"
+    },
+    {
+      "id": 485,
+      "addr": "$BF0C"
+    },
+    {
+      "id": 486,
+      "addr": "$BF0C"
+    },
+    {
+      "id": 487,
+      "addr": "$BF0C"
+    }
+  ],
+  "strings": [
+    {
+      "addr": "$83E8",
+      "raw_hex": "f032612e90e3c09ff033ec",
+      "en": "There's no one there.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$83F3",
+      "raw_hex": "f6fb2e34302d32373433ec",
+      "en": "{OFF_4C_4B_2}{BR}searched.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$83FE",
+      "raw_hex": "d0a4ee22fbf0e3f037ec",
+      "en": "But found{BR}nothing.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8408",
+      "raw_hex": "ee4c8e2230fb2f2d3430ce4932f0e52e2fec",
+      "en": "And found a{BR}treasure chest.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$841A",
+      "raw_hex": "182f90a3343c3f2f68ec",
+      "en": "It was empty.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8424",
+      "raw_hex": "f86282fbee54ec",
+      "en": "{ASM:$8262}{BR}obtained.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$842B",
+      "raw_hex": "f86282fbee22ec",
+      "en": "{ASM:$8262}{BR}found.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8432",
+      "raw_hex": "d0a4f2a8612efbf054902bee23fbf0abee3c63fd223ef0f0d037ee76fbf0839065d0e8c0e6d08ef0e637f0eb33ec",
+      "en": "But Liu Bei's{BR}Army can't carry{BR}anymore.\nSomething else{BR}will have to be left behind.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8460",
+      "raw_hex": "f5fbce08c065f0abf037ec",
+      "en": "{OFF_4A}{BR}doesn't have anything.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$846B",
+      "raw_hex": "f5fbf0b033b3ec",
+      "en": "{OFF_4A}{BR}used {OFF_6E_4D}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8472",
+      "raw_hex": "d0a4f0e3c037ee09ec",
+      "en": "But nothing happened.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$847B",
+      "raw_hex": "f5fb37d0e0f0e6343dae1033fbf0a2902bee3dec",
+      "en": "{OFF_4A}{BR}has been injured{BR}and can't move.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$848F",
+      "raw_hex": "f4fbd02bee23fbf0abee3cec",
+      "en": "{OFF_4C_4B}{BR}can't carry{BR}anymore.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$849B",
+      "raw_hex": "f5fb37f0a23433b3fbce4af0e8fdf4ec",
+      "en": "{OFF_4A}{BR}handed {OFF_6E_4D}{BR}over to\n{OFF_4C_4B}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$84AB",
+      "raw_hex": "f5fbf02b90bdf0eaec",
+      "en": "{OFF_4A}{BR}can't use it.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$84B4",
+      "raw_hex": "d5c0e1ee8c3f3433b05ffbf3ec",
+      "en": "{OFF_4A} is equipped with{BR}{OFF_6E_4D}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$84C1",
+      "raw_hex": "f5fb37d0e02ef0e8663433fbf3ec",
+      "en": "{OFF_4A}{BR}has stowed{BR}{OFF_6E_4D}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$84CF",
+      "raw_hex": "f0a86133b0e62f2f342dae73fbf0eaebee1f8e42c0ea3bf0f2342dec",
+      "en": "You'd better keep{BR}it. We'll need it later.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$84EB",
+      "raw_hex": "f5fb37d0e0ee743f3433fbf3ec",
+      "en": "{OFF_4A}{BR}has dropped{BR}{OFF_6E_4D}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$84F8",
+      "raw_hex": "d5c0e1ee23f0eb36fbf3fdee033b68ec",
+      "en": "{OFF_4A} is carrying{BR}{OFF_6E_4D}\ndifferently.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8508",
+      "raw_hex": "d5c0e1d0a630322ff0eb36fbee51ec",
+      "en": "{OFF_4A} is the acting{BR}tactician.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8517",
+      "raw_hex": "f5fb2d342e38363d3433b0e0fbee51ec",
+      "en": "{OFF_4A}{BR}resigned as{BR}tactician.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8527",
+      "raw_hex": "f5fb37d0e0f0e6343dae1033fbf0a2902bee3dec",
+      "en": "{OFF_4A}{BR}has been injured{BR}and can't move.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$853B",
+      "raw_hex": "f5fbee50fbd3f0e8fdf4ec",
+      "en": "{OFF_4A}{BR}transferred{BR}{OFF_6E_4D} to\n{OFF_4C_4B}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8546",
+      "raw_hex": "f4fbf0e83e3ab3fbf066fdf5ec",
+      "en": "{OFF_4C_4B}{BR}took {OFF_6E_4D}{BR}from\n{OFF_4A}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8553",
+      "raw_hex": "f6fbee50fbd3f066fdd5c0e8f4ec",
+      "en": "{OFF_4C_4B_2}{BR}transferred{BR}{OFF_6E_4D} from\n{OFF_4A} to {OFF_4C_4B}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8561",
+      "raw_hex": "f6fbee50fbd3f066fdf5fbd05ac0e8f4ec",
+      "en": "{OFF_4C_4B_2}{BR}transferred{BR}{OFF_6E_4D} from\n{OFF_4A}{BR}back to {OFF_4C_4B}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8572",
+      "raw_hex": "d6f0f433fbf5fbce74f3ec",
+      "en": "{OFF_4C_4B_2} had{BR}{OFF_4A}{BR}drop {OFF_6E_4D}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$857D",
+      "raw_hex": "d6c08ed366c05bd0eaf0a3ec",
+      "en": "{OFF_4C_4B_2} left {OFF_6E_4D} where it was.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8589",
+      "raw_hex": "ce6cc00cf0838e23f0ea7bff",
+      "en": "Which general will carry it?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8595",
+      "raw_hex": "f0739083c0e5ce6bf0e637f0eb337bff",
+      "en": "What will he leave behind?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$85A5",
+      "raw_hex": "f5fbee743f3433fbd3f0a2fdf0e83e3a0af8b6d5ec",
+      "en": "{OFF_4A}{BR}dropped{BR}{OFF_6E_4D} and\ntook {ASM:$D5B6}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$85BA",
+      "raw_hex": "d6f0e83e3afbd3c066f5fdf0a28e7ac0b7f8b6d5ec",
+      "en": "{OFF_4C_4B_2} took{BR}{OFF_6E_4D} from {OFF_4A}\nand gave him {ASM:$D5B6}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$85CF",
+      "raw_hex": "f056902bc0e6f0b033b05bec",
+      "en": "That can't be used here.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$85DB",
+      "raw_hex": "d5c0e13467f0f4642e2f3433ec",
+      "en": "{OFF_4A} is exhausted.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$85E8",
+      "raw_hex": "f2a8612eb055fb37d0e0f0e6343db0e82ff0aa68fbf0093433ec",
+      "en": "Liu Bei's army{BR}has been totally{BR}destroyed.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8602",
+      "raw_hex": "f2a8612eb055fbf0acf0e32f0a2ef0f3ee32fbf0ab8e3cf0f03dec",
+      "en": "Liu Bei's army{BR}cannot support{BR}any more men.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$861D",
+      "raw_hex": "f4612efbf0e23bee9a2d2eb065fb2d3432ee4a3433b0a6382dfdee04ec",
+      "en": "{OFF_4C_4B}'s{BR}soldiers have{BR}recovered their\nstrength.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$863A",
+      "raw_hex": "f4612efbcee4c065f0e5303b3433ec",
+      "en": "{OFF_4C_4B}'s{BR}wounds have healed.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8649",
+      "raw_hex": "f3612efbce1337d0e0663e2d3dfbf0e935ec",
+      "en": "{OFF_6E_4D}'s{BR}effect has worn{BR}off.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$865B",
+      "raw_hex": "f2a8612eb055fb37d0e0ee5e33b09ffb2eceafee25ec",
+      "en": "Liu Bei's army{BR}has advanced one{BR}skill level.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8671",
+      "raw_hex": "f5612efbf055909637c0e0f80ad7b0e23bee9a2d2eec",
+      "en": "{OFF_4A}'s{BR}army now has {ASM:$D70A} soldiers.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8687",
+      "raw_hex": "f5ff",
+      "en": "{OFF_4A}{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8689",
+      "raw_hex": "ceddc0a6f88ad5ae64ec",
+      "en": "learned the {ASM:$D58A} tactic.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8693",
+      "raw_hex": "f2a8612eb054fb2d342f2d34f0f23433ec",
+      "en": "Liu Bei's Army{BR}retreated.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$86A4",
+      "raw_hex": "f0a48e3ac05eee4aee2cec",
+      "en": "But they were overtaken.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$86AF",
+      "raw_hex": "d5c0e1ee57f0eb36ec",
+      "en": "{OFF_4A} is approaching.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$86B8",
+      "raw_hex": "f5fb37d0e0eedbfbee143433ec",
+      "en": "{OFF_4A}{BR}has suddenly{BR}appeared.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$86C5",
+      "raw_hex": "f5612efbf020ec",
+      "en": "{OFF_4A}'s{BR}attack.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$86CC",
+      "raw_hex": "f0a59020c0a3eedcec",
+      "en": "The attack was repelled.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$86D5",
+      "raw_hex": "f5fbd09cf0e5ce96ee8aec",
+      "en": "{OFF_4A}{BR}did heavy damage.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$86E0",
+      "raw_hex": "f4fbf0e83e3ab0e5ee96fbee8aec",
+      "en": "{OFF_4C_4B}{BR}took heavy{BR}damage.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$86EE",
+      "raw_hex": "d5c0e1ee61f0eb36ec",
+      "en": "{OFF_4A} is defending.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$86F7",
+      "raw_hex": "2634b01a34330af80ad7fbf859d5fbf0e23bee9a2d2eec",
+      "en": "We defeated {ASM:$D70A}{BR}{ASM:$D559}{BR}soldiers.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$870E",
+      "raw_hex": "f80ad7b0e9fbf4612efbf0e23bee9a2d2eb05efdf01a3433ec",
+      "en": "{ASM:$D70A} of{BR}{OFF_4C_4B}'s{BR}soldiers were\ndefeated.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8727",
+      "raw_hex": "f5fb65303d2c64f0e1f0e533fbf4ec",
+      "en": "{OFF_4A}{BR}vanquished{BR}{OFF_4C_4B}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8736",
+      "raw_hex": "f4fb37d0e0f0e6343d0a2df0bc3433fbf0edfdf5ec",
+      "en": "{OFF_4C_4B}{BR}has been routed{BR}by\n{OFF_4A}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$874B",
+      "raw_hex": "f2a8612eb054fb37d0e032f0ec2c64342d3433fbf4ec",
+      "en": "Liu Bei's Army{BR}has conquered{BR}{OFF_4C_4B}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8761",
+      "raw_hex": "f2a8612eb054fb37d0e0f0e6343dae4ac076f0edfdf4ec",
+      "en": "Liu Bei's Army{BR}has been overcome by\n{OFF_4C_4B}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8778",
+      "raw_hex": "2634b0e72f0af8c099fbf0d6ebeea262fbf8209ab0e73b33fdeea490a2f8499afb2df0f238f0ec2eec",
+      "en": "We got {ASM:$99C0}{BR}exp. points,{BR}{ASM:$9A20} gold\ncoins and {ASM:$9A49}{BR}rations.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$87A1",
+      "raw_hex": "2634b0e72f0af8c099fbf0d6ebcea2c0a2f8209ab0e73b33fdeea4ec",
+      "en": "We got {ASM:$99C0}{BR}exp. points and {ASM:$9A20} gold\ncoins.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$87BD",
+      "raw_hex": "ee677a90a8eeb2fbee35905bc0b2f8b591b0e73b338ea43f342dfdee27eb2237d0aa18fb3f2d343fd0b1c060ee457bfbf95991",
+      "en": "Welcome! You may{BR}stay here for {ASM:$91B5} gold coins per\nnight. Shall I{BR}prepare your room?{BR}{JMP:$9159}",
+      "vi": ""
+    },
+    {
+      "addr": "$87F0",
+      "raw_hex": "1e1aebf0a490a966f0ec612ffbd07ef0abc03732f0e5303f342dec",
+      "en": "OK. But you won't{BR}find anything cheaper.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$880B",
+      "raw_hex": "f0a8ceb1300a31c0ea2e373e2d2f90e9ee2663fbf05c90e1303db0eb3d62fdf0e32f0a300a2e2fee4bec",
+      "en": "You're a bit short of money.{BR}This is an inn,\nnot a stable.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8835",
+      "raw_hex": "ce40ee27ec",
+      "en": "Good night.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$883A",
+      "raw_hex": "ce40ee0aeb18fbf07090a9f0613433fbf06aec",
+      "en": "Good morning. I{BR}hope you rested{BR}well.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$884D",
+      "raw_hex": "ee67ebd0d818fbee4390a9c06dee4d7bfbf96792",
+      "en": "Welcome. May I{BR}sell you some provisions?{BR}{JMP:$9267}",
+      "vi": ""
+    },
+    {
+      "addr": "$8861",
+      "raw_hex": "d02ff0a9eaf0d7ec",
+      "en": "Thank you, sir.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8869",
+      "raw_hex": "d0b8f039ebc0a8f03b9065c026ee2690b2f057ec",
+      "en": "I'm sorry. You don't have enough money for that.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$887D",
+      "raw_hex": "ee95ea66f0e53d0a18b0acfbf0e53b3fb0a9eac0a9d07a66d05beeadec",
+      "en": "Well, when I can{BR}help you, you know where I am.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$889A",
+      "raw_hex": "ee67eb18b065fbf09d68b080fbf0182eebd073f0acfd188e43f0a97bfbf9248e",
+      "en": "Welcome. I have{BR}many fine{BR}weapons. What can\nI sell you?{BR}{JMP:$8E24}",
+      "vi": ""
+    },
+    {
+      "addr": "$88BA",
+      "raw_hex": "ee4c90bbd083c0e6ee23f0eb36b0577bff",
+      "en": "And who will be carrying that?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$88CB",
+      "raw_hex": "f5fbf02b8e23c0abee3cec",
+      "en": "{OFF_4A}{BR}can't carry any more.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$88D6",
+      "raw_hex": "d02ff0a963fb103d68d037ee767bff",
+      "en": "Thank you.{BR}Anything else?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$88E5",
+      "raw_hex": "f07390ac18b0b6fbf0a97bfbf9248e",
+      "en": "What can I get{BR}you?{BR}{JMP:$8E24}",
+      "vi": ""
+    },
+    {
+      "addr": "$88F4",
+      "raw_hex": "123ed0f0f0ebead076f0eb63fbd0b830b0f02d32f0f43d2f63fbeeb390a9ee97f0eb36fd3e2dae43f0eb367bfbf9b08e",
+      "en": "Come in, come in.{BR}I'm a merchant.{BR}Are you buying\nor selling?{BR}{JMP:$8EB0}",
+      "vi": ""
+    },
+    {
+      "addr": "$8924",
+      "raw_hex": "f0ba90e1ee23f0eb36fbd0a6f0f02d3237f0a2f0e1347bff",
+      "en": "Who is carrying{BR}the merchandise?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$893C",
+      "raw_hex": "ce6cf0ea343c7bff",
+      "en": "Which item?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8944",
+      "raw_hex": "f5fb37d0e0f0e3d037c0e8ee43ec",
+      "en": "{OFF_4A}{BR}has nothing to sell.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8952",
+      "raw_hex": "f3eeb0fbf07d906fc0a9f80ad7b0e73b33aea463fd1334303b7bff",
+      "en": "{OFF_6E_4D}...{BR}I'll give you {ASM:$D70A} gold coins.\nDeal?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$896D",
+      "raw_hex": "133e90a9c065f0abf0378e76c0e8ee437bff",
+      "en": "Do you have anything else to sell?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$897F",
+      "raw_hex": "ce95f0a63deaf0e1fbd033f0abc037ee7690a9ee28fdf05990e8ee437bff",
+      "en": "Well then, is{BR}there anything else you would\nlike to sell?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$899D",
+      "raw_hex": "1d3832340a333ef0eb36fb31642ef0eb342e2eb05ffbf0a9ec",
+      "en": "Nice doing{BR}business with{BR}you.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$89B6",
+      "raw_hex": "f663fbf07390ac180a333eb0b2fbf0a97bfbf9cd92",
+      "en": "{OFF_4C_4B_2}.{BR}What can I do for{BR}you?{BR}{JMP:$92CD}",
+      "vi": ""
+    },
+    {
+      "addr": "$89CB",
+      "raw_hex": "f0ba612e0a3f2df0e9383b34fbee2890a9d059c0e8f0b47bff",
+      "en": "Who's profile{BR}would you like to see?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$89E4",
+      "raw_hex": "1d3e909fc0e1eed9ec",
+      "en": "No one is registered.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$89ED",
+      "raw_hex": "f0ba8e28c0a9f05990e83033337bff",
+      "en": "Who would you like to add?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$89FC",
+      "raw_hex": "f2a8612e0a3ff0a068fbd0e1f0e83e0a31383690e8303333fbf0ab8e3cf016ec",
+      "en": "Liu Bei's party{BR}is too big to add{BR}any more people.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8A1C",
+      "raw_hex": "f0ba8e28c0a9f05990e8ee6bfbf0e637f0eb337bff",
+      "en": "Who would you like to leave{BR}behind?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8A31",
+      "raw_hex": "263490acf0ec3b68fb2ef0f3ce320604fbce55f05b63fdf03290e1d0e3ee3cfbee45ec",
+      "en": "We can only{BR}support 64{BR}warlords here.\nThere is no more{BR}room.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8A54",
+      "raw_hex": "f0ba3c8e28c0a9f05990e8ee467bff",
+      "en": "Whom would you like to fire?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8A63",
+      "raw_hex": "f0a89051d0e8ee46fbf57bff",
+      "en": "You want to fire{BR}{OFF_4A}?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8A6F",
+      "raw_hex": "d5c0e1ce6af0a93d36b0a2fbd0e52ef09a2e0a300a362d34f0f2fdf0d490e9eee563fbf03a906fd0f3c0ecf0b790e234f0e0eeb4ec",
+      "en": "{OFF_4A} is still young and{BR}he shows a great\ndeal of talent.{BR}Don't give up on him so easily.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8AA4",
+      "raw_hex": "1e1aec",
+      "en": "OK.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8AA7",
+      "raw_hex": "f5fb37d0e0f0753433b0a6fbee89f0eb360a3ff0a068ec",
+      "en": "{OFF_4A}{BR}has joined the{BR}traveling party.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8ABE",
+      "raw_hex": "f5fbf08290e8c0a62d34ee6dec",
+      "en": "{OFF_4A}{BR}went to the reserve.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8ACB",
+      "raw_hex": "f5fb37f0e0908ec0aeee37ec",
+      "en": "{OFF_4A}{BR}has left our side.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8AD7",
+      "raw_hex": "d0b8f039eb2634fbf03b90d4c0ebf057ec",
+      "en": "I'm sorry. We{BR}don't deal in that.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8AE8",
+      "raw_hex": "2634903bd06530fbce15f05fc0bcf5ec",
+      "en": "We don't have a{BR}chance without {OFF_4A}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8AF8",
+      "raw_hex": "18903bc043d5c0e13066f0b190e9f0aefdf055612eae57ec",
+      "en": "I don't think {OFF_4A} is aware of our\narmy's approach.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8B10",
+      "raw_hex": "26340a66342d34ae87fb3e35350a3664302d33ec",
+      "en": "We were caught{BR}off guard.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8B24",
+      "raw_hex": "26348e5230fbd00cf06833fbf563fdf073901766340a333efbd05ff0b77bff",
+      "en": "We captured a{BR}general named{BR}{OFF_4A}.\nWhat should we do{BR}with him?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8B43",
+      "raw_hex": "f5fbd0a3f01033ec",
+      "en": "{OFF_4A}{BR}was released.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8B4B",
+      "raw_hex": "188e8bc0e632f0ec65f0eb32343390e8c075f0608e37f0b2fdf80ad7b0e73b33fbeea4ec",
+      "en": "I might be convinced to join your side for\n{ASM:$D70A} gold{BR}coins.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8B6F",
+      "raw_hex": "d0a8ee8b90adc0efee832e905f303dfb34ee9e3b68b06efdf036ec",
+      "en": "You might win my services with an{BR}especially good\nhorse.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8B8A",
+      "raw_hex": "f0b890e32f2d3038f0e82deb18fbce6df0ec3b68b0effb3cf0e02f342d7aff",
+      "en": "I'm no traitor. I{BR}serve only my{BR}master!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8BA9",
+      "raw_hex": "f5fb37d0e0f0753433b0aefbf055ec",
+      "en": "{OFF_4A}{BR}has joined our{BR}army.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8BB8",
+      "raw_hex": "f056612eb0e32fb026fbf0e88e97c0efee5cec",
+      "en": "That's not enough{BR}to buy my loyalty.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8BCB",
+      "raw_hex": "18903bd077c0b232f0e5303f2e3af0f2342eec",
+      "en": "I don't work for cheapskates.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8BDE",
+      "raw_hex": "133e90a9d043c0b830ae757bb0a8fbf0653d612fb0e72fb0abfdd06ef0362eec",
+      "en": "Do you think I'm a fool? You{BR}haven't got any\ngood horses.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8BFE",
+      "raw_hex": "ce40ee0a62fbd6f0d763fbf07390ac180a333eb0b2fdd0a9f0477bfbf9651e",
+      "en": "Good morning,{BR}{OFF_4C_4B_2} sir.{BR}What can I do for\nyou today?{BR}{JMP:$1E65}",
+      "vi": ""
+    },
+    {
+      "addr": "$8C1D",
+      "raw_hex": "f0a88e42f8331ffbf0d6342d38343d3234aea2fbd0e8ee5e90e8f0a6fd3d34672fae25eb2237c0aa188e84c060cea02e2ff0f2642e7bff",
+      "en": "You need {ASM:$1F33}{BR}experience points{BR}to advance to the\nnext level. Shall I record your current status?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8C54",
+      "raw_hex": "189065ee843433fbd0602e2ff0f2642eec",
+      "en": "I have recorded{BR}your status.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8C65",
+      "raw_hex": "182f8e08f0b43cfbeee090e8ee46fbf5ec",
+      "en": "It doesn't seem{BR}proper to fire{BR}{OFF_4A}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8C76",
+      "raw_hex": "1e1aec",
+      "en": "OK.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8C79",
+      "raw_hex": "d2a837c0e0f02533ec",
+      "en": "Liu Bei has arrived.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8C82",
+      "raw_hex": "28342e90efee91ec",
+      "en": "Yes my lord.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8C8A",
+      "raw_hex": "d05cc0e1f2d8612efbf01beb182fae28fdd0e6643df0b43c3b68b0e8fb312df0eb36aecdfbf0ebee37ec",
+      "en": "This is Tao Qian's{BR}Castle. It would\nbe unseemly to{BR}bring troops{BR}inside.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8CB4",
+      "raw_hex": "f2a890e1d0ebc0a6f029ec",
+      "en": "Liu Bei is in the palace.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8CBF",
+      "raw_hex": "f03290e1c0e3f02990ebc05dd01cf0e8fdcedaf2a8fbf0ebec",
+      "en": "There is no palace in this castle to\nentertain Liu Bei{BR}in.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8CD8",
+      "raw_hex": "c038f563fbf0329064d0e630fdce2bf094d0edc0e8333eb057ec",
+      "en": "Sorry {OFF_4A}.{BR}There must be a\nriver nearby to do that.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8CF2",
+      "raw_hex": "f88ad5fbd0a3f0b033ec",
+      "en": "{ASM:$D58A}{BR}was used.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8CFC",
+      "raw_hex": "2330322f3832303baedefbf0eb322d34f0e03433b0e8fbf80ad7ec",
+      "en": "Tactical Ability{BR}increased to{BR}{ASM:$D70A}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8D17",
+      "raw_hex": "103bce866634b05efb313e2d3d90ecee03fbf0a12eea66349070f0e8fdee9a90ebd0a62e30c0f037f0ae90e9d0a62e30c0f0f0a190e9d0a62e30f0f0fdeea9eb1e3d90aec084f0e2643b2eea6634ae68fbf057905dd083f0e6fdee2eec",
+      "en": "Although we were{BR}born on different{BR}days, we hope to\ndie in the same hour of the same day of the same\nyear. On our very souls, we pledge{BR}that this will be\ntrue.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8D74",
+      "raw_hex": "f2a8eaf0237afb100a362d3ed0f3c0e9f014eaf07a3db0e0fdc0a6d0c1c0e1ced8f0a6fd3b3e32303bb016ebc0a8f0b190a6eee3fbeebd90e9f0a6fdf00590e9c0a6d0faf008eb182ffb35f0aa2e90e8d0a9f0e8fd312df0eb36ae78383234fbf05a90e8d0a6f09163fb233e90a6ce33f0e1fdf0a6901bc0e9f2d8eb18b0e5302dfbf0e590e12d34322d64f0eaf0eb36fdee02fbf0e23bee9a2d2eb0e8fb2e6431336434b0a62e34fdeebe63fbf91ef1",
+      "en": "Liu Bei, listen!{BR}A group of rebels, known as\nthe Yellow Scarves is terrorizing the\nlocal people. You are the direct{BR}descendant of the\nEmperor of the Han Dynasty. It{BR}falls to you to\nbring justice{BR}back to the land.{BR}To the west is\nthe Castle of Tao Qian. I hear{BR}he is recruiting\nvolunteer{BR}soldiers to{BR}subdue these\ninsurrectionists.{BR}{JMP:$F11E}",
+      "vi": ""
+    },
+    {
+      "addr": "$8E24",
+      "raw_hex": "d2d8c083ce42ee882eb0b2fdd0b3ee022eeb18fb3c303334ae4990a9f0f433fbd0a6f0e62e2ffd2f2d30f0ebf0eb36ebd095f0ea2efbf06790e8d0b0c074f0a9907ad0e8312df0eb36fdcebfc05af0e8905dd091c0a232302d653490bcf060fdee2990ebf0b3f0e82d68ec",
+      "en": "Tao Qian will need leaders for\nhis volunteers. I{BR}made sure you had{BR}the best\ntraining. Now its{BR}time to use what you know to bring\ncivilization back to this land and carve out your\nplace in history.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8E8F",
+      "raw_hex": "f0f1eaf0e23debf0a8616534fbf0769062f0503b6863fb180a3a3d3466b0a9fdee1a3d612faeac63fbf0a890b133342e2ff0eb3433fbf0e890e6300a362d34f0f2fd2d643b342deb163eb0a2fb2e342f2f3b34905dc091d0e0f060fd362df0a23530f0a62d2eb09cfbf0e6f0b234b0a9ec",
+      "en": "Oh, son. You've{BR}come home safely.{BR}I knew you\ncouldn't fail.{BR}You are destined{BR}to be a great\nruler. Go and{BR}settle this land as your\ngrandfathers did{BR}before you.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8F00",
+      "raw_hex": "163eb096eaf0e23dec",
+      "en": "Go now, son.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8F09",
+      "raw_hex": "f6eac0a9ce28333e906ac0e82ef0f3ce32f2a8fdf0eb90b3c020f04d2e2fb0a6fbf014ec",
+      "en": "{OFF_4C_4B_2}, you would do well to support Liu Bei\nin his attack against the{BR}rebels.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8F2D",
+      "raw_hex": "ce5af2a8ec",
+      "en": "Hurrah! Liu Bei.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8F32",
+      "raw_hex": "1d34383637eeb0ff",
+      "en": "Neigh...{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8F3A",
+      "raw_hex": "f0c1eeb0fb223ef0f0f09f9064c092cea3f0db32f0e52d2eec",
+      "en": "Yellow Scarves...{BR}Someone must stop those butchers.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8F53",
+      "raw_hex": "180a66f0e1370a1890a3c059f2a8ec",
+      "en": "I wish I was like Liu Bei.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8F62",
+      "raw_hex": "d0c3c0e1d04af062ec",
+      "en": "Cui Zhou Ping is never home.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$8F6B",
+      "raw_hex": "f0e43b3b3eebc0b8f0c263fbf079903ef0e9fdd060f0e03f382df0f238f0ec63fbeead90e3f0bf2d383e2dfbd0db30aee2fdf0f02d32f0f43d2fb0bb612efbf0f433906dc06ef0b22f643d34eb1835b0eafdd08335642df0a62db060fb3230d0b0189051c0a9f0e88e85f05dfdd0483638352f90e2c0a9f0ac8e97f0182efbd0a23f2d343fd0b1f0b2fdf02263fbd0a8ee06330a020000fbf0e73b338ea4f0a2fd010000000a2df0f238f0ec2e63fbf9af21",
+      "en": "Hello. I'm Zhang Shi Ping.{BR}I've heard of\nyour aspiration.{BR}I am no warrior{BR}but a simple\nmerchant who's{BR}had some good fortune. If it\nwill further your{BR}cause I want you to accept this\nsmall gift so you can buy weapons{BR}and prepare for\nbattle.{BR}You received 200{BR}gold coins and\n1000 rations.{BR}{JMP:$21AF}",
+      "vi": ""
+    },
+    {
+      "addr": "$901D",
+      "raw_hex": "f0a8ceb13530d0f0c0832e3f2d343033ae82c0bcd0a6f091ec",
+      "en": "You're fame will spread throughout the land.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9036",
+      "raw_hex": "eeb390a9f2a87bfbf0ee9068c0e1f8df21fdf0a2905dc0e1f8e32163fb26348e28f0e6fd373ef0e32d343390e8343d2f342dfbd060ee8363fbf90222",
+      "en": "Are you Liu Bei?{BR}My name is {ASM:$21DF}\nand this is {ASM:$21E3}.{BR}We would be\nhonored to enter{BR}your service.{BR}{JMP:$2202}",
+      "vi": ""
+    },
+    {
+      "addr": "$9072",
+      "raw_hex": "26349083ce6dc0a9eec0ec",
+      "en": "We will serve you faithfully.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$907D",
+      "raw_hex": "26349070d057c0a9f0838e85c0aeee832e90f230fd3bf0f2342d0a33f0f234ec",
+      "en": "We hope that you will accept our services at a\nlater date.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$909D",
+      "raw_hex": "f05c90e1ef7efbf01bead062c0e9f2d8ec",
+      "en": "This is Xu Zhou{BR}Castle, home of Tao Qian.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$90AE",
+      "raw_hex": "f0a8902bc0b0f0182e9057c0b1cee7f078ebf0a8fdf06590e8ee8cfbf060ce31c05fd060f0182efdf0e6f0b23490a9c0acd0b0f08fec",
+      "en": "You can't use weapons that are packed away. You\nhave to equip{BR}yourself with your weapons\nbefore you can use them.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$90E4",
+      "raw_hex": "f0a89064c065ce4dc0e8ce73f060fdf0e23bee9a2d2eaec1ec",
+      "en": "You must have provisions to keep your\nsoldiers healthy.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$90FD",
+      "raw_hex": "f0a890642d34322d64c0eaf01f342dae55fb383590a9d051f0a6fd35f0eb303bae9fec",
+      "en": "You must recruit stronger warlords{BR}if you want the\nfinal victory.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9120",
+      "raw_hex": "1f642f9060c01fee5590ecc0a6352df0ec2f0a3bf0eb34b0a2fdd0a6eeab342db09f2efbf0e637f0eb33b08fec",
+      "en": "Put your strong warlords on the front line and\nthe weaker ones{BR}behind them.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$914D",
+      "raw_hex": "f0ee8e0ec0a3eec290edc0a6f0c163fdd01d3065343d3634fbf0a6382d0a3334f0f2372eec",
+      "en": "My family was murdered by the Yellow Scarves.\nPlease avenge{BR}their deaths.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9172",
+      "raw_hex": "cf7df01b62fbf0eb90a6f0e32d2f37eac0e1ee6a8ebbf0edfdd20ec0a2c0b3f0c1ec",
+      "en": "Qing Zhou Castle,{BR}in the north, is still occupied by\nZhang Liang and his Yellow Scarves.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9194",
+      "raw_hex": "f0a5688e98c0a6c0c1d065ee1dfdf01fee412eec",
+      "en": "They say the Yellow Scarves have three\nstrongholds.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$91A8",
+      "raw_hex": "f0ee9068c0e1f7eb186133b059fbf0e89075d0a9f0ebfdd060c02df04d2e2fb0a6fbf0c163fdf9e91c",
+      "en": "My name is {OFF_72}. I'd like{BR}to join you in\nyour fight against the{BR}Yellow Scarves.\n{JMP:$1CE9}",
+      "vi": ""
+    },
+    {
+      "addr": "$91D1",
+      "raw_hex": "f2a8eac060d068eec3fbf0a9eb18b0e5302db0a9fdf0eb2f343d33b0e8fb343b383cf0ebf0f234b0a6fbd014f07a3db0e0fdf0c1eb18fbd065f051343390e8333efbf05790b2eea92efdd0db180a3534302daeadfbf0eb90ef35f0eb303baea92efbd0a23b30323ab0a6fdee04eb102eb0a9fbf0b4ead0b82e38323ab0a2fbf05fd0bc303db0e5382d63fd183590a9ce58c0eb33f0e13ff0f23237f0eb36b0a6fbf0c1ea18fdf0839058d0a9c0eff0e5382dec",
+      "en": "Liu Bei, your name precedes{BR}you. I hear you\nintend to{BR}eliminate the{BR}rebels known as\nYellow Scarves. I{BR}have wanted to do{BR}that for years\nbut I fear I am{BR}in my final years{BR}and lack the\nstrength. As you{BR}see, I'm sick and{BR}without an heir.\nIf you succeed in dispatching the{BR}Yellow Scarves, I\nwill make you my heir.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9284",
+      "raw_hex": "f01d8e8dc0a6d0c1c0ebd0ef2e2f343033ec",
+      "en": "Please crush the Yellow Scarves in my stead.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9296",
+      "raw_hex": "f2a8ead0eff0e23d63fbf0a8909cd07418fbf065907ff0e6343dfdf0e83eaeab90e8333eeb18fb303c9044c0e92f2d68f0eb3690e82d643b3463fdf01d9069c05deee89066f0f063fbf98822",
+      "en": "Liu Bei, my son.{BR}You did what I{BR}have long been\ntoo weak to do. I{BR}am tired of trying to rule.\nPlease take this burden from me.{BR}{JMP:$2288}",
+      "vi": ""
+    },
+    {
+      "addr": "$92E2",
+      "raw_hex": "296969696969eeb063ec",
+      "en": "Zzzzzz.....{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$92EC",
+      "raw_hex": "f0ee9016d083c0e6f01e33ebc0b8ee6590efeeacf0eb36fdf0e5303b2f370a37d0e0f0f433fb34f084d09feec463fb15f0ebf0aa680a18b0acfdf061ec",
+      "en": "My people will be pleased. I'm afraid my failing\nhealth has had{BR}everyone worried.{BR}Finally I can\nrest.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9329",
+      "raw_hex": "c01d2d3432f0ecee372dec",
+      "en": "Please reconsider.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9334",
+      "raw_hex": "f2a8ebee67ec",
+      "en": "Liu Bei. Welcome.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$933A",
+      "raw_hex": "f01d8e85c0aeee91612eb00eec",
+      "en": "Please accept our lord's request.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9347",
+      "raw_hex": "f0a5909dd0ebc0a6f05a90e9d0a6ee45fbd0e1f2d8ec",
+      "en": "The man in the back of the room{BR}is Tao Qian.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$935D",
+      "raw_hex": "f2a863fbf2d8612efb32f0ec33f0ea38d0ec37f0e0fdeec5ebc0e43b30323a2e8e92c0a6eea190e82e2ff0a2ec",
+      "en": "Liu Bei.{BR}Tao Qian's{BR}condition has\ndeteriorated. He lacks even the energy to stand.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$938A",
+      "raw_hex": "f01d9053c0b7f0e99060ee9ffbf0e290e5d0acf092fdeea6f0eb36ec",
+      "en": "Please tell him of your victory{BR}so he can stop\nworrying.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$93A6",
+      "raw_hex": "d0b5f0e32fae0cfbd060ee9f7bff",
+      "en": "Why not report{BR}your victory?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$93B4",
+      "raw_hex": "1730eaf0f4eaf0f4ebc0a8f0ebf0e23b343d2fae7563fbf0a89043d0a9f0acfdcec6642eb05ffbd05230b048fbf0b232347bae1ffdee8d90a9d0ebc09f312d34f0f237ec",
+      "en": "Ha, ha, ha. You insolent fool.{BR}You think you can\nthreaten us with{BR}such a small{BR}force? We'll\ncrush you in one breath.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$93F8",
+      "raw_hex": "10b0f03cf0e62d90e9c0a6f0c162fbf20feaf0e1fd373833f0eb3690ebc05df0e8663deb1134ae5bec",
+      "en": "A member of the Yellow Scarves,{BR}Ma Yuan Yi, is\nhiding in this town. Be careful.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9421",
+      "raw_hex": "100a2d34f0e63b90f2ee99fbcf7cf06833fbf20d90e1f0d5fdf0e8907aee71fbee1bec",
+      "en": "A rebel at Mt.{BR}Da Xing named{BR}Zhang Bao is said\nto know black{BR}magic.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9444",
+      "raw_hex": "cec7c0e8eec8eaf2a8fbd0642f30d0f0f0a6fd35386534b04e2efbf0e6f0b23490e5c0ac32f0ec2c64342db0a6fdeee9ec",
+      "en": "According to prophecy, Liu Bei{BR}must tame the\nfive tigers{BR}before he can conquer the\ndragon.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9475",
+      "raw_hex": "f05c90e1ef7dfbf01beb182fb0a3fbeebb90edf0a6fdf0c1ec",
+      "en": "This is Qing Zhou{BR}Castle. It was{BR}occupied by the\nYellow Scarves.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$948E",
+      "raw_hex": "f0e4680a313e687ab0b8fbf7eb1835b0a9fbd0b1ee75f0e137fdf02690e8c020c0a6f0c162fdf0a99083c07ed060eecafbd084ee443b68eb163efd30f0907aaeeafbf94923",
+      "en": "Hey boy! I'm{BR}{OFF_72}. If you{BR}are foolish\nenough to attack the Yellow Scarves,\nyou will find your impertinence{BR}very costly. Go\nahead! Attack!{BR}{JMP:$2349}",
+      "vi": ""
+    },
+    {
+      "addr": "$94D3",
+      "raw_hex": "d20dc017f0e690f2ee99fbef7cec",
+      "en": "Zhang Bao should be at Mt.{BR}Da Xing.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$94E1",
+      "raw_hex": "180a30333cf0eaead0a9c065f0e62e2f3433b0f0ebd097c0f0f08690a218b083fdf06f90a9c06df0ebf0b23cf0f238f0eceb163efb2ef0bc3779ce33f0a2fdf0a99083d07eee99fbef7ceac0a632f0ea3033343b90e9f0a6fdf0c163fbf20d90a2c0b3f01490b1f033ec",
+      "en": "I admit, you have bested me. Let me live and I will\ngive you some information. Go{BR}south-west and\nyou will find Mt.{BR}Da Xing, the citadel of the\nYellow Scarves.{BR}Zhang Bao and his rebels are there.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$954B",
+      "raw_hex": "d079f0f4338e2fc0e9d060f019eb18fbf03e90a92df0bc3433fdd0ef312df02cebc0e4303bf09e2e90a330fbcecbee7563fd102f90ef37d0a2c0a9d083ee9a7aff",
+      "en": "I've had word of your coming. I{BR}heard you routed\nmy brother. He always was a{BR}sniveling fool.\nAt my hand you will die!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$958C",
+      "raw_hex": "2634903bce42c0e8d0e6ee6590e9c0a6f0c1ec",
+      "en": "We don't need to be afraid of the Yellow Scarves.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$959F",
+      "raw_hex": "d0a5663430f0a62db0e1fbf06eeb0a26f0e5c0f2d017362d3e66b06aec",
+      "en": "The weather is{BR}good.  Wheat should grow well.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$95BC",
+      "raw_hex": "d07330aeccfbf0a1eb189043c07df0e79062d0a22e3f343d33fdf0a690a1d05fc0efee72ec",
+      "en": "What a beautiful{BR}day. I think I'll go home and spend\nthe day with my wife.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$95E1",
+      "raw_hex": "10b0f0ce81c066d27037c0e0f02533b0b2fdf2d8eb21342f642d3dfbf0e890a6d01cc0f2f0ec3234ec",
+      "en": "A messenger from Cao Cao has arrived for\nTao Qian. Return{BR}to the castle at once.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$960A",
+      "raw_hex": "18b0e5302d90a9c0b12d30f0e1f0eb368ecdc0e8d009f0a6fdf0c163fbd0eef0e23db23bfbd0e1300a3cf0a038303bb0a02efd3cf0e02f342deb103b3b3e66b0b7fbf0e89075d0a9c0a2f0a99083f04afdceebf0ea63fbf92023",
+      "en": "I hear you are raising troops to destroy the\nYellow Scarves.{BR}My son Chen Deng{BR}is a martial arts\nmaster. Allow him{BR}to join you and you will never\nregret it.{BR}{JMP:$2320}",
+      "vi": ""
+    },
+    {
+      "addr": "$9664",
+      "raw_hex": "17f0e090eff0e23d0a33c09ff06a7bff",
+      "en": "Has my son done well?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9674",
+      "raw_hex": "d0b8f7eb18fb303c8e70c0e8ee6dec",
+      "en": "I'm {OFF_72}. I{BR}am happy to serve.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9683",
+      "raw_hex": "f0ee9068c0e1f7ec",
+      "en": "My name is {OFF_72}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$968B",
+      "raw_hex": "f0a82daecefbd055f0b43c2efbcecff05ffd3334f0f237eb133eb022fbf05f90f0d0a2c07df06f908f30ae7bfdee90f0ecec",
+      "en": "Your Imperial{BR}army seems{BR}obsessed with\ndeath. Do battle{BR}with me and I'll give them a free\nlesson.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$96BD",
+      "raw_hex": "163e0a2ef0bc3790a2c0a9f083907e30fbf0b2d042f06c3433fdef7bec",
+      "en": "Go south and you will find a{BR}fortress called\nTie Men Xia.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$96DA",
+      "raw_hex": "ef7b90e130fb3df0f2642d303bb0b2f04262fbced0f0edfd3c3e643d2f30f0eb2eec",
+      "en": "Tie Men Xia is a{BR}natural fortress,{BR}surrounded by\nmountains.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$96FC",
+      "raw_hex": "d20dc0a2d20ec065300a312dd02cf06833fdf20cec",
+      "en": "Zhang Bao and Zhang Liang have a brother named\nZhang Jao.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9711",
+      "raw_hex": "d0a5ee8890e9c0a6c0c1d014f0e1fdf20ceb17c0e132f0ea3033343bb0e1fbef7bec",
+      "en": "The leader of the Yellow Scarves rebels is\nZhang Jao. His citadel is{BR}Tie Men Xia.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9733",
+      "raw_hex": "f2d89064c0e6d0e2f01e33ec",
+      "en": "Tao Qian must be so pleased.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$973F",
+      "raw_hex": "18b0e5302dfbd6c0e1f019eb180a66f0ec33342dfd3835b0e5612e0a32642f34ec",
+      "en": "I hear{BR}{OFF_4C_4B_2} is coming. I wonder\nif he's cute.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9760",
+      "raw_hex": "f21b62fbd226c0a2d2bbf065fdf07534339270c0ebd0a63435f0b22fb0e8fbd009f0a6fdf0c163fbd0a4189043eea3fbee1d90b1f06b3b68fdf0e62f2f342d9063f0a6382dfb343d34f0efec",
+      "en": "Yuan Shu,{BR}Yuan Shao and Dong Zhuo have\njoined Cao Cao in the effort to{BR}destroy the\nYellow Scarves.{BR}But I think those{BR}three are hardly\nbetter than their{BR}enemy.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$97AC",
+      "raw_hex": "14f084d09ff0237afbc0a5f0c1fdd065ee113433b0e8fbcf7df01bec",
+      "en": "Everyone listen!{BR}The Yellow Scarves\nhave returned to{BR}Qing Zhou Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$97C8",
+      "raw_hex": "102e907fc0e0d20cc0e1ce6aee7bea6634fdd03b33d0b12d343b3067ec",
+      "en": "As long as Zhang Jao is still free, we\ndon't dare relax.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$97E5",
+      "raw_hex": "d093ee3990676634fb343b383cf0ebf0f234b0a6fbf0c1ec",
+      "en": "It's high time we{BR}eliminate the{BR}Yellow Scarves.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$97FD",
+      "raw_hex": "243d2f383b90a6eed1fbd0b1323e3c3ff098343b68fbf0093433ead0e3f09ffdd0e12f2d643b68b050ec",
+      "en": "Until the Scarves{BR}are completely{BR}destroyed, no one\nis truly safe.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9827",
+      "raw_hex": "ee5aff",
+      "en": "Hurrah!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$982A",
+      "raw_hex": "d05cf0e8663d9083c0e6f04535643bb04dec",
+      "en": "This town will be peaceful again.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$983C",
+      "raw_hex": "1835905df0e8663db05efbd0abee3cfbf04535643bea186133fdee9d8e9ac0e9eed2ec",
+      "en": "If this town were{BR}any more{BR}peaceful, I'd\nprobably die of boredom.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$985F",
+      "raw_hex": "21342f2d34f0f27ab0a568b0b1fbf0e83eb01fec",
+      "en": "Retreat! They are{BR}too strong.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9873",
+      "raw_hex": "f2a962fbf2aaeb18b096fbd06530901cf0a2fd309016c0e8f00aeb26f0ea37b0effbced3f0e8fdf0a62e34b016ea18fbd02bc0e632f0ec2e2f303d2f3b68fdced4c0ef3b38353490ebf02263fb152d3e3c9096f0ec62fdd01e333eb060fbf0e62e2f90ecc0eff0e6f0f43b35ec",
+      "en": "Guan Yu,{BR}Zhang Fei. I now{BR}have a castle and\na people to protect. With my{BR}responsibility to\nthese people, I{BR}can't be constantly\nendangering my life in battle.{BR}From now on,\nplease do your{BR}best on my behalf.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$98E0",
+      "raw_hex": "10b0f0ce81c066d27037c0e0f02533eb180a66f0ec33342dfdf074612eb0e7f0eb36b0ecec",
+      "en": "A messenger from Cao Cao has arrived. I wonder\nwhat's going on.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9905",
+      "raw_hex": "f2a890e1f0e7f0eb36fbd0e8f8a1d5eeb0ff",
+      "en": "Liu Bei is going{BR}to {ASM:$D5A1}...{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9917",
+      "raw_hex": "f663fbf0a82d0a2ef0f3ce3237c0e0f0e6343d8ed5f0e8fdd0efee9feb18fbf06490e7c0e8f8a1d5ebf01dfdced6f0f0ec",
+      "en": "{OFF_4C_4B_2}.{BR}Your support has been crucial to\nmy victory. I{BR}must go to {ASM:$D5A1}. Please\naccompany me.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9948",
+      "raw_hex": "f0799076d05bc0e030b0f0ce81c0e9f270ebd0a8f07afdf07492bbc0e1333ef0eb36b0ebfbef517b0a1835b0eafd32f0ec2ff0eb64342eeac0aef0049083c0e62d64f0eb3433eb2634b0b1fdeed790e8c0bef0e83634f0a62d0a303db055fbd0a2f092fdf2bb63fbf00b2eb2a9fbd0a2f2aa62fdf01e9075642eec",
+      "en": "I've come here as a messenger of Cao Cao. You know\nwhat Dong Zhuo is doing in{BR}Luo Yang? If it\ncontinues, our country will be ruined. We are\ndetermined to put together an army{BR}and stop\nDong Zhuo.{BR}Generals Guan Yu{BR}and Zhang Fei,\nplease join us.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$99C3",
+      "raw_hex": "f0799076d05bc0e030b0f0ce81c0e9f270ec",
+      "en": "I've come here as a messenger of Cao Cao.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$99D5",
+      "raw_hex": "f2a87a0a26d0e0c060ee689013c0e2f0f43b35f0e5f0a03433ebf0a8fdd0b1eeb8fbf06690a6362d34c0f2d0faf008fdf0eaee317a90a8c0642df0e134904dc0a2d009f0a6fdeeb9fbf0c1ec",
+      "en": "Liu Bei! Was your pledge really so halfhearted. You\nare descended{BR}from the great Han Dynasty\nitself! You must rise again and destroy the\nmurderous{BR}Yellow Scarves.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9A21",
+      "raw_hex": "f67ab0b8fbcebac0ebf0a9ebf0a8907af0a9fdd02bf0613e2d34b0a6fbd0fac008643dce90f0a9fdd00ac0a6f016eb102eb07ffbf0e090a9312d3430f0a662fdf0a990642df0e134fbf04d90a2c01ad0a6f014ec",
+      "en": "{OFF_4C_4B_2}! I'm{BR}disappointed in you. You know you\ncan't restore the{BR}Han Dynasty unless you\nprotect the people. As long{BR}as you breathe,\nyou must rise{BR}again and defeat the rebels.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9A75",
+      "raw_hex": "d0ba3237f0aa343d36342efbf0f07bb0f1eaf2a8fbf04d7ab07dfdf00990a9c05df06763fbf97923",
+      "en": "Who challenges{BR}me? Oh, Liu Bei{BR}again! I'll\ndestroy you this time.{BR}{JMP:$2379}",
+      "vi": ""
+    },
+    {
+      "addr": "$9A9D",
+      "raw_hex": "f20c62fbd20dc0a2d20ef05efdeeaf3433ebd0d3c0a3f0613e2d3433ec",
+      "en": "Zhang Jao,{BR}Zhang Bao and Zhang Liang were\nkilled. Peace was restored.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9ABA",
+      "raw_hex": "1835921bc0e12ef0f33f3e2e343390e8d0e6303dfbf0aa68eace9bf09c3d612ffdf0e58e922e343d33fbce4dc0e8f2567bff",
+      "en": "If Yuan Shu is supposed to be an{BR}ally, why didn't\nhe even send{BR}provisions to Sun Ce?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9AEC",
+      "raw_hex": "18b0e5302dfbcf75c0e1f00a343390ed30fd362d34d0f2f0bfee91fbf06833b2b7ec",
+      "en": "I hear{BR}Hu Lao Guan is protected by a\ngreat warlord{BR}named Lu Bu.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9B0E",
+      "raw_hex": "d270c0e1f020f0eb36fbef75ebf0a4fdf2b790e1f01fec",
+      "en": "Cao Cao is attacking{BR}Hu Lao Guan. But\nLu Bu is strong.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9B25",
+      "raw_hex": "d226c0a2f21b904ac0e7f0e890a6352df0ec2ffd3bf0eb34eb180a66f0ec33342dfbee9b7bff",
+      "en": "Yuan Shao and Yuan Shu never go to the front\nline. I wonder{BR}why?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9B4B",
+      "raw_hex": "183590a9d0e7ee3362fbf0a9f0dd9076c0e8ef75ec",
+      "en": "If you go west,{BR}you'll come to Hu Lao Guan.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9B60",
+      "raw_hex": "d05cc0e1ef78eb182ffbf0b03390e8f0e6fdcebbc0edf2bbec",
+      "en": "This is Fan Shui Guan. It{BR}used to be\noccupied by Dong Zhuo.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9B79",
+      "raw_hex": "d226c0a2f21b90b165383b34fb323eee342eec",
+      "en": "Yuan Shao and Yuan Shu are vile{BR}cowards.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9B8C",
+      "raw_hex": "f05c900437c0e0f0e6343db07233ec",
+      "en": "This country has been saved.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9B9B",
+      "raw_hex": "f09b90a9c089f2707bff",
+      "en": "Did you meet Cao Cao?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9BA5",
+      "raw_hex": "f0f1ea6634b089fbf04dec",
+      "en": "Oh, we meet{BR}again.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9BB0",
+      "raw_hex": "f2a8ebd05cc0e1f0e32f0a300a31f0e03490e9c0a6f0c1ec",
+      "en": "Liu Bei. This is not a base of the Yellow Scarves.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9BC8",
+      "raw_hex": "d2bb37c0e036f09f90e8c01af0a6fdf0c1ec",
+      "en": "Dong Zhuo has gone to defeat the\nYellow Scarves.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9BDA",
+      "raw_hex": "f05c90e1c0a6f0b2d042f07a3db0e0fbef75ec",
+      "en": "This is the fortress known as{BR}Hu Lao Guan.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9BED",
+      "raw_hex": "f6ebc0b8f790a2c0b83b343033f0eb36b0a6fdcecef054eb2634fbee1a3d612f0a32f0f23237fbf2bbebd0a46634fdeebbfbef7562fbf0302e90e8f060fd2ef0f3ee32ebf21bfbd0a2323e3cf09d33342d79f0eb79fbd035f226fdd06536d09fc0e8ef51eb18fbf01790e7f0e8fdef5190f2f0ec323463fb189070d0a9c083d075642eb03363fdd095189064ee98fbf06ef0ed3463fbf98b24",
+      "en": "{OFF_4C_4B_2}. I'm {OFF_72} and I'm leading the\nImperial Army. We{BR}couldn't catch{BR}Dong Zhuo. But we\noccupied{BR}Hu Lao Guan,{BR}thanks to your\nsupport. Yuan Shu{BR}and commander-in-{BR}chief Yuan Shao\nhave gone to Luo Yang. I{BR}should go to\nLuo Yang at once.{BR}I hope you will join us there.\nNow I must say{BR}goodbye.{BR}{JMP:$248B}",
+      "vi": ""
+    },
+    {
+      "addr": "$9C86",
+      "raw_hex": "183590a9d0e7ee33fbf066905df0b22f62fbf0a990832df08cfdef51ec",
+      "en": "If you go west{BR}from this fort,{BR}you will reach\nLuo Yang.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9CA3",
+      "raw_hex": "102e907fd0e0f2b7fb2ef0f3ee322efbf2bbeaf0a9fdd02beeb7fbf0adec",
+      "en": "As long as Lu Bu{BR}supports{BR}Dong Zhuo, you\ncan't possibly{BR}win.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9CC1",
+      "raw_hex": "d0b8f0c463fbee9390ebd0efc03dd0a2f0a9d0ddf07efdd0a6f119ec",
+      "en": "I'm Wang Yun.{BR}Look in my house and you'll find\nthe Gemsword.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9CDD",
+      "raw_hex": "d2b7f0ec3b68ae6d2efbd2bbc0b2ee26eb18350a6634b06ffdf0b790a6f11962fbf0e58e8b2e66f0ea3237fbee372eec",
+      "en": "Lu Bu only serves{BR}Dong Zhuo for money. If we give\nhim the Gemsword,{BR}he might switch{BR}sides.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9D0D",
+      "raw_hex": "f0a83d36b09deac09cf0a99076d05bc0e8d023f0e8fdf121612efb2ef0e82d687bfbf9a624",
+      "en": "Young man, did you come here to listen to\nChi Tu Ma's{BR}story?{BR}{JMP:$24A6}",
+      "vi": ""
+    },
+    {
+      "addr": "$9D32",
+      "raw_hex": "f12190e1c0a61af0eb3690e9f0362e63fbf0e490ac2d643d0a01000000fd3c383b342e0a30b0a1fbf05fd0bcee92fbf0b62ff0eb36b044ec",
+      "en": "Chi Tu Ma is the King of horses.{BR}He can run 1000\nmiles a day{BR}without even{BR}getting tired.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9D6A",
+      "raw_hex": "f0a82dae94ec",
+      "en": "Your loss.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9D70",
+      "raw_hex": "182e92703e3a30687bff",
+      "en": "Is Cao Cao okay?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9D7A",
+      "raw_hex": "f0a590fac008d0a2f0ea612e0a32303f38f0e83b62fbef51ea3b3834b0ebfd2d64f0ebec",
+      "en": "The Han Dynasty and it's capitol,{BR}Luo Yang, lie in\nruin.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9D9E",
+      "raw_hex": "f0f1eaf0ea612e0a3b3e323a343363fb18b0b2d0b666d05b18fbf0be90a6f0b9ec",
+      "en": "Oh, it's locked.{BR}I forget where I{BR}put the key.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9DBF",
+      "raw_hex": "103daeb662fbd2bb343d333433fbd0b30504aea92eb0ecfdd0a6313b30333490e930fb2eee2fec",
+      "en": "An insurgent,{BR}Dong Zhuo ended{BR}his 54 years on\nthe blade of a{BR}sword.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9DE6",
+      "raw_hex": "ef51eac0a6ee8090e9f0fa62fbd0a3ee7d2fb081ec",
+      "en": "Luo Yang, the capital of Han,{BR}was burnt down.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9DFB",
+      "raw_hex": "f00b92b7c0a3ee3bf0eb36b0b2fbf06df037ec",
+      "en": "General Lu Bu was looking for{BR}something.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9E0E",
+      "raw_hex": "d00bf2b7fbeeaf3433b0b3fb3530f0a62d79f0eb793b306662fd13383d360a2864303deac0a2f0753433b2bb63fbd03a2f2d642e2fb0b7fdd0f2f0aaec",
+      "en": "General Lu Bu{BR}killed his{BR}father-in-law,\nDing Yuan, and joined Dong Zhuo.{BR}Don't trust him\nat all.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9E4B",
+      "raw_hex": "f03290e130b080fb2ece2fc0ebf0c4612eb03d63fd18350a66348e1af0ec3b68fbf07e90a6f0b9eeb0ff",
+      "en": "There is a fine{BR}sword in Wang Yun's house.\nIf we could only{BR}find the key...{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9E75",
+      "raw_hex": "f03290b105b0f03dfbf07a3d90e0ee182e63fbf00b2eb2a9fdf0a292aac0b12f663e90e9f08febc0a8f064907ef0a6fdd02cee1dec",
+      "en": "There are 5 men{BR}known as Tigers.{BR}Generals Guan Yu\nand Zhang Fei are two of them. You must find the\nother three.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9EAA",
+      "raw_hex": "d0932d64ee3c33b057fbf00b92b737c0e0d07ff0e6343db0b4f071fd309084ee9efb2eee2fec",
+      "en": "It's rumored that{BR}General Lu Bu has long been seeking\na very special{BR}sword.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9ED0",
+      "raw_hex": "ceb3c0a9d6c0e9f2a8612eb0557b0a18fd303cb7eac0a6323e3cf09d33342d79f0eb79fbf03590e9f0a6fdce02f05563fbd0d9ee80fbcf5137d0e0f0e6343dfdee7d3433b0a2fb312d3e3a343deb2634b02bfbd01af2bb63fd2634903bee92fbd065ee7e90e834f0f263fb26349064ce11f0e8fdcf69f0ec3234ae3c62fbf0a29075c0ae323e3c2d3033342eeb223efdf07f63fbf91a25",
+      "en": "Are you {OFF_4C_4B_2} of Liu Bei's army? I\nam {OFF_72}, the commander-in-{BR}chief of the\nvolunteer army.{BR}Our capital{BR}Luo Yang has been\nburned and{BR}broken. We can't{BR}defeat Dong Zhuo.\nWe don't even{BR}have food to eat.{BR}We must return to\nBo Hai once more,{BR}and join our comrades. So\nlong.{BR}{JMP:$251A}",
+      "vi": ""
+    },
+    {
+      "addr": "$9F67",
+      "raw_hex": "d270eeecfbf2bbec",
+      "en": "Cao Cao pursued{BR}Dong Zhuo.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9F6F",
+      "raw_hex": "f2bb612eb055fbf08290e8ef6f62fbd0a6ee33342d3dfdee80ec",
+      "en": "Dong Zhuo's army{BR}went to Chang An,{BR}the western\ncapital.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9F89",
+      "raw_hex": "263490832d34ee6efbef518e78c0e0d0eaf0a3ec",
+      "en": "We will rebuild{BR}Luo Yang just as it was.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9F9D",
+      "raw_hex": "d040f0613e2d34b0a6fbf01c90e8f0ea2efbf0b2f0f02daea5ec",
+      "en": "Let's restore the{BR}castle to its{BR}former glory.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9FB7",
+      "raw_hex": "26342d3490a6c014302df06134337bff",
+      "en": "Were the rebels arrested?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9FC7",
+      "raw_hex": "eeb5fbf67aff",
+      "en": "Hurrah{BR}{OFF_4C_4B_2}!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9FCD",
+      "raw_hex": "d0b5333e0a18fbeebc7b0a1d3eb09ffbf0232eb0abf09eec",
+      "en": "Why do I{BR}complain? No one{BR}listens anyway.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9FE5",
+      "raw_hex": "d079f0753433fbf270612eb05563fbf099902ef0a97bff",
+      "en": "I've joined{BR}Cao Cao's army.{BR}How about you?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$9FFC",
+      "raw_hex": "182eb2bbfbd013333430337bb0d9fbce1937d0e0f076fdee2eec",
+      "en": "Is Dong Zhuo{BR}really dead? Our{BR}dream has come\ntrue.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A016",
+      "raw_hex": "f05c90e1ef70fbf01bea3164383b2fb0ecfbd0a6ee39342e2f0a37383b3bfdf0eb90a62d343638f0eceb2634fbf0ac90b4ef51fbf0a28f6ff066fdf05bec",
+      "en": "This is Yang Zhou{BR}Castle, built on{BR}the highest hill\nin the region. We{BR}can see Luo Yang{BR}and Chang An from\nhere.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A054",
+      "raw_hex": "1d34672f0a66349064c0e7d0e8ef6febc0a52d34f0e63b3b383e642efdd2bbc0e1f033ec",
+      "en": "Next we must go to Chang An. The rebellious\nDong Zhuo is there.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A078",
+      "raw_hex": "18903ec0a6f00590e1d0ebc0a6d01c33643d3634f0ec63fdd01d2d342e326434fbf0b7ec",
+      "en": "I heard the Emperor is in the castle dungeon.\nPlease rescue{BR}him.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A09C",
+      "raw_hex": "180a2e306690a6ee5dfbf0eb90a633643d3634f0ecec",
+      "en": "I saw the emperor{BR}in the dungeon.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A0B2",
+      "raw_hex": "f2bb9064c0e6f01a3433b0e6f0b234fbd0e53230f0b02eb0abfdce3c3cf0e1f035ec",
+      "en": "Dong Zhuo must be defeated before{BR}he causes any\nmore mischief.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A0D4",
+      "raw_hex": "f0f1eaf663fbd0b8f7ebc0eef0f03d90a2180a3237f0e03433fdf2bbead0db6634fbd05eee8790eb303dfb303c31642e3790a231f0b13b68fdf0d133905fc0aef0862eebd0b8f03963fbf07d90b4d0e8f0a6fdf00563fb183590a9d051c0e83237f0e034b2bb62fdd0e52d303db078fbf0e8ce34ef6fec",
+      "en": "Oh, {OFF_4C_4B_2}.{BR}I'm {OFF_72}. My men and I chased\nDong Zhuo, but we{BR}were caught in an{BR}ambush and barely\nescaped with our lives. I'm sorry.{BR}I'll see to the\nEmperor.{BR}If you want to chase Dong Zhuo,\nhe ran away{BR}toward Chang An.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A14B",
+      "raw_hex": "f07d90e7d05ac0e8cf51c05fd270f0e8fd2d34ce6ec0a6ee80eb18ae8efbcf51f084fdf085ec",
+      "en": "I'll go back to Luo Yang with Cao Cao to\nrebuild the capital. I love{BR}Luo Yang very\nmuch.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A171",
+      "raw_hex": "f6ea333efbf0a99043d0a9c0ac3e3232f0f368af6ffdf05f905230b048fb33342f303237f0f03d2f7b0a18fb3b3064363790f2f060fd353e3b3b68ec",
+      "en": "{OFF_4C_4B_2}, do{BR}you think you can occupy Chang An\nwith such a small{BR}detachment? I{BR}laugh at your\nfolly.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A1AD",
+      "raw_hex": "2634aeaf3433fbf2bbebc095f0459083ee11fdd0e8ef6f63fbf94325",
+      "en": "We killed{BR}Dong Zhuo. Now peace will return\nto Chang An.{BR}{JMP:$2543}",
+      "vi": ""
+    },
+    {
+      "addr": "$A1C9",
+      "raw_hex": "263490acc00dd086f05fd0bc3534302dfbd0e9f2bbec",
+      "en": "We can finally live without fear{BR}of Dong Zhuo.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A1DF",
+      "raw_hex": "116890a6f09eea3835fbf0a990e708ae792efbee3390a201ae79fd2ef0bc37ead0a9c0acf07e90eff03662fbf121eb1835b0a9fdf059ead0a9c0ac2d383334b0b7ec",
+      "en": "By the way, if{BR}you go 8 yards{BR}west and 1 yard\nsouth, you can find my horse,{BR}Chi Tu Ma. If you\nlike, you can ride him.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A221",
+      "raw_hex": "183590a9d090336434fbf0e32d2f37eaf0a9c0ddf07e90a6f029ec",
+      "en": "If you head due{BR}north, you'll find the palace.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A23C",
+      "raw_hex": "133e90a9c07af21b7b90e4c0e1f0d590e8d0e630b084fd322d64343bb09dec",
+      "en": "Do you know Yuan Shu? He is said to be a very\ncruel man.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A25B",
+      "raw_hex": "d21bf06c2efbf0b7ce31c0a6f005ec",
+      "en": "Yuan Shu calls{BR}himself the Emperor.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A26A",
+      "raw_hex": "15382d2e2fb2bb62fbd096f21b63fbf073612eb0e7f0eb36b0ecfdf05b7bff",
+      "en": "First Dong Zhuo,{BR}now Yuan Shu.{BR}What's going on\nhere?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A289",
+      "raw_hex": "f21b90e1c0a6312dd02cc0e9f226ec",
+      "en": "Yuan Shu is the brother of Yuan Shao.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A298",
+      "raw_hex": "1835921bc0a2f226fb323e3e3f342df0f23462fdee3af0dd90e6c084f01fec",
+      "en": "If Yuan Shu and Yuan Shao{BR}cooperate,\nthey'll be very strong.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A2B7",
+      "raw_hex": "f079904af0b43dfbd052300a313836fbf01ceb26f0ea37b0e2fdf08590e8d04bc0a2d0e2f09d680a663ef0f03d62fbf05d9064f0e6fd3f302d3033f0e134ec",
+      "en": "I've never seen{BR}such a big{BR}castle. With so\nmuch to drink and so many women,{BR}this must be\nparadise.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A2F6",
+      "raw_hex": "263e667a0a113430642f3835643bfbf0872e7aff",
+      "en": "Wow! Beautiful{BR}girls!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A30A",
+      "raw_hex": "d21bc08ef05d901cc0a2f0e19096f0ebfdcf6af01cec",
+      "en": "Yuan Shu left this castle and is now in\nNan Yang castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A320",
+      "raw_hex": "f0f17a0a222f3068b078fbd066f0f0eac0a9312d642f347aff",
+      "en": "Oh! Stay away{BR}from me, you brute!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A339",
+      "raw_hex": "f073612eb0577bff",
+      "en": "What's that?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A341",
+      "raw_hex": "d0b8f2b9eb18fb303c0a300a3f382df0f234b0dbfbf079903ef02efdd6c0e2d079f0e6343db088f0eb36fbf05bebf01dfdf0aa3e6690f0d0e8c075f0a963fbf97224",
+      "en": "I'm Yang Jin. I{BR}am a pirate but{BR}I've heard about\n{OFF_4C_4B_2} so I've been waiting{BR}here. Please\nallow me to join you.{BR}{JMP:$2472}",
+      "vi": ""
+    },
+    {
+      "addr": "$A383",
+      "raw_hex": "d0b8f7ebc0b8f06e905fee6063fb1861339059d0e8f0e935342dfdd0efee832e63fbf9e91c",
+      "en": "I'm {OFF_72}. I'm good with powder.{BR}I'd like to offer\nmy services.{BR}{JMP:$1CE9}",
+      "vi": ""
+    },
+    {
+      "addr": "$A3A8",
+      "raw_hex": "d0b8f7eb18fbf0e5302d90a9c0b1ee6ef0eb360a303db055fdd0e8c01af2bbebd097c0f0d075f0a963fbf9e724",
+      "en": "I'm {OFF_72}. I{BR}hear you are building an army\nto defeat Dong Zhuo. Let me join you.{BR}{JMP:$24E7}",
+      "vi": ""
+    },
+    {
+      "addr": "$A3D5",
+      "raw_hex": "d0b8f763fbd0d8189075c0ebd0602e2f2d6436363b347bfdf9e91c",
+      "en": "I'm {OFF_72}.{BR}May I join in your struggle?\n{JMP:$1CE9}",
+      "vi": ""
+    },
+    {
+      "addr": "$A3F0",
+      "raw_hex": "f0d29060f0e62e2fec",
+      "en": "Fight your best.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A3F9",
+      "raw_hex": "f0fa9008c0b201000000aea92e7aff",
+      "en": "Han Dynasty for 1000 years!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A408",
+      "raw_hex": "ee67fbf6ec",
+      "en": "Welcome{BR}{OFF_4C_4B_2}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A40D",
+      "raw_hex": "d2a9c0a2f2aaeac0a9d065ee6d33b0f0fdf06aebd01dc061f05b63fdf98525",
+      "en": "Guan Yu and Zhang Fei, you have served me\nwell. Please rest here.\n{JMP:$2585}",
+      "vi": ""
+    },
+    {
+      "addr": "$A42C",
+      "raw_hex": "146732d0b0c0f0f6ebc0b8f03990e866303a34b0a9fdf0f390e234302d3b6890db30fbf0f0ce81c066d27037d0e0ee78fdf0253363fbf9fa20",
+      "en": "Excuse me {OFF_4C_4B_2}. I'm sorry to wake you\nup so early but a{BR}messenger from Cao Cao has just\narrived.{BR}{JMP:$20FA}",
+      "vi": ""
+    },
+    {
+      "addr": "$A465",
+      "raw_hex": "102e90a9f03eea6634fbd0642d342f2d38346534b0a6fbf0c5ec",
+      "en": "As you heard, we{BR}must retrieve the{BR}Imperial Seal.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A47F",
+      "raw_hex": "f2a9eeb0fbf2a9eeb0fbd2a8f0e1fdf06cf0eb36b0a963fbf2aaeb26303a34fbf0f3ebd2a8f0e1fdf088f0eb36ec",
+      "en": "Guan Yu...{BR}Guan Yu...{BR}Liu Bei is\ncalling you.{BR}Zhang Fei. Wake{BR}up. Liu Bei is\nwaiting.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A4AD",
+      "raw_hex": "d0a5362d34d0f2c00bd21bc0e9cf6a37f0e0fdf06dd09a30322c64382d3433fbd0a6c0c5f0a29096f06c2efdf0b7ce31c0a6f005eb2634802bf0aa3e6690b7d0e8ee73fdf0ea63fbf97825",
+      "en": "The great General Yuan Shu of Nan Yang has\nsomehow acquired{BR}the Imperial Seal and now calls\nhimself the Emperor. We can't allow him to keep\nit.{BR}{JMP:$2578}",
+      "vi": ""
+    },
+    {
+      "addr": "$A4F8",
+      "raw_hex": "d0a5c0c5f0e190a63f2d3ed0e9c0e92d3e68303b2f68eb1835b0eafd35f0aa2e8e3ec0a6662df0ec360a37f0a22eeeb0ff",
+      "en": "The Imperial Seal is the proof of royalty. If it\nfalls into the wrong hands...{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A529",
+      "raw_hex": "f0a89051c0e8d020f2bb7bfb17307a0a18eaf21462fdd08333f0e13ff0f23237b0a9fbf0efee31ec",
+      "en": "You want to attack Dong Zhuo?{BR}Ha! I, Hua Xiong,\nwill dispatch you{BR}myself.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A551",
+      "raw_hex": "d0b8f2b7eb18fbd03bf0e6ce69c0a9f083907ed0f0f0e0fd353434313b34b0e0fbf214ec",
+      "en": "I'm Lu Bu. I{BR}don't believe you will find me as\nfeeble as{BR}Hua Xiong.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A575",
+      "raw_hex": "f2a962fbf2aaeac047f0a99065f01a3433fdf0f090dbf0e2d0ec18fbf0838e11c0a63530653e2dec",
+      "en": "Guan Yu,{BR}Zhang Fei, today you have defeated\nme but soon I{BR}will return the favor.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A59D",
+      "raw_hex": "226432370a308eabc055ce082e2fd0a230fbce15f04d2e2fb0f0fdd0a2f2b7ebc09bf0a99013c043f0a98e1aee78fd3c302d323790ebc0a23e3232f0f368af5163fbd0733b643d303268ec",
+      "en": "Such a weak army doesn't stand a{BR}chance against me\nand Lu Bu. Did you really think you could just\nmarch in and occupy Luo Yang.{BR}What lunacy.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A5E8",
+      "raw_hex": "243df0e63b383465ee4b63fb21342f2d34f0f2905ac0e8cf6ff0a2fd2d34362d3ef0f3ec",
+      "en": "Unbelievable.{BR}Retreat back to Chang An and\nregroup.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A60C",
+      "raw_hex": "d0b5333e90a9ee73fb373e643d33f0eb36b0f063fbd07d2ff08c90a9f0e8fdceebf0eaec",
+      "en": "Why do you keep{BR}hounding me.{BR}I'll teach you to\nregret it.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A630",
+      "raw_hex": "182e9057c0a6f1197b0a18ae28fbf06f9085f0b2fdd0572eee2feeb0fdff",
+      "en": "Is that the Gemsword? I would{BR}give much for\nthat sword...\n{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A64E",
+      "raw_hex": "f0a8ceb1363865f0eb36b0eafbd0e8f0f07b90a8c0b1f0e83e0a3af0eb33eb26f0ea37fdd2bb18b0f433fb303b3c3e2e2fb0b2f0e72f2f343dfbd0a6f0f0303df0eb36b0e9fd3af0eb333d342e2eebc099d02ef0982ff0eb36b0f0fbf0759060ee377bfdff",
+      "en": "You're giving it{BR}to me? You are too kind. With\nDong Zhuo I had{BR}almost forgotten{BR}the meaning of\nkindness. How about letting me{BR}join your side?\n{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A6B3",
+      "raw_hex": "103bee2debd099eeb2fb18ae6dec",
+      "en": "Alright. How may{BR}I serve.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A6C1",
+      "raw_hex": "180a3664342e2e0a3af0eb333d342e2efbd0e1ee4a2df0f2343363fb23303a34b05d7aff",
+      "en": "I guess kindness{BR}is overrated.{BR}Take this!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A6E5",
+      "raw_hex": "d0b8f7eb18fbf0203433fbcf78f0e8fdd01af2bb63fbd0a4f21bfbf09c3d612f0a2e343d330a642efdee7eeb2634b05efbf01a343362fbf0e62f2d3068343390edf0aefd3e663dae3763fbf95824",
+      "en": "I'm {OFF_72}. I{BR}attacked{BR}Fan Shui Guan to\ndefeat Dong Zhuo.{BR}But Yuan Shu{BR}didn't send us\nfood. We were{BR}defeated,{BR}betrayed by our\nown side.{BR}{JMP:$2458}",
+      "vi": ""
+    },
+    {
+      "addr": "$A733",
+      "raw_hex": "f0a890b1f0e83e0a3bf0f23463fb2637383b3490a9d05ec0f2ef7562fdf2b7908ac05bd0a22f2d3e643d3234330a642e63fbee937a0a1835fdd2bbc0a2d2b7323e3e3f342df0f23462fb6634903b2e2fd0a230fdee15ebd0b8f0e7f0eb36fbf062eb18b017fbd065f07a3db0e62f2f342dfdf06390e8f0aa68b05ffb3833383e2f2e7afbf90025",
+      "en": "You are too late.{BR}While you were at Hu Lao Guan,\nLu Bu came here and trounced us.{BR}Look! If\nDong Zhuo and Lu Bu cooperate,{BR}we don't stand a\nchance. I'm going{BR}home. I should{BR}have known better\nthan to ally with{BR}idiots!{BR}{JMP:$2500}",
+      "vi": ""
+    },
+    {
+      "addr": "$A7BB",
+      "raw_hex": "f05c90e1ef6efbf01bebc015d05bf065fd2e643535342d34330a362d34f0f23b68fbd066f21b612efb322d64343b0a2d3438363dec",
+      "en": "This is Yuan{BR}Castle. People here have\nsuffered greatly{BR}from Yuan Shu's{BR}cruel reign.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A7F0",
+      "raw_hex": "d21b2d303db0e935fbf05f90aad0e9c0aef0a93d36b0872eebf073fdd08366340a333e7bff",
+      "en": "Yuan Shu ran off{BR}with all of our young girls. What\nwill we do?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A815",
+      "raw_hex": "183590a9d0e72ef0bc37fb30f07f90a6ee2b62fbf0a9d0ddf07efdcf6df01cec",
+      "en": "If you go south{BR}along the river,{BR}you'll find\nHuai Nan castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A835",
+      "raw_hex": "d21bf0e02e38363d3433fbf21d90e8ee61fbcf6df01cec",
+      "en": "Yuan Shu assigned{BR}Ji Ling to defend{BR}Huai Nan castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A84C",
+      "raw_hex": "d0e4f06c2eb0b7ee31fbd0a6f0057bfbf056612efd2d38333832643b3e642eec",
+      "en": "He calls himself{BR}the Emperor?{BR}That's\nridiculous.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A86C",
+      "raw_hex": "18902b2e2fc0a2f074921b37c0e033f09fec",
+      "en": "I can't stand what Yuan Shu has done.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A87E",
+      "raw_hex": "f03a9069f0e83efbf09d68ae152eec",
+      "en": "Don't take too{BR}many chances.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A88D",
+      "raw_hex": "f0ee8e72c0a3f07233eb263e2d332eb0acfbd04a3467ce1ef0effdf0302eec",
+      "en": "My wife was saved. Words can{BR}never express my\nthanks.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A8AC",
+      "raw_hex": "f02f90a9c084f085ec",
+      "en": "Thank you very much.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A8B5",
+      "raw_hex": "f09b90a9c01af21d7bff",
+      "en": "Did you defeat Ji Ling?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A8BF",
+      "raw_hex": "15f0ebf0aa680a18b065fbee113433b06263fbd02ff0a9ec",
+      "en": "Finally I have{BR}returned home.{BR}Thank you.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A8D7",
+      "raw_hex": "f05c90e1ef6dfbf01bec",
+      "en": "This is Huai Nan{BR}Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A8E1",
+      "raw_hex": "f2d790f2c0a631302d90e1f09f90e9c0a6ee182eec",
+      "en": "Zhao Yun at the bar is one of the Tigers.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A8F6",
+      "raw_hex": "f056612e0a30b0a93d36fbf0877a0a18ae5ffbd21bf0f433fd3a38333d303f343390aac0a6f0872eae62fbf05bec",
+      "en": "That's a young{BR}girl! I thought{BR}Yuan Shu had\nkidnaped all the girls around{BR}here.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A924",
+      "raw_hex": "ceb3c0a9f67bfbf9b726",
+      "en": "Are you {OFF_4C_4B_2}?{BR}{JMP:$26B7}",
+      "vi": ""
+    },
+    {
+      "addr": "$A92E",
+      "raw_hex": "f0ee8e7237c0e0f06df03790e8c053f0a9ec",
+      "en": "My wife has something to tell you.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A940",
+      "raw_hex": "f038eac0ef3cf0e1f069ec",
+      "en": "Sorry, my mistake.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A94B",
+      "raw_hex": "f0a58e3336f0f234b0e9fbcf6ac01bd0e1f04cfd32f0ec2e2f2d64322f38f0eceb1835fbf0a99020f09662fbf0a990acee9dfdee1c90ea34f0e0eeb4ec",
+      "en": "The west gate of{BR}Nan Yang Castle is under\nconstruction. If{BR}you attack now,{BR}you can probably\nbreak it easily.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A988",
+      "raw_hex": "f09b90a9d0b430fbf0a93d36b0877bff",
+      "en": "Did you see a{BR}young girl?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A998",
+      "raw_hex": "d02ff0a9ebc0eeee728e0837383334fbf0e52dce31f078fdf0abee3cec",
+      "en": "Thank you. My wife doesn't hide{BR}herself away\nanymore.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A9B5",
+      "raw_hex": "d09bf020f0eb36b0a6fb66d0aaf0777bff",
+      "en": "Did attacking the{BR}wall work?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A9C6",
+      "raw_hex": "d05cc0e1ef6ceb1d3efbf09f612e905bf0dbfdf0f0ec",
+      "en": "This is Chen Cang. No{BR}one's here but\nme.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$A9DC",
+      "raw_hex": "f662fbf05d90e130b0982f342dfbd0e9f0eb2f2d3e3364322f38f0ecfdf0b290a9d0e8c06fd0e8f0cceb163efbf0e890b7d0a2f0e5fdd083f0e53b3fb0a963fbd637c0e030b0982f342d63fbf9cc26",
+      "en": "{OFF_4C_4B_2},{BR}this is a letter{BR}of introduction\nfor you to give to Shui Jing. Go{BR}to him and he\nwill help you.{BR}{OFF_4C_4B_2} has a letter.{BR}{JMP:$26CC}",
+      "vi": ""
+    },
+    {
+      "addr": "$AA2B",
+      "raw_hex": "ee8f90a9f0f02ffbf0cc7bff",
+      "en": "Have you met{BR}Shui Jing?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AA37",
+      "raw_hex": "f0e4680a31302dee737a0a16342ffbd0f0303dd02cf04bec",
+      "en": "Hey barkeep! Get{BR}me another drink.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AA4F",
+      "raw_hex": "d0b8f2d7ebc0d8189075f0a963fbf9e526",
+      "en": "I'm Zhao Yun. May I join you.{BR}{JMP:$26E5}",
+      "vi": ""
+    },
+    {
+      "addr": "$AA60",
+      "raw_hex": "d02ff0a9eb18fbeea03b689065303dfb3e313b3836f0f238d0ecf0e8fdf0c6eac0e2189083d065c0e8f0888ea7f03cfdf0a69022c0e8f0759060f0b23234ec",
+      "en": "Thank you. I{BR}currently have an{BR}obligation to\nGong Sun Qian, so I will have to wait until after\nthe battle to join your force.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AA9F",
+      "raw_hex": "10352f342d90a6f0bf62fbf07d90e6c05af05bec",
+      "en": "After the war,{BR}I'll be back here.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AAB3",
+      "raw_hex": "f0e490e1d08431642e6863fbf0e4902bc089f0abf09fec",
+      "en": "He is very busy.{BR}He can't meet anyone.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AACA",
+      "raw_hex": "d056f0982f342db0e1fbd066f0c97bfbf0b89039f0d763fd123ef0f08e2df0eb63fbf91827",
+      "en": "That letter is{BR}from Xu Yuan Zhi?{BR}I'm sorry sir.\nCome right in.{BR}{JMP:$2718}",
+      "vi": ""
+    },
+    {
+      "addr": "$AAEF",
+      "raw_hex": "123ef0f090ebf01e63fbf91827",
+      "en": "Come in please.{BR}{JMP:$2718}",
+      "vi": ""
+    },
+    {
+      "addr": "$AAFC",
+      "raw_hex": "223eead0a9c07af0c97bb0a53dfb18906fd0a9f0effd303365383234ae7b3b68eb1835fbf0a990b0c0c73e2d90c8f0e0fdd0602e2f2df0f23436f0e12f62fbf0e3909fd0ac2e2fc0a2f0e6f0b234b0a963fbf92d27",
+      "en": "So, you know Xu Yuan Zhi? Then{BR}I give you my\nadvice freely. If{BR}you use Fu Long or Feng Chu as\nyour strategist,{BR}no one can stand before you.{BR}{JMP:$272D}",
+      "vi": ""
+    },
+    {
+      "addr": "$AB51",
+      "raw_hex": "f0a568ceb1f0682eb0b1fbd0c7c0a2f0c8ebf024fdf089908ff0e2f0ecec",
+      "en": "They're names are{BR}Fu Long and Feng Chu. You'll\nmeet them soon.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AB6F",
+      "raw_hex": "d0a8ee1733b0e8fb2e2ff0a290edc0a6f00c7b0a18b043fdd0a93c303334b0a6fbce2d333432f0e138f0ecec",
+      "en": "You decided to{BR}stand by the general? I think\nyou made the{BR}right decision.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AB9B",
+      "raw_hex": "f05c90e1ef6afbf01bebf21bfbd0a3eeaf343390a26634fdd05eee7b33ec",
+      "en": "This is Nan Yang{BR}Castle. Yuan Shu{BR}was killed and we\nwere freed.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$ABB9",
+      "raw_hex": "103b3b90e9d0aef0872efbd065ee113433ec",
+      "en": "All of our girls{BR}have returned.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$ABCB",
+      "raw_hex": "f0ee8e72c0a3ee11343390e8f0f063fbf0a890b1f0aefd2e3065383e2dec",
+      "en": "My wife was returned to me.{BR}You are our\nsavior.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$ABE9",
+      "raw_hex": "f67afbd226c0ebcf69f0e1fd3f2d343f302df0eb3690e8c0e7f0e890bfd0e83065343d3634fbd0b3312df02c612efd3334f0f237eb1134fbee5bec",
+      "en": "{OFF_4C_4B_2}!{BR}Yuan Shao in Bo Hai is\npreparing to go to war to avenge{BR}his brother's\ndeath. Be{BR}careful.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AC24",
+      "raw_hex": "f09b3d612f0a188e78c0b4d21bee2dfbf0bcce37f0a6fdf01cec",
+      "en": "Didn't I just see Yuan Shu right{BR}outside the\ncastle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AC3E",
+      "raw_hex": "f07990d0f0e72ffbd0a6c0c5d0e83f2d3e6534b0efee31fdf005ead0dcc0a9ce37f04d2e2fb0f063fbf0f1ead0a9f0b1fdf2a963fb14f084313e3368eaeeaffbf0b77aff",
+      "en": "I've already got{BR}the Imperial Seal to prove myself\nEmperor, yet you side against me.{BR}Oh, you are\nGuan Yu.{BR}Everybody, kill{BR}him!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AC82",
+      "raw_hex": "f0a890b1c084f01febd0a466f0e53dfbce04eeac2e62fd2d643d3df0eb3690e130b06efb2e2f2df0f2343668ebee40f0ed34fbf2a963fdf94d27",
+      "en": "You are very strong. But when{BR}strength fails,\nrunning is a good{BR}strategy. Goodbye{BR}Guan Yu.\n{JMP:$274D}",
+      "vi": ""
+    },
+    {
+      "addr": "$ACBC",
+      "raw_hex": "f0a4921bc0a3ced0c0edf2aaec",
+      "en": "But Yuan Shu was surrounded by Zhang Fei.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$ACC9",
+      "raw_hex": "d0a833d0b133343568b0f07bfbceadd0a6f00563fbf09790f0f0e7ec",
+      "en": "You dare defy me?{BR}I am the Emperor.{BR}Let me go.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$ACE5",
+      "raw_hex": "d21b2d303db078fbd0e8ef69eb17c0e1312dd02cf226fdd0a3f088f0eb36fbf033ec",
+      "en": "Yuan Shu ran away{BR}to Bo Hai. His brother Yuan Shao\nwas waiting{BR}there.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AD07",
+      "raw_hex": "f2d7612e0a2ef0e12f342dfbf0a38e52c0edf226ec",
+      "en": "Zhao Yun's sister{BR}was captured by Yuan Shao.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AD1C",
+      "raw_hex": "d21bc0a334673432642f343390a2c0b3303c31f0ea38f0ec2e908af0e8fd3d306436372febc0d3ee113433b0e8fbef6aec",
+      "en": "Yuan Shu was executed and his ambitions came to\nnaught. Peace returned to{BR}Nan Yang.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AD4D",
+      "raw_hex": "f663fbd079f0e6343db088f0eb36fbd0b2f0a9ebf0b8fdf5eac0a6ee9190e9ef69fbf01bebd07deeaffdf0a990a22d343334343cb0effb312df02c612eaea563fb1f2d343ff0b190e8ee9a7aff",
+      "en": "{OFF_4C_4B_2}.{BR}I've been waiting{BR}for you. I'm\n{OFF_4A}, the lord of Bo Hai{BR}Castle. I'll kill\nyou and redeem my{BR}brother's glory.{BR}Prepare to die!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AD9A",
+      "raw_hex": "163eb062eaf2a863fbf0a8ceb13e3165383e642e3b68fbd0e32f372d34f0f290e8f0f0ec",
+      "en": "Go home, Liu Bei.{BR}You're obviously{BR}no threat to me.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$ADBE",
+      "raw_hex": "f05c90e1ef69fbf01bec",
+      "en": "This is Bo Hai{BR}Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$ADC8",
+      "raw_hex": "f22690e1c0d5f0e890e6d0ebef66fbf01beb26d05bf0e1fdcf66f0abf09e7bfb183d90a6ee367bff",
+      "en": "Yuan Shao is said to be in Ji Zhou{BR}Castle. Where is\nJi Zhou anyway?{BR}In the east?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$ADF0",
+      "raw_hex": "1134b0bf68b0e9fbd22cc0a2f22debf0a568b0b1fdd084f02a35643bec",
+      "en": "Be wary of{BR}Yan Liang and Wen Hun. They are\nvery powerful.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AE0D",
+      "raw_hex": "f2d6eaf2d662fbf2d6ebf056612efbd0aa2ed0e5f0432efdf02eeb0a22c0e52e2ff0a22e9033c0aaf0a1907fee53fdf0a69027d0e2c0e3f09f90aceea8ec",
+      "en": "Xu Zhe, Xu Zhe,{BR}Xu Zhe. That's{BR}all she thinks\nabout.  She stands there all day long blocking\nthe bridge so no one can cross.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AE4B",
+      "raw_hex": "18b0e5302db226fb37d0e0300a3d3466fbf0b2f04290ebf0a6fdee36ec",
+      "en": "I hear Yuan Shao{BR}has a new{BR}fortress in the\neast.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AE68",
+      "raw_hex": "ee8f90a9f0e6343db0e8fbf0a6908bd0ebc0a6ee337bfbf90a28",
+      "en": "Have you been to{BR}the cave in the west?{BR}{JMP:$280A}",
+      "vi": ""
+    },
+    {
+      "addr": "$AE82",
+      "raw_hex": "f09b90a9c089f0cd7bff",
+      "en": "Did you meet Dan Fu?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AE8C",
+      "raw_hex": "f0f1eaf057612eb06eec",
+      "en": "Oh, that's good.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AE96",
+      "raw_hex": "189043d0eaee28fbd0e630906e38333430ec",
+      "en": "I think it would{BR}be a good idea.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AEA8",
+      "raw_hex": "10909df06c3433fbf0cd90e1d0d5c0e8d086f033ec",
+      "en": "A man called{BR}Dan Fu is said to live there.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AEBD",
+      "raw_hex": "d21b2d303db078fbd0e8ef66fbf01bec",
+      "en": "Yuan Shu ran away{BR}to Ji Zhou{BR}Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AECD",
+      "raw_hex": "d2262e6634302d2efbf0e590832d343334343cfbd0b3312df02c2efd373ef0e32dec",
+      "en": "Yuan Shao swears{BR}he will redeem{BR}his brothers\nhonor.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AEEF",
+      "raw_hex": "183d90a6343d3362fbd21bc08af05a905bd0e8f0e636fdd0b2f226612efbf0e53b3febf0e4902b333efbf0abd037f0edfdf0b7ee31ec",
+      "en": "In the end,{BR}Yuan Shu came back here to beg\nfor Yuan Shao's{BR}help. He can't do{BR}anything by\nhimself.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AF25",
+      "raw_hex": "d226c0e1303d362d68eb0a17d0e1c054d0e12d34303368b0e8fdf020ec",
+      "en": "Yuan Shao is angry.  His Army is ready to\nattack.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AF42",
+      "raw_hex": "f2d6ead0efee8e63fb26f05b90b1f0a97bff",
+      "en": "Xu Zhe, my love.{BR}Where are you?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AF54",
+      "raw_hex": "f2d67ab0f1eac0b8ce53c0a6f027ebb0b8fdf039ead0e7c0ec30eea863fbf94e28",
+      "en": "Xu Zhe! Oh, I'm blocking the bridge.  I'm\nsorry, go on across.{BR}{JMP:$284E}",
+      "vi": ""
+    },
+    {
+      "addr": "$AF75",
+      "raw_hex": "f6eb133efbf0a98e05f0f07bfbf0cceb1168b0a6fdf09eeaf09c90a9c0e7f0e890a6d08bf0dc7bfbf98728",
+      "en": "{OFF_4C_4B_2}. Do{BR}you remember me?{BR}Shui Jing. By the\nway, did you go to the cave yet?{BR}{JMP:$2887}",
+      "vi": ""
+    },
+    {
+      "addr": "$AFA0",
+      "raw_hex": "f0a89017f0b43afbf2d6ec",
+      "en": "You should seek{BR}Xu Zhe.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AFAB",
+      "raw_hex": "f0a89017c0e7f096ec",
+      "en": "You should go now.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AFB4",
+      "raw_hex": "f0a890b1f0b4c071f2d67bb0e4612e0a30fbf0513433909dd0e2f096fdf0e5907bd0edc0a6f06890e9f0cdec",
+      "en": "You are seeking Xu Zhe? He's a{BR}wanted man so now\nhe goes by the name of Dan Fu.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$AFE0",
+      "raw_hex": "d0a52d3e3033b0e1fbee6f3433b0edfb3334312df0e1eaf0e13d612fb0ea7bfd242e34905dee60fbd0e8323b34302d0a300a3ff0e02e63fbf6fdee0633ae71fbee60ec",
+      "en": "The road is{BR}blocked by{BR}debris, isn't it?\nUse this powder{BR}to clear a pass.{BR}{OFF_4C_4B_2}\nreceived black{BR}powder.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B023",
+      "raw_hex": "d0b8f0cdea30fb3cf0a038303bb0a02efb3334653e2f3434ebf0b890ec30fd2c64342e2febd0d818fbee89905ff0a97bfbf9e91c",
+      "en": "I'm Dan Fu, a{BR}martial arts{BR}devotee. I'm on a\nquest. May I{BR}travel with you?{BR}{JMP:$1CE9}",
+      "vi": ""
+    },
+    {
+      "addr": "$B057",
+      "raw_hex": "f0e43b3fb0f07aff",
+      "en": "Help me!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B05F",
+      "raw_hex": "f03a8eaff0f07aff",
+      "en": "Don't kill me!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B067",
+      "raw_hex": "13383490a9333e362eb0e9fbf226ebb0f162fbf0a990b1f05ffdf2a87bb038ec",
+      "en": "Die you dogs of{BR}Yuan Shao.  Oh,{BR}you are with\nLiu Bei? Sorry.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B087",
+      "raw_hex": "d05cc0e1ef67fbf01bec",
+      "en": "This is Guang Zong{BR}Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B091",
+      "raw_hex": "182f8e6a37c0e0f226612efb2e2f343d3237902ef0ea63fd18b0e62f90e5ee6afb37d0e02e3f38342efb2e3a643bd071ee62fdd0ebc05bf06d66f05bec",
+      "en": "It still has Yuan Shao's{BR}stench about it.\nI bet he still{BR}has spies{BR}skulking around\nin here somewhere.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B0CE",
+      "raw_hex": "f67afbee8f90a92e342fb060fb3b38353490eb3e2d33342d7bfdf0a89083d0e7c0e8d089d08ff09663fbf91229",
+      "en": "{OFF_4C_4B_2}!{BR}Have you set your{BR}life in order?\nYou will go to meet them now.{BR}{JMP:$2912}",
+      "vi": ""
+    },
+    {
+      "addr": "$B0FB",
+      "raw_hex": "f0a890b1f0e83efbf01febd07dc076f05a90a2ceaff0a9fd3bf0f2342dec",
+      "en": "You are too{BR}strong. I'll come back and kill you\nlater.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B119",
+      "raw_hex": "18903e300a2ef0e82d68fbf06690a62f663e0a66f0e134fbf0f03d90f2d0a6f08bfdf0eb90a6ee33ec",
+      "en": "I heard a story{BR}from the two wise{BR}men at the cave\nin the west.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B142",
+      "raw_hex": "22f0f33f3e2e34333b68ea3835fbf0a990e7ee36fbf0a9d0ddf07efdcf66f01bec",
+      "en": "Supposedly, if{BR}you go east{BR}you'll find\nJi Zhou Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B163",
+      "raw_hex": "f05c90e1ef66fbf01bec",
+      "en": "This is Ji Zhou{BR}Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B16D",
+      "raw_hex": "10ae7c903337c0e0333465343b3e3f34330a300a3d3466fb2f683f3490e92eee2f63fdf0d8d0e66634b0acfb323e3c3cf0e12e38d0ecf06dec",
+      "en": "A shop there has developed a new{BR}type of sword.\nMaybe we can{BR}commission some.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B1A6",
+      "raw_hex": "263490aaee68fbce5cc0e8f2a8ec",
+      "en": "We all pledge{BR}loyalty to Liu Bei.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B1B4",
+      "raw_hex": "d0a52f2d3430ee492eb0ebfbf0a69029f0b033fbd0e8f0e6f07f90e8642efdf0abf09eec",
+      "en": "The treasures in{BR}the palace used{BR}to belong to us\nanyway.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B1D8",
+      "raw_hex": "f03290e1300a66f0e134fb3f2d38342e2f9094c0a6f01cebf0a8fdf0179089c05ff0b7ec",
+      "en": "There is a wise{BR}priest near the castle. You\nshould meet with him.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B1FC",
+      "raw_hex": "123ef0f090ebf01eec",
+      "en": "Come in please.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B205",
+      "raw_hex": "103d0a3e3b330a2eee2f2e3cf0ea37fbd0e1f019ebf0e4612efbf0e6343dae3bf0eb36b0b2fdf0a9ebd0e4c0a3ee98f0eb36b06dc037d02ef06dfd2eee2f2eec",
+      "en": "An old swordsmith{BR}is coming. He's{BR}been looking for\nyou. He was saying something about some\nswords.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B245",
+      "raw_hex": "f6eb18fbd06530b0982f342dfbd066f2d6612efd3cf02ceb12303db0a9fb312df0eb3690b7f05b7bff",
+      "en": "{OFF_4C_4B_2}. I{BR}have a letter{BR}from Xu Zhe's\nmother. Can you{BR}bring him here?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B26E",
+      "raw_hex": "ce40f07762fbf6ec",
+      "en": "Good work,{BR}{OFF_4C_4B_2}.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B276",
+      "raw_hex": "18b0b2f0e72f90e8c053d0a9f06df037eb1835fbf0a990e72ef0bc37b066fdf0a6908b18b08633fbf0ebeaf0a9f0dd907e30fbf027eb122d3e2e2eb0a6fdf02790a2c0e72ef0bc3790e82dc08cf2d5612efdf0eb3debc0ccf06c3433b0b7fbf0c7eb1c303a34b0b7fdd0602ef0f3ee32342d63fbf97b2d",
+      "en": "I forgot to tell you something. If{BR}you go south from\nthe cave I lived{BR}in, you'll find a{BR}bridge. Cross the\nbridge and go south to reach Zhu Ge Liang's\ninn. Shui Jing called him{BR}Fu Long. Make him\nyour supporter.{BR}{JMP:$2D7B}",
+      "vi": ""
+    },
+    {
+      "addr": "$B2ED",
+      "raw_hex": "f6ebc0b8f7ebc0eef0282eeaf29ffdf0a292a0c065d06df0ebf0b23cf0f238c0ecd0b2f0a9eb1835b0a9fdd0e72ef0bc37b066fbf05beaf0a9d0ddc07ef0a6382db03debf0a568fdd0b1f088f0eb36b0e8fbd089f0a963fbf9a429",
+      "en": "{OFF_4C_4B_2}. I'm {OFF_72}. My friends, Ma Liang\nand Ma Su have some information for you. If you\ngo south from{BR}here, you'll find their house. They\nare waiting to{BR}meet you.{BR}{JMP:$29A4}",
+      "vi": ""
+    },
+    {
+      "addr": "$B348",
+      "raw_hex": "f0d8f0e69096c0a6d016c0e9d0f8f0acfdd092ee9af0eb36b0ebfb2e343d2e34ce90f0bf2eec",
+      "en": "Maybe now the people of Jing Zhou can\nstop dieing in{BR}senseless wars.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B36E",
+      "raw_hex": "f01d903bee98fbf0e3ebd0d9c016d0b13f342df0e137f0eb36fdee42ee903b68ec",
+      "en": "Please don't say{BR}no. Our people are perishing\nneedlessly.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B38F",
+      "raw_hex": "f02f2e90b22f30c071f0a69067d0e8c089d05ff29fec",
+      "en": "Thanks for taking the time to meet with Ma Liang.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B3A5",
+      "raw_hex": "f67bb0b8fbf7ebd0ee312dc02cd29ff0e1fdf088f0eb3690b2c0a9d0eb30b03dfb2ef0bc3779ce36f066fdf05bebd01dc0e7f08990b7c0a2f02390e8f0b3fd2ef0e82d68ec",
+      "en": "{OFF_4C_4B_2}? I'm{BR}{OFF_72}. My brother Ma Liang is\nwaiting for you in a house{BR}south-east from\nhere. Please go meet him and listen to his\nstory.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B3EA",
+      "raw_hex": "f67bb0b8fbf29feb18b0a3fb373e3ff0eb360a18ae28fdf08990a9f0e2f0eceb18fbd065300a3530653e2db0e8fbf0e03a63fd15d0ae36ee4af0e32d2efbd0b1f02df0eb36ae4afbf0f8ebf0a5fd323e3c3cf0ec909dc0e12e643535342df0eb3690b2f0ea63fbd01d2e2f3031383b386934fdd0f8c0a2d010c0a6f0169066f0a6382dfdee42ee90fbf0ebf02df0eb36ec",
+      "en": "{OFF_4C_4B_2}? I'm{BR}Ma Liang. I was{BR}hoping I would\nmeet you soon. I{BR}have a favor to{BR}ask.\nFour governors{BR}are fighting over{BR}Jing Zhou. The\ncommon man is suffering for it.{BR}Please stabilize\nJing Zhou and release the people from their\nneedless{BR}infighting.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B41D",
+      "raw_hex": "15d0ae36ee4af0e32d2efbd0b1f02df0eb36ae4afbf0f8ebf0a5fd323e3c3cf0ec909dc0e12e643535342df0eb3690b2f0ea63fbd01d2e2f3031383b386934fdd0f8c0a2d010c0a6f0169066f0a6382dfdee42ee90fbf0ebf02df0eb36ec",
+      "en": "Four governors{BR}are fighting over{BR}Jing Zhou. The\ncommon man is suffering for it.{BR}Please stabilize\nJing Zhou and release the people from their\nneedless{BR}infighting.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B47B",
+      "raw_hex": "f6ebc0a8d06533d09ff06a63fb2134303b904537f0e0fdf00d9076c0e8d0a6048e9cc0e9f0f8ebf0d9fdf077905bc0e135f0ebf0e1f0e533eb1168b0a6fbf09eead0b8f06df074fdd0e9300a3cf0a038303bb0a02efbf0d6342d2feb1835b0a9c0ddd065f0f0ea186133b059fdf0e89075f0a963fbf9e91c",
+      "en": "{OFF_4C_4B_2}. You have done well.{BR}Real peace has\nfinally come to the 4 counties of Jing Zhou. Our\nwork here is finished. By the{BR}way, I'm somewhat\nof a martial arts{BR}expert. If you'll have me, I'd like\nto join you.{BR}{JMP:$1CE9}",
+      "vi": ""
+    },
+    {
+      "addr": "$B4F3",
+      "raw_hex": "f0ee9068c0e1f763fbf09790f0d075f0a963fdf9e91c",
+      "en": "My name is {OFF_72}.{BR}Let me join you.\n{JMP:$1CE9}",
+      "vi": ""
+    },
+    {
+      "addr": "$B509",
+      "raw_hex": "f0ee9068c0e1f763fbf01d9098f0f0fdd075f0a963fbf9e91c",
+      "en": "My name is {OFF_72}.{BR}Please let me\njoin you.{BR}{JMP:$1CE9}",
+      "vi": ""
+    },
+    {
+      "addr": "$B522",
+      "raw_hex": "f05c90e1ef65fbf01bec",
+      "en": "This is Chang Sha{BR}Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B52C",
+      "raw_hex": "f0b58eaec033303bf09e2e9065d0e8c0e6f0bf7bff",
+      "en": "Why does there always have to be war?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B541",
+      "raw_hex": "26349017c069cf64c01b3d34672fec",
+      "en": "We should take Gui Yang Castle next.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B550",
+      "raw_hex": "f05c90e1d0ef3f342ffbd04eee77eb2238323afb61343ceaee77eb173062fdf0f4eb19642e2f0a3a383333f0eb36ec",
+      "en": "This is my pet{BR}tiger Wang. Sick{BR}'em, Wang. Ha,\nha. Just kidding.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B57F",
+      "raw_hex": "162d2d2d2deeb0ff",
+      "en": "Grrrr...{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B587",
+      "raw_hex": "d03a2f2d642e2ffb36ee4af0e32d0a29373e0a15303dfbd0e9ef64fdf01bec",
+      "en": "Don't trust{BR}governor Zho Fan{BR}of Gui Yang\nCastle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B5A6",
+      "raw_hex": "f0ee8e9137d0e02e343d2ffbf0f090e8d011c0a9d05f3e3f343d0a302d3c2eb0e8fdd0b337643c313b34fbf01cebc0d9eee2fd3032323e3c3c3e33f0f238f0ec2efbd083ee493b68b0e6fbf0eb3033342c64f0f23490db6634fdd0b1300a3c3e33342e2ffb353e3b3aec",
+      "en": "My lord has sent{BR}me to welcome you with open arms to\nhis humble{BR}castle. Our simple\naccommodations{BR}will surely be{BR}inadequate but we\nare a modest{BR}folk.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B610",
+      "raw_hex": "d03ac0e6ee5933ebf0a568fbd0b1300a2f2df08c342d3e642efd3b3e2fec",
+      "en": "Don't be deceived. They{BR}are a treacherous\nlot.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B62E",
+      "raw_hex": "d6c0eff028ead098c0f02ef09a90a9d0e8f060fdee20f0eb36fb2c64f0a0342d2e63fbf9ee2a",
+      "en": "{OFF_4C_4B_2} my friend, let me show you to your\nsleeping{BR}quarters.{BR}{JMP:$2AEE}",
+      "vi": ""
+    },
+    {
+      "addr": "$B654",
+      "raw_hex": "f6eac0a933d0b1ee117b7afb1c343d7a0a1a383b3bb0b77afdf9642b",
+      "en": "{OFF_4C_4B_2}, you dare return?!{BR}Men! Kill him!\n{JMP:$2B64}",
+      "vi": ""
+    },
+    {
+      "addr": "$B670",
+      "raw_hex": "ce40ee27eaf0a63dec",
+      "en": "Good night, then.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B679",
+      "raw_hex": "f073612eb0e7f0eb36b0ec7bfbd05cee3b2e905930fb2f2d303f63fd26303790f4f0f47ab0a8fbee752eeb2634616534b0e72ffbf0a98e2d66f05bfd66349051f0a963fb1f2d343ff0b190e8ee9aec",
+      "en": "What's going on?{BR}This looks like a{BR}trap.\nWah ha ha! You{BR}fools. We've got{BR}you right where\nwe want you.{BR}Prepare to die.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B6C8",
+      "raw_hex": "26f0ec612fb0a9fb2d3432f0ecee372d7bff",
+      "en": "Won't you{BR}reconsider?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B6DA",
+      "raw_hex": "d0a8302d2d3e36303d2ffb662d342f3237ebd093c067d0e82ff08c90a9f06dfdf09d3d342d2e7aff",
+      "en": "You arrogant{BR}wretch. It's time to teach you some\nmanners!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B702",
+      "raw_hex": "18906ff0f363fbd01d2e3fd0b1f0f0ec",
+      "en": "I give up.{BR}Please spare me.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B712",
+      "raw_hex": "f05c90e1ef64fbf01bec",
+      "en": "This is Gui Yang{BR}Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B71C",
+      "raw_hex": "f0a89064d0bec0a635d0aeee9cfbd04cf060fd32f0ec2f2d3e3bec",
+      "en": "You must put the four counties{BR}under your\ncontrol.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B737",
+      "raw_hex": "f03290e130b084fbf02a35643bb09dfbf06c3433fdd2c5c0ebcf63f01bec",
+      "en": "There is a very{BR}powerful man{BR}called\nXing Dao Rong in Ling Ling Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B755",
+      "raw_hex": "d093382df0ec3832b057fbd0f866f0ec612ffbf07a9045eea7fdf0ea90e132f0ec2c64342d3433ec",
+      "en": "It's ironic that{BR}Jing Zhou won't{BR}know peace until\nit is conquered.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B77D",
+      "raw_hex": "f05c90e1ef63fbf01bec",
+      "en": "This is Ling Ling{BR}Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B787",
+      "raw_hex": "12f0e5323a90a6f0b130fbce62f0f0ec",
+      "en": "Check the area{BR}around me.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B797",
+      "raw_hex": "f02f2e90e8f0a962fbd0f8c0e1f00d8e7bf066fdf0bfec",
+      "en": "Thanks to you,{BR}Jing Zhou is finally free from\nwar.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B7AE",
+      "raw_hex": "d0b8ee7b9066c0a6f0e5ee9690912f3067ec",
+      "en": "I'm free from the heavy land tax.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B7C0",
+      "raw_hex": "26302d0a37d0e02d306530363433fbf05d9091d0e0c07ff0e09016f0acfdee05eb2634fb2e2f302d653490e8d0dac0b2f0222e0a66340a32f0b1fd3d306436372fb0b2ebc095d0a6f0bf2df0eb360a37c0e0f0923f34337b0a2634b0b1fdee7bec",
+      "en": "War has ravaged{BR}this land as long as people can\nremember. We{BR}starve to pay for battles we care\nnaught for. Now the warring has stopped? We are\nfree.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B821",
+      "raw_hex": "f05c90e1ef62fbf01bec",
+      "en": "This is Wu Ling{BR}Castle.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B82B",
+      "raw_hex": "182f90e1d0d5c057cf65c01cd0e1f0ebf0f431f0ea3433b0edfd303d0a3e3b33b04e63fb1465343d8e86f0e5612efb3e3b33eaf0e590e1ee6afdd084f02a35643b63fb123e643b3390e5d0e6c09ff0e990a6353865347bff",
+      "en": "It is said that Chang Sha castle is inhabited by\nan old tiger.{BR}Even though he's{BR}old, he is still\nvery powerful.{BR}Could he be one of the five?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B883",
+      "raw_hex": "263e643b3390a92e342f2f3b34fbcf65c01b303bf0e27bff",
+      "en": "Would you settle{BR}Chang Sha Castle also?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B89B",
+      "raw_hex": "183daf63fbf01b90e1300a362d34c0f266f0e134909df0bbfdc0cc2d3435342d2d343390e8c0e0f0c8ebf0e4fd303d2e66342d2eb0e8fbf29dec",
+      "en": "In Ling Ling{BR}Castle is a great wise man who\nShui Jing referred to as Feng Chu. He\nanswers to{BR}Pang Tong.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B8D5",
+      "raw_hex": "f05c90e1d0efc04eee77ec",
+      "en": "This is my tiger Wang.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B8E0",
+      "raw_hex": "d0ee312dc02cd2d5c0e1f0e32fb062ebd0e4eeb2fdf0e690ebd0a6c03dd0e9c0c3d0ebef7ffd25383b3b30363463fbf9ca2a",
+      "en": "My brother Zhu Ge Liang is not home. He may\nbe in the house of Cui Zhou Ping in Lou Sang\nVillage.{BR}{JMP:$2ACA}",
+      "vi": ""
+    },
+    {
+      "addr": "$B912",
+      "raw_hex": "f0a8ceb1ee3bf0eb36fbd0b2f2d57bfbf0e490a3f05beaf0dbfdf0e5612eb0d0fbf08e63fbf9e62a",
+      "en": "You're looking{BR}for Zhu Ge Liang?{BR}He was here, but\nhe's already{BR}left.{BR}{JMP:$2AE6}",
+      "vi": ""
+    },
+    {
+      "addr": "$B93A",
+      "raw_hex": "f6ebc0ee312df02c90a3ee78fbf05bead0dbf0e5fdf0d09082c0bcf04deb1835b0e5fbf0762eb05aeaf07dfdf06c90ecd0a9c0f2cf6af01b63fbd01df088fdf033ec",
+      "en": "{OFF_4C_4B_2}. My brother was just{BR}here, but he\nalready went out again. If he{BR}comes back, I'll\ncall on you at Nan Yang Castle.{BR}Please wait\nthere.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B97C",
+      "raw_hex": "f6eac0ef312dd02cc0e1f061f0eb3690ebf0a6fd3d34672fae45ebc01dd076f0ebec",
+      "en": "{OFF_4C_4B_2}, my brother is resting in the\nnext room. Please come in.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B99E",
+      "raw_hex": "f9482a",
+      "en": "{JMP:$2A48}",
+      "vi": ""
+    },
+    {
+      "addr": "$B9A1",
+      "raw_hex": "d2d5c0e1ee20f0eb36eb133eb0a9fb66303a3490b7f0f37bff",
+      "en": "Zhu Ge Liang is sleeping. Do you{BR}wake him up?{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$B9BA",
+      "raw_hex": "f0ba90b1f0a97bfb12303d612f90a9d0b4c0b8ee20f0eb367b7a0a182eb0effdf03d90ecce463e2dfbf06df0377b0a1d3e7bfbf0a53d0a6634b065fdf0e3f03790e82f303b3afbf02eeb16342f90bcc0e9f05b7aff",
+      "en": "Who are you?{BR}Can't you see I'm sleeping?! Is my\nhouse on fire or{BR}something? No?{BR}Then we have\nnothing to talk{BR}about. Get out of here!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BA0F",
+      "raw_hex": "d0b8f039eb26f0e53dfbd0e566303a342eb0f3eac07df05390b7f0a9fdf06c3433ec",
+      "en": "I'm sorry. When{BR}he wakes up, I'll tell him you\ncalled.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BA31",
+      "raw_hex": "f67bfbeeb06830663dceb0c0b8f03990e8ce73f0a9fdf088f0eb36eb18b03efbd0602ef0e82d68b066fbf2d6ebf0a5fd3f2d3e313b343c90e118b065fb300a312df02cea19f0eb62fbd0bb189064ee3bfdf03cebf0993465342d62fb2ef0eb323490a9c065f06c343390ecd0f0f0e2fdf09d68b0672e90a218fb2ef0f3ce32c060383334f0e0ea18b02bfd2d3435f0b090a9c0abf07f342deb18b083fbd075f0a963fdd2d537c0e0f0753433b08f7afdf6ebc0b8f0e7f0eb3690e8d0e7c0e8cf64f01cfdd0e82d343d3466b06dfb30322c6430f0eb2f303d32342e63fbf07d9089f0a9fdf033ec",
+      "en": "{OFF_4C_4B_2}?{BR}...yawn... I'm sorry to keep you\nwaiting. I heard{BR}your story from{BR}Xu Zhe. The\nproblem is I have{BR}a brother, Jin,{BR}who I must look\nafter. However,{BR}since you have called on me so\nmany times and I{BR}support your ideas, I can't\nrefuse you any longer. I will{BR}join you.\nZhu Ge Liang has joined them!\n{OFF_4C_4B_2}. I'm going to go to Gui Yang castle\nto renew some{BR}acquaintances.{BR}I'll meet you\nthere.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BAE1",
+      "raw_hex": "f6ebc0b8f0e7f0eb3690e8d0e7c0e8cf64f01cfdd0e82d343d3466b06dfb30322c6430f0eb2f303d32342e63fbf07d9089f0a9fdf033ec",
+      "en": "{OFF_4C_4B_2}. I'm going to go to Gui Yang castle\nto renew some{BR}acquaintances.{BR}I'll meet you\nthere.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BB18",
+      "raw_hex": "f0f1ead0a9c00d3c303334b0eaeb1bf0e12f343d62fbf0ec90a6d09ef05b62fd180a2d303d8e3ec0eff02862fbf251ebf0e4fdf0e83b3390f0d057c0ebf0f990a632f0ea38342efbd0b1f0e6f0eb360a2d3038333433fdf0ed9014d0a2c0a6313e2d33342d2eb0b1fbeec6343390edf0a6fdd238f05563fb22f0eb323490a9d0b1c0b32d343bf0f2386534eaf0a6fd36ee4af0e32d62fbf247eaf0e6362efbf0a990e8d076f0e8fdd0b3303833eb1835b0a9fbd083f0e7ea18b083fbced6f0a963fdf9642d",
+      "en": "Oh, you finally made it. Listen,{BR}on the way here,\nI ran into my friend,{BR}Zhang Song. He\ntold me that in Shu the cities{BR}are being raided\nby rebels and the borders are{BR}threatened by the\nHan Zhong army.{BR}Since you are his relative, the\ngovernor,{BR}Liu Zheng, begs{BR}you to come to\nhis aid. If you{BR}will go, I will{BR}accompany you.\n{JMP:$2D64}",
+      "vi": ""
+    },
+    {
+      "addr": "$BBDD",
+      "raw_hex": "189064f0e690ec37c0a2f0b290a6f02263fbf01d9098d0f0f0e7fdd05ff0a963fbf9e91c",
+      "en": "I must be on hand for the battle.{BR}Please let me go\nwith you.{BR}{JMP:$1CE9}",
+      "vi": ""
+    },
+    {
+      "addr": "$BC01",
+      "raw_hex": "26349089f04deb18fb66f0e13790a9ceaac0ebf0613e2df0eb3690a6f0fafdf008ec",
+      "en": "We meet again. I{BR}wish you luck in restoring the Han\nDynasty.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BC23",
+      "raw_hex": "d2aac0e1ee3bf0eb3690b2c0a9f0f290a6f029ec",
+      "en": "Zhang Fei is looking for you at the palace.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BC37",
+      "raw_hex": "d2a9c0e1ee3bf0eb3690b2c0a9f0f290a6f029ec",
+      "en": "Guan Yu is looking for you at the palace.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BC4B",
+      "raw_hex": "18903eef63fbd01cc0a3cebbf0edfdf2cc90e9f0fcec",
+      "en": "I heard Ling Ling{BR}castle was occupied by\nLu Meng of Wu.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BC61",
+      "raw_hex": "2630377a0a223e3bee9a2d2eb0e9fbf0fc9083d0e6c05bd0ab3c3ef0f03d2fec",
+      "en": "Wah! Soldiers of{BR}Wu will be here any moment.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BC81",
+      "raw_hex": "f03290b1d0e2f09d68fbf0e23bee9a2d2e90e9d0fcc0ebf0f8ec",
+      "en": "There are so many{BR}soldiers of Wu in Jing Zhou.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BC9B",
+      "raw_hex": "f663fbcf63c01bd0a2ef62fdd01bc05eee5290edf0fc63fb263490642d3432303f2f642d34fdf08fec",
+      "en": "{OFF_4C_4B_2}.{BR}Ling Ling Castle and Wu Ling\nCastle were captured by Wu.{BR}We must recapture\nthem.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BCC4",
+      "raw_hex": "d0d337d0e0c076f0ec3234b04dec",
+      "en": "Peace has come once again.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BCD2",
+      "raw_hex": "188e5fc045ce28c04aee11ec",
+      "en": "I thought peace would never return.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BCDE",
+      "raw_hex": "10303036377ab0fc612efbf0e23bee9a2d2eaeaf3433fbd0eff028ec",
+      "en": "Aaagh! Wu's{BR}soldiers killed{BR}my friend.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BCFA",
+      "raw_hex": "296969636329696963ec",
+      "en": "Zzz..Zzz..{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BD04",
+      "raw_hex": "18907af09d68b0b23c2efbd0e93cf0a038303bb0a02e63fbd0eeeee52e90b1f0f2fdd06033f0e13f3e2e303b63fbf9e91c",
+      "en": "I know many forms{BR}of martial arts.{BR}My talents are at\nyour disposal.{BR}{JMP:$1CE9}",
+      "vi": ""
+    },
+    {
+      "addr": "$BD35",
+      "raw_hex": "d0a8c065f226612eb09063fb103b3b90e9f226fdd0a2f21b612efb34f0e7f09d383032303b0a3f3b303d2efbd065f0e6343d0a643d33f09f63fdd0d32e342f2f3b342efbee4a90a6f09163fbf98029",
+      "en": "You have Yuan Shao's head.{BR}All of Yuan Shao\nand Yuan Shu's{BR}egomaniacal plans{BR}have been undone.\nPeace settles{BR}over the land.{BR}{JMP:$2980}",
+      "vi": ""
+    },
+    {
+      "addr": "$BD84",
+      "raw_hex": "189086c05b303bf09fec",
+      "en": "I live here alone.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BD8E",
+      "raw_hex": "22643232342e2e7aff",
+      "en": "Success!{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BD97",
+      "raw_hex": "1530383b642d34ec",
+      "en": "Failure.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BD9F",
+      "raw_hex": "f0a58e5137c0e0f0e32f90dc3f2d343ff0b133fbd0ab2e2f2df0f2343638342eec",
+      "en": "The tactician has not yet prepared{BR}any strategies.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BDC0",
+      "raw_hex": "f03290e1c0e3ee51ec",
+      "en": "There is no tactician.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BDC9",
+      "raw_hex": "183d2e643535383238343d2ffbee64303baea2ec",
+      "en": "Insufficient{BR}tactical points.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BDDD",
+      "raw_hex": "f5fbf02b90e630fbee51ec",
+      "en": "{OFF_4A}{BR}can't be a{BR}tactician.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BDE8",
+      "raw_hex": "f0a8903bc065d026f0d6342d38343d3234fbf0b290a63d34672ffdee2590dcc0db2ef0eb323490603230c0b0d0e1ee78ea18b083fd2d30f0e1349060ee25fbf0abf09e63fbf95829",
+      "en": "You don't have enough experience{BR}for the next\nlevel yet but since your cause is just, I will\nraise your level{BR}anyway.{BR}{JMP:$2958}",
+      "vi": ""
+    },
+    {
+      "addr": "$BE30",
+      "raw_hex": "f0a890653f30323835383433fbd05df0b130eb163efbf0e53b3fb2a8fdd009c0a6f014ec",
+      "en": "You have pacified{BR}this area. Go{BR}help Liu Bei\ndestroy the rebels.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BE54",
+      "raw_hex": "183590a9c020cf7df01c62fbf0ea612eb0e62f2f342d90e8333efdf0ea9066d0a6f05a63fbf0a5680a66f0ec612fb0e6fbf0d634322ff0eb36b0eaec",
+      "en": "If you attack Qing Zhou castle,{BR}it's better to do\nit from the back.{BR}They won't be{BR}expecting it.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BE90",
+      "raw_hex": "180a2f2d38343390e8c020cf7dc01bf06690a6f05a62fdf0db90a6ee2bfb3c30333490eaf0e83efb333835353832643b2feb2337f0eb3afdf0e9906dc02cf09eec",
+      "en": "I tried to attack Qing Zhou Castle from the back,\nbut the river{BR}made it too{BR}difficult. Think\nof some other way.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BED1",
+      "raw_hex": "f238ea30fbf00c90e9c0a6f0c1fdf014eaf07a2eb0a6fb3c3e643d2f30d0eb3ff0e02e63fbf0d8d0e6663490acf0b6fdf0b790e8d075c0aeee37ec",
+      "en": "Han Zhong, a{BR}general of the Yellow Scarves\nrebels, knows the{BR}mountain pass.{BR}Maybe we can get\nhim to join our side.{END}",
+      "vi": ""
+    },
+    {
+      "addr": "$BF0C",
+      "raw_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000078eed9ff",
+      "en": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000·registered{END}",
+      "vi": ""
+    }
+  ]
+}

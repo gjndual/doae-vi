@@ -1,0 +1,188 @@
+[
+  {
+    "id": "0x00",
+    "addr": "$BE3F",
+    "en": "Lian Huo",
+    "vi": "Liên Hỏa"
+  },
+  {
+    "id": "0x01",
+    "addr": "$BE3F",
+    "en": "Lian Huo",
+    "vi": "Liên Hỏa"
+  },
+  {
+    "id": "0x02",
+    "addr": "$BE48",
+    "en": "Ye Huo",
+    "vi": "Nghiệp Hỏa"
+  },
+  {
+    "id": "0x03",
+    "addr": "$BE4F",
+    "en": "Yan Re",
+    "vi": "Viêm Nhiệt"
+  },
+  {
+    "id": "0x04",
+    "addr": "$BE56",
+    "en": "Da Re",
+    "vi": "Đại Nhiệt"
+  },
+  {
+    "id": "0x05",
+    "addr": "$BE5C",
+    "en": "Huo Shen",
+    "vi": "Hỏa Thần"
+  },
+  {
+    "id": "0x06",
+    "addr": "$BE65",
+    "en": "Shui Tu",
+    "vi": "Thủy Đồ"
+  },
+  {
+    "id": "0x07",
+    "addr": "$BE6D",
+    "en": "Shui Xing",
+    "vi": "Thủy Tinh"
+  },
+  {
+    "id": "0x08",
+    "addr": "$BE77",
+    "en": "Shui Lei",
+    "vi": "Thủy Lôi"
+  },
+  {
+    "id": "0x09",
+    "addr": "$BE80",
+    "en": "Hong Shui",
+    "vi": "Hồng Thủy"
+  },
+  {
+    "id": "0x0A",
+    "addr": "$BE8A",
+    "en": "Shui Long",
+    "vi": "Thủy Long"
+  },
+  {
+    "id": "0x0B",
+    "addr": "$BE94",
+    "en": "Chi Xin",
+    "vi": "Xích Tâm"
+  },
+  {
+    "id": "0x0C",
+    "addr": "$BE9C",
+    "en": "Tong Xian",
+    "vi": "Đồng Tiên"
+  },
+  {
+    "id": "0x0D",
+    "addr": "$BEA6",
+    "en": "Yin Xian",
+    "vi": "Ngân Tiên"
+  },
+  {
+    "id": "0x0E",
+    "addr": "$BEAF",
+    "en": "Jin Xian",
+    "vi": "Kim Tiên"
+  },
+  {
+    "id": "0x0F",
+    "addr": "$BEB8",
+    "en": "Wan Fu",
+    "vi": "Hoàn Phục"
+  },
+  {
+    "id": "0x10",
+    "addr": "$BEBF",
+    "en": "Ji Rou",
+    "vi": "Kích Nhu"
+  },
+  {
+    "id": "0x11",
+    "addr": "$BEC6",
+    "en": "Wuo Jian",
+    "vi": "Ngự Kiến"
+  },
+  {
+    "id": "0x12",
+    "addr": "$BECF",
+    "en": "Shui Jian",
+    "vi": "Thủy Gián"
+  },
+  {
+    "id": "0x13",
+    "addr": "$BED9",
+    "en": "Ce Mian",
+    "vi": "Sách Miễn"
+  },
+  {
+    "id": "0x14",
+    "addr": "$BEE1",
+    "en": "Ji Mian",
+    "vi": "Kế Miễn"
+  },
+  {
+    "id": "0x15",
+    "addr": "$BEE9",
+    "en": "Cheng Nei",
+    "vi": "Thành Nội"
+  },
+  {
+    "id": "0x16",
+    "addr": "$BEF3",
+    "en": "Yi Xin",
+    "vi": "Nghi Tâm"
+  },
+  {
+    "id": "0x17",
+    "addr": "$BEFA",
+    "en": "Li Jian",
+    "vi": "Ly Gián"
+  },
+  {
+    "id": "0x18",
+    "addr": "$BF02",
+    "en": "Qi Shou",
+    "vi": "Kì Thủ"
+  },
+  {
+    "id": "0x19",
+    "addr": "$BF0A",
+    "en": "Jie Ce",
+    "vi": "Giải Sách"
+  },
+  {
+    "id": "0x1A",
+    "addr": "$BF11",
+    "en": "An Sha",
+    "vi": "Hành Thích"
+  },
+  {
+    "id": "0x1B",
+    "addr": "$BF18",
+    "en": "Bei Ji",
+    "vi": "Bội Kích"
+  },
+  {
+    "id": "0x1C",
+    "addr": "$BF1F",
+    "en": "Fu Bing",
+    "vi": "Phục Binh"
+  },
+  {
+    "id": "0x1D",
+    "addr": "$BF27",
+    "en": "Tui Lu",
+    "vi": "Thoái Lộ"
+  },
+  {
+    "id": "0x1E",
+    "addr": "$BF2E",
+    "en": "Gui Huan",
+    "vi": "Quy Hoàn"
+  }
+]

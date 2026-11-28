@@ -1,0 +1,786 @@
+[
+  {
+    "id": "0x00",
+    "addr": "$BAE0",
+    "hdr_hex": "0000",
+    "en": "coins",
+    "vi": "tiền"
+  },
+  {
+    "id": "0x01",
+    "addr": "$BAE0",
+    "hdr_hex": "0000",
+    "en": "coins",
+    "vi": "tiền"
+  },
+  {
+    "id": "0x02",
+    "addr": "$BAE0",
+    "hdr_hex": "0000",
+    "en": "coins",
+    "vi": "tiền"
+  },
+  {
+    "id": "0x03",
+    "addr": "$BAE0",
+    "hdr_hex": "0000",
+    "en": "coins",
+    "vi": "tiền"
+  },
+  {
+    "id": "0x04",
+    "addr": "$BAE0",
+    "hdr_hex": "0000",
+    "en": "coins",
+    "vi": "tiền"
+  },
+  {
+    "id": "0x05",
+    "addr": "$BAE0",
+    "hdr_hex": "0000",
+    "en": "coins",
+    "vi": "tiền"
+  },
+  {
+    "id": "0x06",
+    "addr": "$BAE0",
+    "hdr_hex": "0000",
+    "en": "coins",
+    "vi": "tiền"
+  },
+  {
+    "id": "0x07",
+    "addr": "$BAE8",
+    "hdr_hex": "0000",
+    "en": "Food",
+    "vi": "Lương"
+  },
+  {
+    "id": "0x08",
+    "addr": "$BAE8",
+    "hdr_hex": "0000",
+    "en": "Food",
+    "vi": "Lương"
+  },
+  {
+    "id": "0x09",
+    "addr": "$BAE8",
+    "hdr_hex": "0000",
+    "en": "Food",
+    "vi": "Lương"
+  },
+  {
+    "id": "0x0A",
+    "addr": "$BAE8",
+    "hdr_hex": "0000",
+    "en": "Food",
+    "vi": "Lương"
+  },
+  {
+    "id": "0x0B",
+    "addr": "$BAE8",
+    "hdr_hex": "0000",
+    "en": "Food",
+    "vi": "Lương"
+  },
+  {
+    "id": "0x0C",
+    "addr": "$BAE8",
+    "hdr_hex": "0000",
+    "en": "Food",
+    "vi": "Lương"
+  },
+  {
+    "id": "0x0D",
+    "addr": "$BAEF",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x0E",
+    "addr": "$BAEF",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x0F",
+    "addr": "$BAEF",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x10",
+    "addr": "$BAEF",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x11",
+    "addr": "$BAF2",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x12",
+    "addr": "$BAF5",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x13",
+    "addr": "$BAF8",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x14",
+    "addr": "$BAFB",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x15",
+    "addr": "$BAFE",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x16",
+    "addr": "$BB01",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x17",
+    "addr": "$BB04",
+    "hdr_hex": "0000",
+    "en": "Silver Key",
+    "vi": "Ngân Thược"
+  },
+  {
+    "id": "0x18",
+    "addr": "$BB04",
+    "hdr_hex": "0000",
+    "en": "Silver Key",
+    "vi": "Ngân Thược"
+  },
+  {
+    "id": "0x19",
+    "addr": "$BB11",
+    "hdr_hex": "0000",
+    "en": "Gemsword",
+    "vi": "Bảo Kiếm"
+  },
+  {
+    "id": "0x1A",
+    "addr": "$BB1C",
+    "hdr_hex": "0000",
+    "en": "Intro Letr",
+    "vi": "Thư Tiến"
+  },
+  {
+    "id": "0x1B",
+    "addr": "$BB29",
+    "hdr_hex": "0000",
+    "en": "Gun Powder",
+    "vi": "Hỏa Dược"
+  },
+  {
+    "id": "0x1C",
+    "addr": "$BB36",
+    "hdr_hex": "0000",
+    "en": "Intro Letr",
+    "vi": "Thư Tiến"
+  },
+  {
+    "id": "0x1D",
+    "addr": "$BB43",
+    "hdr_hex": "0000",
+    "en": "Iron Ore",
+    "vi": "Thiết Khoáng"
+  },
+  {
+    "id": "0x1E",
+    "addr": "$BB4E",
+    "hdr_hex": "0000",
+    "en": "Dead Wood",
+    "vi": "Lão Mộc"
+  },
+  {
+    "id": "0x1F",
+    "addr": "$BB5A",
+    "hdr_hex": "0000",
+    "en": "Saltpeter",
+    "vi": "Tiêu Thạch"
+  },
+  {
+    "id": "0x20",
+    "addr": "$BB66",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x21",
+    "addr": "$BB69",
+    "hdr_hex": "0000",
+    "en": "Chi Tu Ma",
+    "vi": "Xích Thố"
+  },
+  {
+    "id": "0x22",
+    "addr": "$BB75",
+    "hdr_hex": "0000",
+    "en": "Zhou Letr",
+    "vi": "Thư Chu Du"
+  },
+  {
+    "id": "0x23",
+    "addr": "$BB81",
+    "hdr_hex": "0000",
+    "en": "Gold Key",
+    "vi": "Kim Thược"
+  },
+  {
+    "id": "0x24",
+    "addr": "$BB8C",
+    "hdr_hex": "c800",
+    "en": "Gullwing",
+    "vi": "Thần Hành"
+  },
+  {
+    "id": "0x25",
+    "addr": "$BB8C",
+    "hdr_hex": "c800",
+    "en": "Gullwing",
+    "vi": "Thần Hành"
+  },
+  {
+    "id": "0x26",
+    "addr": "$BB8C",
+    "hdr_hex": "c800",
+    "en": "Gullwing",
+    "vi": "Thần Hành"
+  },
+  {
+    "id": "0x27",
+    "addr": "$BB8C",
+    "hdr_hex": "c800",
+    "en": "Gullwing",
+    "vi": "Thần Hành"
+  },
+  {
+    "id": "0x28",
+    "addr": "$BB8C",
+    "hdr_hex": "c800",
+    "en": "Gullwing",
+    "vi": "Thần Hành"
+  },
+  {
+    "id": "0x29",
+    "addr": "$BB97",
+    "hdr_hex": "6400",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x2A",
+    "addr": "$BB97",
+    "hdr_hex": "6400",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x2B",
+    "addr": "$BB9A",
+    "hdr_hex": "c800",
+    "en": "Smoke Pot",
+    "vi": "Hũ Khói"
+  },
+  {
+    "id": "0x2C",
+    "addr": "$BBA6",
+    "hdr_hex": "c800",
+    "en": "Steed",
+    "vi": "Tuấn Mã"
+  },
+  {
+    "id": "0x2D",
+    "addr": "$BBAE",
+    "hdr_hex": "6400",
+    "en": "Resurrect",
+    "vi": "Hoàn Hồn"
+  },
+  {
+    "id": "0x2E",
+    "addr": "$BBAE",
+    "hdr_hex": "6400",
+    "en": "Resurrect",
+    "vi": "Hoàn Hồn"
+  },
+  {
+    "id": "0x2F",
+    "addr": "$BBAE",
+    "hdr_hex": "6400",
+    "en": "Resurrect",
+    "vi": "Hoàn Hồn"
+  },
+  {
+    "id": "0x30",
+    "addr": "$BBAE",
+    "hdr_hex": "6400",
+    "en": "Resurrect",
+    "vi": "Hoàn Hồn"
+  },
+  {
+    "id": "0x31",
+    "addr": "$BBBA",
+    "hdr_hex": "1400",
+    "en": "Elixir A",
+    "vi": "Đơn Dược 1"
+  },
+  {
+    "id": "0x32",
+    "addr": "$BBC5",
+    "hdr_hex": "3200",
+    "en": "Elixir B",
+    "vi": "Đơn Dược 2"
+  },
+  {
+    "id": "0x33",
+    "addr": "$BBD0",
+    "hdr_hex": "c800",
+    "en": "Elixir C",
+    "vi": "Đơn Dược 3"
+  },
+  {
+    "id": "0x34",
+    "addr": "$BBDB",
+    "hdr_hex": "f401",
+    "en": "Elixir D",
+    "vi": "Đơn Dược 4"
+  },
+  {
+    "id": "0x35",
+    "addr": "$BBE6",
+    "hdr_hex": "3200",
+    "en": "Power Pill",
+    "vi": "Lực Đan"
+  },
+  {
+    "id": "0x36",
+    "addr": "$BBE6",
+    "hdr_hex": "3200",
+    "en": "Power Pill",
+    "vi": "Lực Đan"
+  },
+  {
+    "id": "0x37",
+    "addr": "$BBE6",
+    "hdr_hex": "3200",
+    "en": "Power Pill",
+    "vi": "Lực Đan"
+  },
+  {
+    "id": "0x38",
+    "addr": "$BBE6",
+    "hdr_hex": "3200",
+    "en": "Power Pill",
+    "vi": "Lực Đan"
+  },
+  {
+    "id": "0x39",
+    "addr": "$BBF3",
+    "hdr_hex": "3200",
+    "en": "Dagger",
+    "vi": "Đoản Đao"
+  },
+  {
+    "id": "0x3A",
+    "addr": "$BBF3",
+    "hdr_hex": "3200",
+    "en": "Dagger",
+    "vi": "Đoản Đao"
+  },
+  {
+    "id": "0x3B",
+    "addr": "$BBF3",
+    "hdr_hex": "3200",
+    "en": "Dagger",
+    "vi": "Đoản Đao"
+  },
+  {
+    "id": "0x3C",
+    "addr": "$BBF3",
+    "hdr_hex": "3200",
+    "en": "Dagger",
+    "vi": "Đoản Đao"
+  },
+  {
+    "id": "0x3D",
+    "addr": "$BBF3",
+    "hdr_hex": "3200",
+    "en": "Dagger",
+    "vi": "Đoản Đao"
+  },
+  {
+    "id": "0x3E",
+    "addr": "$BBF3",
+    "hdr_hex": "3200",
+    "en": "Dagger",
+    "vi": "Đoản Đao"
+  },
+  {
+    "id": "0x3F",
+    "addr": "$BBF3",
+    "hdr_hex": "3200",
+    "en": "Dagger",
+    "vi": "Đoản Đao"
+  },
+  {
+    "id": "0x40",
+    "addr": "$BBF3",
+    "hdr_hex": "3200",
+    "en": "Dagger",
+    "vi": "Đoản Đao"
+  },
+  {
+    "id": "0x41",
+    "addr": "$BBFC",
+    "hdr_hex": "6400",
+    "en": "Flail",
+    "vi": "Thiết Chùy"
+  },
+  {
+    "id": "0x42",
+    "addr": "$BC04",
+    "hdr_hex": "c800",
+    "en": "Ax",
+    "vi": "Phủ"
+  },
+  {
+    "id": "0x43",
+    "addr": "$BC09",
+    "hdr_hex": "f401",
+    "en": "Club",
+    "vi": "Côn"
+  },
+  {
+    "id": "0x44",
+    "addr": "$BC10",
+    "hdr_hex": "e803",
+    "en": "Spear",
+    "vi": "Thương"
+  },
+  {
+    "id": "0x45",
+    "addr": "$BC18",
+    "hdr_hex": "d007",
+    "en": "Sabre",
+    "vi": "Đao"
+  },
+  {
+    "id": "0x46",
+    "addr": "$BC20",
+    "hdr_hex": "b80b",
+    "en": "Trident",
+    "vi": "Tam Xoa"
+  },
+  {
+    "id": "0x47",
+    "addr": "$BC2A",
+    "hdr_hex": "a00f",
+    "en": "Bow",
+    "vi": "Cung"
+  },
+  {
+    "id": "0x48",
+    "addr": "$BC30",
+    "hdr_hex": "7017",
+    "en": "Sword",
+    "vi": "Kiếm"
+  },
+  {
+    "id": "0x49",
+    "addr": "$BC38",
+    "hdr_hex": "1027",
+    "en": "Battleax",
+    "vi": "Chiến Phủ"
+  },
+  {
+    "id": "0x4A",
+    "addr": "$BC43",
+    "hdr_hex": "204e",
+    "en": "Scimitar",
+    "vi": "Mã Tấu"
+  },
+  {
+    "id": "0x4B",
+    "addr": "$BC4E",
+    "hdr_hex": "c8af",
+    "en": "Crossbow",
+    "vi": "Nỏ"
+  },
+  {
+    "id": "0x4C",
+    "addr": "$BC59",
+    "hdr_hex": "e8fd",
+    "en": "Lance",
+    "vi": "Trường Mâu"
+  },
+  {
+    "id": "0x4D",
+    "addr": "$BC61",
+    "hdr_hex": "0000",
+    "en": "Wan Sheng",
+    "vi": "Vạn Thắng"
+  },
+  {
+    "id": "0x4E",
+    "addr": "$BC6D",
+    "hdr_hex": "0000",
+    "en": "Bo Ye",
+    "vi": "Bác Dã"
+  },
+  {
+    "id": "0x4F",
+    "addr": "$BC75",
+    "hdr_hex": "0000",
+    "en": "Qing Guang",
+    "vi": "Thanh Công"
+  },
+  {
+    "id": "0x50",
+    "addr": "$BC82",
+    "hdr_hex": "0000",
+    "en": "Nu Long",
+    "vi": "Nộ Long"
+  },
+  {
+    "id": "0x51",
+    "addr": "$BC8C",
+    "hdr_hex": "0000",
+    "en": "Qing Long",
+    "vi": "Thanh Long"
+  },
+  {
+    "id": "0x52",
+    "addr": "$BC98",
+    "hdr_hex": "0000",
+    "en": "Halberd",
+    "vi": "Họa Kích"
+  },
+  {
+    "id": "0x53",
+    "addr": "$BCA2",
+    "hdr_hex": "6400",
+    "en": "Robe",
+    "vi": "Chiến Bào"
+  },
+  {
+    "id": "0x54",
+    "addr": "$BCA2",
+    "hdr_hex": "6400",
+    "en": "Robe",
+    "vi": "Chiến Bào"
+  },
+  {
+    "id": "0x55",
+    "addr": "$BCA2",
+    "hdr_hex": "6400",
+    "en": "Robe",
+    "vi": "Chiến Bào"
+  },
+  {
+    "id": "0x56",
+    "addr": "$BCA2",
+    "hdr_hex": "6400",
+    "en": "Robe",
+    "vi": "Chiến Bào"
+  },
+  {
+    "id": "0x57",
+    "addr": "$BCA2",
+    "hdr_hex": "6400",
+    "en": "Robe",
+    "vi": "Chiến Bào"
+  },
+  {
+    "id": "0x58",
+    "addr": "$BCA2",
+    "hdr_hex": "6400",
+    "en": "Robe",
+    "vi": "Chiến Bào"
+  },
+  {
+    "id": "0x59",
+    "addr": "$BCA2",
+    "hdr_hex": "6400",
+    "en": "Robe",
+    "vi": "Chiến Bào"
+  },
+  {
+    "id": "0x5A",
+    "addr": "$BCA9",
+    "hdr_hex": "2c01",
+    "en": "Leather",
+    "vi": "Giáp Da"
+  },
+  {
+    "id": "0x5B",
+    "addr": "$BCA9",
+    "hdr_hex": "2c01",
+    "en": "Leather",
+    "vi": "Giáp Da"
+  },
+  {
+    "id": "0x5C",
+    "addr": "$BCB3",
+    "hdr_hex": "2003",
+    "en": "Padded",
+    "vi": "Giáp Bông"
+  },
+  {
+    "id": "0x5D",
+    "addr": "$BCB3",
+    "hdr_hex": "2003",
+    "en": "Padded",
+    "vi": "Giáp Bông"
+  },
+  {
+    "id": "0x5E",
+    "addr": "$BCBC",
+    "hdr_hex": "d007",
+    "en": "Ring M",
+    "vi": "Giáp Khoen"
+  },
+  {
+    "id": "0x5F",
+    "addr": "$BCBC",
+    "hdr_hex": "d007",
+    "en": "Ring M",
+    "vi": "Giáp Khoen"
+  },
+  {
+    "id": "0x60",
+    "addr": "$BCC5",
+    "hdr_hex": "a00f",
+    "en": "Chain M",
+    "vi": "Giáp Xích"
+  },
+  {
+    "id": "0x61",
+    "addr": "$BCC5",
+    "hdr_hex": "a00f",
+    "en": "Chain M",
+    "vi": "Giáp Xích"
+  },
+  {
+    "id": "0x62",
+    "addr": "$BCCF",
+    "hdr_hex": "1027",
+    "en": "Splint M",
+    "vi": "Thiết Giáp"
+  },
+  {
+    "id": "0x63",
+    "addr": "$BCCF",
+    "hdr_hex": "1027",
+    "en": "Splint M",
+    "vi": "Thiết Giáp"
+  },
+  {
+    "id": "0x64",
+    "addr": "$BCDA",
+    "hdr_hex": "3075",
+    "en": "Plate M",
+    "vi": "Giáp Bảng"
+  },
+  {
+    "id": "0x65",
+    "addr": "$BCDA",
+    "hdr_hex": "3075",
+    "en": "Plate M",
+    "vi": "Giáp Bảng"
+  },
+  {
+    "id": "0x66",
+    "addr": "$BCE4",
+    "hdr_hex": "3200",
+    "en": "Bandana",
+    "vi": "Khăn Đầu"
+  },
+  {
+    "id": "0x67",
+    "addr": "$BCE4",
+    "hdr_hex": "3200",
+    "en": "Bandana",
+    "vi": "Khăn Đầu"
+  },
+  {
+    "id": "0x68",
+    "addr": "$BCE4",
+    "hdr_hex": "3200",
+    "en": "Bandana",
+    "vi": "Khăn Đầu"
+  },
+  {
+    "id": "0x69",
+    "addr": "$BCEE",
+    "hdr_hex": "9600",
+    "en": "Cap",
+    "vi": "Mũ Vải"
+  },
+  {
+    "id": "0x6A",
+    "addr": "$BCF4",
+    "hdr_hex": "f401",
+    "en": "Hood",
+    "vi": "Mũ Trùm"
+  },
+  {
+    "id": "0x6B",
+    "addr": "$BCFB",
+    "hdr_hex": "e803",
+    "en": "Wood H",
+    "vi": "Mũ Gỗ"
+  },
+  {
+    "id": "0x6C",
+    "addr": "$BD04",
+    "hdr_hex": "d007",
+    "en": "Copper H",
+    "vi": "Mũ Đồng"
+  },
+  {
+    "id": "0x6D",
+    "addr": "$BD0F",
+    "hdr_hex": "a00f",
+    "en": "Bronze H",
+    "vi": "Mũ Thanh"
+  },
+  {
+    "id": "0x6E",
+    "addr": "$BD1A",
+    "hdr_hex": "983a",
+    "en": "Iron H",
+    "vi": "Mũ Sắt"
+  },
+  {
+    "id": "0x6F",
+    "addr": "$BD23",
+    "hdr_hex": "409c",
+    "en": "Steel H",
+    "vi": "Mũ Thiết"
+  }
+]

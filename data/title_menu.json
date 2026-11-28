@@ -1,0 +1,26 @@
+[
+  {
+    "id": 0,
+    "addr": "$90F1",
+    "en": "GAME START",
+    "vi": "Vào game"
+  },
+  {
+    "id": 1,
+    "addr": "$90FC",
+    "en": "REGISTER HISTORY BOOK",
+    "vi": "Ghi sử sách"
+  },
+  {
+    "id": 2,
+    "addr": "$9112",
+    "en": "ERASE HISTORY BOOK",
+    "vi": "Xóa sử sách"
+  },
+  {
+    "id": 3,
+    "addr": "$9125",
+    "en": "COPY HISTORY BOOK",
+    "vi": "Sao sử sách"
+  }
+]

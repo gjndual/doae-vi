@@ -1,0 +1,386 @@
+[
+  {
+    "id": "0x00",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x01",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x02",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x03",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x04",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x05",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x06",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x07",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x08",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x09",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x0A",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x0B",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x0C",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x0D",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x0E",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x0F",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x10",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x11",
+    "addr": "$FC80",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x12",
+    "addr": "$FC89",
+    "en": "Chen",
+    "vi": "Trần"
+  },
+  {
+    "id": "0x13",
+    "addr": "$FC8E",
+    "en": "Chen Liu",
+    "vi": "Trần Lưu"
+  },
+  {
+    "id": "0x14",
+    "addr": "$FC97",
+    "en": "Ru Nan",
+    "vi": "Nhữ Nam"
+  },
+  {
+    "id": "0x15",
+    "addr": "$FC9E",
+    "en": "He Fei",
+    "vi": "Hợp Phì"
+  },
+  {
+    "id": "0x16",
+    "addr": "$FCA5",
+    "en": "Guang Ling",
+    "vi": "Quảng Lăng"
+  },
+  {
+    "id": "0x17",
+    "addr": "$FCB0",
+    "en": "Jian Ye",
+    "vi": "Kiến Nghiệp"
+  },
+  {
+    "id": "0x18",
+    "addr": "$FCB8",
+    "en": "Jin Du",
+    "vi": "Kinh Đô"
+  },
+  {
+    "id": "0x19",
+    "addr": "$FCBF",
+    "en": "Po Yang",
+    "vi": "Bà Dương"
+  },
+  {
+    "id": "0x1A",
+    "addr": "$FCC7",
+    "en": "Wu",
+    "vi": "Ngô"
+  },
+  {
+    "id": "0x1B",
+    "addr": "$FCCA",
+    "en": "Hui Ji",
+    "vi": "Hội Kê"
+  },
+  {
+    "id": "0x1C",
+    "addr": "$FCD1",
+    "en": "Jian An",
+    "vi": "Kiến An"
+  },
+  {
+    "id": "0x1D",
+    "addr": "$FCD9",
+    "en": "Cheng Du",
+    "vi": "Thành Đô"
+  },
+  {
+    "id": "0x1E",
+    "addr": "$FCE2",
+    "en": "Mian Zhu Guan",
+    "vi": "Miên Trúc"
+  },
+  {
+    "id": "0x1F",
+    "addr": "$FCF0",
+    "en": "Luo",
+    "vi": "Lạc"
+  },
+  {
+    "id": "0x20",
+    "addr": "$FCF4",
+    "en": "Fu Shui",
+    "vi": "Phù Thủy"
+  },
+  {
+    "id": "0x21",
+    "addr": "$FCFC",
+    "en": "Luo Feng Po",
+    "vi": "Lạc Phượng"
+  },
+  {
+    "id": "0x22",
+    "addr": "$FD08",
+    "en": "Wu Ling",
+    "vi": "Vũ Lăng"
+  },
+  {
+    "id": "0x23",
+    "addr": "$FD10",
+    "en": "Ling Ling",
+    "vi": "Linh Lăng"
+  },
+  {
+    "id": "0x24",
+    "addr": "$FD1A",
+    "en": "Gui Yang",
+    "vi": "Quế Dương"
+  },
+  {
+    "id": "0x25",
+    "addr": "$FD23",
+    "en": "Chang Sha",
+    "vi": "Trường Sa"
+  },
+  {
+    "id": "0x26",
+    "addr": "$FD2D",
+    "en": "Ji Zhou",
+    "vi": "Ký Châu"
+  },
+  {
+    "id": "0x27",
+    "addr": "$FD35",
+    "en": "Guang Zong",
+    "vi": "Quảng Tông"
+  },
+  {
+    "id": "0x28",
+    "addr": "$FD40",
+    "en": "Chang",
+    "vi": "Thường Sơn"
+  },
+  {
+    "id": "0x29",
+    "addr": "$FD46",
+    "en": "Bo Hai",
+    "vi": "Bột Hải"
+  },
+  {
+    "id": "0x2A",
+    "addr": "$FD4D",
+    "en": "Nan Yang",
+    "vi": "Nam Dương"
+  },
+  {
+    "id": "0x2B",
+    "addr": "$FD56",
+    "en": "Chen Cang",
+    "vi": "Trần Thương"
+  },
+  {
+    "id": "0x2C",
+    "addr": "$FD56",
+    "en": "Chen Cang",
+    "vi": "Trần Thương"
+  },
+  {
+    "id": "0x2D",
+    "addr": "$FD60",
+    "en": "Huai Nan",
+    "vi": "Hoài Nam"
+  },
+  {
+    "id": "0x2E",
+    "addr": "$FD69",
+    "en": "Yuan",
+    "vi": "Uyển"
+  },
+  {
+    "id": "0x2F",
+    "addr": "$FD6E",
+    "en": "Chang An",
+    "vi": "Trường An"
+  },
+  {
+    "id": "0x30",
+    "addr": "$FD77",
+    "en": "Yang Zhou",
+    "vi": "Dương Châu"
+  },
+  {
+    "id": "0x31",
+    "addr": "$FD81",
+    "en": "Luo Yang",
+    "vi": "Lạc Dương"
+  },
+  {
+    "id": "0x32",
+    "addr": "$FD8A",
+    "en": "Hu Lao Guan",
+    "vi": "Hổ Lao"
+  },
+  {
+    "id": "0x33",
+    "addr": "$FD8A",
+    "en": "Hu Lao Guan",
+    "vi": "Hổ Lao"
+  },
+  {
+    "id": "0x34",
+    "addr": "$FD8A",
+    "en": "Hu Lao Guan",
+    "vi": "Hổ Lao"
+  },
+  {
+    "id": "0x35",
+    "addr": "$FD8A",
+    "en": "Hu Lao Guan",
+    "vi": "Hổ Lao"
+  },
+  {
+    "id": "0x36",
+    "addr": "$FD96",
+    "en": "Fan Shui Guan",
+    "vi": "Tị Thủy"
+  },
+  {
+    "id": "0x37",
+    "addr": "$FD96",
+    "en": "Fan Shui Guan",
+    "vi": "Tị Thủy"
+  },
+  {
+    "id": "0x38",
+    "addr": "$FD96",
+    "en": "Fan Shui Guan",
+    "vi": "Tị Thủy"
+  },
+  {
+    "id": "0x39",
+    "addr": "$FDA4",
+    "en": "Tie Men Xia",
+    "vi": "Thiết Môn"
+  },
+  {
+    "id": "0x3A",
+    "addr": "$FDA4",
+    "en": "Tie Men Xia",
+    "vi": "Thiết Môn"
+  },
+  {
+    "id": "0x3B",
+    "addr": "$FDA4",
+    "en": "Tie Men Xia",
+    "vi": "Thiết Môn"
+  },
+  {
+    "id": "0x3C",
+    "addr": "$FDB0",
+    "en": "Da Xing",
+    "vi": "Đại Hưng"
+  },
+  {
+    "id": "0x3D",
+    "addr": "$FDB8",
+    "en": "Qing Zhou",
+    "vi": "Thanh Châu"
+  },
+  {
+    "id": "0x3E",
+    "addr": "$FDC2",
+    "en": "Xu Zhou",
+    "vi": "Từ Châu"
+  },
+  {
+    "id": "0x3F",
+    "addr": "$FDCA",
+    "en": "Lou Sang",
+    "vi": "Lâu Tang"
+  }
+]

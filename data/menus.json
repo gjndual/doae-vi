@@ -1,0 +1,331 @@
+[
+  {
+    "id": 0,
+    "addr": "$E9A2",
+    "hdr_hex": "fa020c",
+    "raw_hex": "fa020c6d0c123e3c3c303d330c0c6efa23101b1afa121714121afa151e211c1023181e1dfa16141d1421101bfa1823141cff",
+    "preview": "<6D><0C>Command<0C><0C><6E>\nTALK\nCHECK\nFORMATION\nGENERAL\nITEM"
+  },
+  {
+    "id": 1,
+    "addr": "$E9D4",
+    "hdr_hex": "02f914",
+    "raw_hex": "02f914fbfbfbfbfbff",
+    "preview": "<FB><FB><FB><FB><FB>"
+  },
+  {
+    "id": 2,
+    "addr": "$E9DD",
+    "hdr_hex": "020308",
+    "raw_hex": "020308fa281422fa1d1eff",
+    "preview": "\nYES\nNO"
+  },
+  {
+    "id": 3,
+    "addr": "$E9E8",
+    "hdr_hex": "faf910",
+    "raw_hex": "faf910faf8b084fbff",
+    "preview": "\n<F8><B0><84><FB>"
+  },
+  {
+    "id": 4,
+    "addr": "$E9F1",
+    "hdr_hex": "02020a",
+    "raw_hex": "02020afa1e21131421fa222321102363ff",
+    "preview": "\nORDER\nSTRAT."
+  },
+  {
+    "id": 5,
+    "addr": "$EA02",
+    "hdr_hex": "fc0010",
+    "raw_hex": "fc0010faf8b084fbff",
+    "preview": "\n<F8><B0><84><FB>"
+  },
+  {
+    "id": 6,
+    "addr": "$EA0B",
+    "hdr_hex": "fafd0e",
+    "raw_hex": "fafd0efaf88886fbff",
+    "preview": "\n<F8><88><86><FB>"
+  },
+  {
+    "id": 7,
+    "addr": "$EA14",
+    "hdr_hex": "020308",
+    "raw_hex": "020308fa242214fa1f102222fa142024181ffa13211e1fff",
+    "preview": "\nUSE\nPASS\nEQUIP\nDROP"
+  },
+  {
+    "id": 8,
+    "addr": "$EA2C",
+    "hdr_hex": "fff908",
+    "raw_hex": "fff9080afbf8f2d4fefafd140afb2223210a0af87785fb181d230a0af87785fb10631f0a0af87785fb1063120a0af87785fbf80d86f87785fe00000e6d0c0c0c2310122318120c0c0c6efaf80eb7fbff",
+    "preview": " <FB><F8><F2><D4><FE>\n<FD>E <FB>STR  <F8>(<85><FB>INT  <F8>(<85><FB>A.P  <F8>(<85><FB>A.C  <F8>(<85><FB><F8><0D><86><F8>(<85><FE>00<0E><6D><0C><0C><0C>TACTIC<0C><0C><0C><6E>\n<F8><0E><B7><FB>"
+  },
+  {
+    "id": 9,
+    "addr": "$EA35",
+    "hdr_hex": "fafd14",
+    "raw_hex": "fafd140afb2223210a0af87785fb181d230a0af87785fb10631f0a0af87785fb1063120a0af87785fbf80d86f87785fe00000e6d0c0c0c2310122318120c0c0c6efaf80eb7fbff",
+    "preview": " <FB>STR  <F8>(<85><FB>INT  <F8>(<85><FB>A.P  <F8>(<85><FB>A.C  <F8>(<85><FB><F8><0D><86><F8>(<85><FE>00<0E><6D><0C><0C><0C>TACTIC<0C><0C><0C><6E>\n<F8><0E><B7><FB>"
+  },
+  {
+    "id": 10,
+    "addr": "$EA65",
+    "hdr_hex": "00000e",
+    "raw_hex": "00000e6d0c0c0c2310122318120c0c0c6efaf80eb7fbff",
+    "preview": "<6D><0C><0C><0C>TACTIC<0C><0C><0C><6E>\n<F8><0E><B7><FB>"
+  },
+  {
+    "id": 11,
+    "addr": "$EA7C",
+    "hdr_hex": "02f90e",
+    "raw_hex": "02f90e6d0c0c0c142024181f0c0c0c0c6efaf83486fbff",
+    "preview": "<6D><0C><0C><0C>EQUIP<0C><0C><0C><0C><6E>\n<F8>e<86><FB>"
+  },
+  {
+    "id": 12,
+    "addr": "$EA93",
+    "hdr_hex": "fa0010",
+    "raw_hex": "fa0010faf8b084fbff",
+    "preview": "\n<F8><B0><84><FB>"
+  },
+  {
+    "id": 13,
+    "addr": "$EA9C",
+    "hdr_hex": "fb010c",
+    "raw_hex": "fb010c6d0c1b1425141b00010c0c6efa0af85896fa0af86596fa0af87296ff",
+    "preview": "<6D><0C>LEVEL01<0C><0C><6E>\n <F8><58><96>\n <F8>v<96>\n <F8><72><96>"
+  },
+  {
+    "id": 14,
+    "addr": "$EABB",
+    "hdr_hex": "fff816",
+    "raw_hex": "fff816fbf8ab96fbff",
+    "preview": "<FB><F8><AB><96><FB>"
+  },
+  {
+    "id": 15,
+    "addr": "$EAC4",
+    "hdr_hex": "010408",
+    "raw_hex": "0104080afbf8edd4fa0a0af87f96fb0a0a0af88c96fbfe02fc090afbfbfbfbfbff",
+    "preview": " <FB><F8><ED><D4>\n  <F8>×<96><FB>   <F8><8C><96><FB><FE>2<FC>9 <FB><FB><FB><FB><FB>"
+  },
+  {
+    "id": 16,
+    "addr": "$EADB",
+    "hdr_hex": "02fc09",
+    "raw_hex": "02fc090afbfbfbfbfbff",
+    "preview": " <FB><FB><FB><FB><FB>"
+  },
+  {
+    "id": 17,
+    "addr": "$EAE5",
+    "hdr_hex": "02fc11",
+    "raw_hex": "02fc11fa111023231b140a101b1b791e2423fa2310122318120a21142321141023fa131415141d130a21141f1e2123fa1823141cff",
+    "preview": "\nBATTLE ALL-OUT\nTACTIC RETREAT\nDEFEND REPORT\nITEM"
+  },
+  {
+    "id": 18,
+    "addr": "$EB1A",
+    "hdr_hex": "02fc09",
+    "raw_hex": "02fc09fa111023231b14fa231012231812fa131415141d13fa1823141cff",
+    "preview": "\nBATTLE\nTACTIC\nDEFEND\nITEM"
+  },
+  {
+    "id": 19,
+    "addr": "$EB38",
+    "hdr_hex": "02f914",
+    "raw_hex": "02f9140afbfbfbfbfbff",
+    "preview": " <FB><FB><FB><FB><FB>"
+  },
+  {
+    "id": 20,
+    "addr": "$EB42",
+    "hdr_hex": "02fc18",
+    "raw_hex": "02fc180afbfbfbfbfbff",
+    "preview": " <FB><FB><FB><FB><FB>"
+  },
+  {
+    "id": 21,
+    "addr": "$EB4C",
+    "hdr_hex": "02fd14",
+    "raw_hex": "02fd14fbfbfbfbfbff",
+    "preview": "<FB><FB><FB><FB><FB>"
+  },
+  {
+    "id": 22,
+    "addr": "$EB55",
+    "hdr_hex": "02fc18",
+    "raw_hex": "02fc18faf88886f88886faf88886f88886faf88886f88886faf88886f88886ff",
+    "preview": "\n<F8><88><86><F8><88><86>\n<F8><88><86><F8><88><86>\n<F8><88><86><F8><88><86>\n<F8><88><86><F8><88><86>"
+  },
+  {
+    "id": 23,
+    "addr": "$EB75",
+    "hdr_hex": "02fc18",
+    "raw_hex": "02fc186d0c0c0c0c231f0a1b1415230a0a0a0a0c0c0c0c0c0c0c6efaf89996f80eb7f80eb7faf80eb7f80eb7faf80eb7f80eb7ff",
+    "preview": "<6D><0C><0C><0C><0C>TP LEFT    <0C><0C><0C><0C><0C><0C><0C><6E>\n<F8><99><96><F8><0E><B7><F8><0E><B7>\n<F8><0E><B7><F8><0E><B7>\n<F8><0E><B7><F8><0E><B7>"
+  },
+  {
+    "id": 24,
+    "addr": "$EBA9",
+    "hdr_hex": "ff020a",
+    "raw_hex": "ff020afaf82292faf83e92ff",
+    "preview": "\n<F8>S<92>\n<F8>o<92>"
+  },
+  {
+    "id": 25,
+    "addr": "$EBB5",
+    "hdr_hex": "fbf90e",
+    "raw_hex": "fbf90e6d0c151e1e130c0c1c1e1d14286efa0a0a030000790a0a010000fa0a03000000790a01000000fa0300000000790100000000ff",
+    "preview": "<6D><0C>FOOD<0C><0C>MONEY<6E>\n  300-  100\n 3000- 1000\n30000-10000"
+  },
+  {
+    "id": 26,
+    "addr": "$EBEB",
+    "hdr_hex": "faf912",
+    "raw_hex": "faf912faf8698ffbff",
+    "preview": "\n<F8>z<8F><FB>"
+  },
+  {
+    "id": 27,
+    "addr": "$EBF4",
+    "hdr_hex": "00f90e",
+    "raw_hex": "00f90e0afbf8f2d4feff",
+    "preview": " <FB><F8><F2><D4><FE>"
+  },
+  {
+    "id": 28,
+    "addr": "$EBFD",
+    "hdr_hex": "ff0308",
+    "raw_hex": "ff0308fa112428fa22141b1bff",
+    "preview": "\nBUY\nSELL"
+  },
+  {
+    "id": 29,
+    "addr": "$EC0A",
+    "hdr_hex": "02fb14",
+    "raw_hex": "02fb140afbfbfbfbfbff",
+    "preview": " <FB><FB><FB><FB><FB>"
+  },
+  {
+    "id": 30,
+    "addr": "$EC14",
+    "hdr_hex": "02fb14",
+    "raw_hex": "02fb14fbfbfbfbfbff",
+    "preview": "<FB><FB><FB><FB><FB>"
+  },
+  {
+    "id": 31,
+    "addr": "$EC1D",
+    "hdr_hex": "02030a",
+    "raw_hex": "02030afa2223102322fa1d14260a1c141cfa13141b0a1c141cfa15182114ff",
+    "preview": "\nSTATS\nNEW MEM\nDEL MEM\nFIRE"
+  },
+  {
+    "id": 32,
+    "addr": "$EC3C",
+    "hdr_hex": "fa0010",
+    "raw_hex": "fa0010faf8f992fbff",
+    "preview": "\n<F8><F9><92><FB>"
+  },
+  {
+    "id": 33,
+    "addr": "$EC45",
+    "hdr_hex": "ff020a",
+    "raw_hex": "ff020afa121e1d25142123fa1b14230a161eff",
+    "preview": "\nCONVERT\nLET GO"
+  },
+  {
+    "id": 34,
+    "addr": "$EC58",
+    "hdr_hex": "fa010c",
+    "raw_hex": "fa010cfa0af82292fa0af83e92fa0af85592ff",
+    "preview": "\n <F8>S<92>\n <F8>o<92>\n <F8><55><92>"
+  },
+  {
+    "id": 35,
+    "addr": "$EC6B",
+    "hdr_hex": "fa010c",
+    "raw_hex": "fa010cfaf8b88dfbff",
+    "preview": "\n<F8><B8><8D><FB>"
+  },
+  {
+    "id": 36,
+    "addr": "$EC74",
+    "hdr_hex": "02030a",
+    "raw_hex": "02030afa2114121e2113fa181d25182314ff",
+    "preview": "\nRECORD\nINVITE"
+  },
+  {
+    "id": 37,
+    "addr": "$EC86",
+    "hdr_hex": "02ff08",
+    "raw_hex": "02ff08fa281422fa1d1eff",
+    "preview": "\nYES\nNO"
+  },
+  {
+    "id": 38,
+    "addr": "$EC91",
+    "hdr_hex": "fcfb18",
+    "raw_hex": "fcfb180afb000a010a020a030a040a050a060a070a080a09fb100a110a120a130a140a150a160a170a0a0a7afb180a190a1a0a1b0a1c0a1d0a1e0a1f0a600a1130323a63fb200a210a220a230a240a250a260a270a610a15663363fb280a290a790a620a630a7c0a7b0a780a0a0a143d3363fb300a310a320a330a340a350a360a37fb380a390a3a0a3b0a3c0a3d0a3e0a3ffb2c0a2d0a2e0a2f0a640a650a660a67fb680a690a0a0a0a0a0a0a0a0a0a0a0afefbfa18faf80990fbff",
+    "preview": " <FB>0 1 2 3 4 5 6 7 8 9<FB>A B C D E F G H   !<FB>I J K L M N O P \" Back.<FB>Q R S T U V W X ' Fwd.<FB>Y Z - , . / ? ·   End.<FB>a b c d e f g h<FB>i j k l m n o p<FB>q r s t u v w x<FB>y z            <FE><FB>\nI\n<F8>9<90><FB>"
+  },
+  {
+    "id": 39,
+    "addr": "$ED44",
+    "hdr_hex": "fbfa18",
+    "raw_hex": "fbfa18faf80990fbff",
+    "preview": "\n<F8>9<90><FB>"
+  },
+  {
+    "id": 40,
+    "addr": "$ED4D",
+    "hdr_hex": "fbfc11",
+    "raw_hex": "fbfc11faf84090fbff",
+    "preview": "\n<F8><40><90><FB>"
+  },
+  {
+    "id": 41,
+    "addr": "$ED56",
+    "hdr_hex": "ff0309",
+    "raw_hex": "ff0309fa15102223fa1c141318241cfa221b1e26ff",
+    "preview": "\nFAST\nMEDIUM\nSLOW"
+  },
+  {
+    "id": 42,
+    "addr": "$ED6B",
+    "hdr_hex": "ffff06",
+    "raw_hex": "ffff06fa281422fa1d1eff",
+    "preview": "\nYES\nNO"
+  },
+  {
+    "id": 43,
+    "addr": "$ED76",
+    "hdr_hex": "fbff09",
+    "raw_hex": "fbff09faf8a090fbff",
+    "preview": "\n<F8><A0><90><FB>"
+  },
+  {
+    "id": 44,
+    "addr": "$ED7F",
+    "hdr_hex": "feff09",
+    "raw_hex": "feff09faf8cc90fbff",
+    "preview": "\n<F8><CC><90><FB>"
+  },
+  {
+    "id": 45,
+    "addr": "$ED88",
+    "hdr_hex": "00f90d",
+    "raw_hex": "00f90d0afb221e1b13181421f81f86fefdfc080a0a0a0a0a0a0a0afaf8f2d4fe",
+    "preview": " <FB>SOLDIER<F8>P<86><FE><FD><FC>8        \n<F8><F2><D4><FE>"
+  },
+  {
+    "id": 46,
+    "addr": "$ED98",
+    "hdr_hex": "fdfc08",
+    "raw_hex": "fdfc080a0a0a0a0a0a0a0afaf8f2d4fe",
+    "preview": "        \n<F8><F2><D4><FE>"
+  }
+]
