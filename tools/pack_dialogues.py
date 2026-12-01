@@ -142,7 +142,7 @@ SAFE_2ROW_EXTRA = {
 }
 
 
-def encode_char_2row(ch: str, forbid_tiles=None, split_2row: bool = True) -> bytes:
+def encode_char_2row(ch: str, forbid_tiles=None, split_2row: bool = False) -> bytes:
     if split_2row and ch in TWO_ROW_SPLIT:
         tone_key, base_ch = TWO_ROW_SPLIT[ch]
         btid = font_vi.CHAR_TO_TILE[base_ch]
@@ -156,6 +156,8 @@ def encode_char_2row(ch: str, forbid_tiles=None, split_2row: bool = True) -> byt
         tone_key, base_ch = font_vi.FALLBACK_DECOMP[ch]
     elif ch in SAFE_2ROW_EXTRA:
         tone_key, base_ch = SAFE_2ROW_EXTRA[ch]
+    elif ch in TWO_ROW_SPLIT:
+        tone_key, base_ch = TWO_ROW_SPLIT[ch]
     else:
         raise ValueError(f"Cannot safely encode char {ch!r} avoiding {forbid_tiles}")
     assert tone_key is not None, f"Lossy char {ch!r}"
@@ -225,7 +227,7 @@ def parse_units(s: str):
     return units
 
 
-def dp_encode_dialogue(s: str, static_tables, dict12_idx, dict13_idx, record_literal_gaps=None, forbid_tiles=None, split_2row: bool = True) -> bytes:
+def dp_encode_dialogue(s: str, static_tables, dict12_idx, dict13_idx, record_literal_gaps=None, forbid_tiles=None, split_2row: bool = False) -> bytes:
     units = parse_units(s)
     lookup = {}
     for w, idx in dict12_idx.items():
@@ -399,8 +401,8 @@ def optimize_dictionaries(wrapped_all, static_tables):
         cand_savings = Counter()
         for idx_s, s in enumerate(wrapped_all):
             gaps = []
-            dp_encode_dialogue(s, static_tables, dict12, dict13, record_literal_gaps=gaps, split_2row=(idx_s < 457))
-            w = 1
+            dp_encode_dialogue(s, static_tables, dict12, dict13, record_literal_gaps=gaps, split_2row=False)
+            w = 1 if idx_s < 457 else 2
             for g in gaps:
                 L = len(g)
                 seen_in_gap = set()
@@ -548,7 +550,7 @@ def pack_and_patch_dialogues(prg: bytearray) -> dict:
 
     forbid_cutscene = set(range(0x40, 0x60))
     enc_b10 = [
-        dp_encode_dialogue(s, static_tables, dict12, dict13, forbid_tiles=(forbid_cutscene if i == 123 else None))
+        dp_encode_dialogue(s, static_tables, dict12, dict13, forbid_tiles=(forbid_cutscene if i == 123 else None), split_2row=False)
         for i, s in enumerate(wrapped_b10)
     ]
     enc_b11 = [dp_encode_dialogue(s, static_tables, dict12, dict13, split_2row=False) for s in wrapped_b11]
@@ -646,7 +648,7 @@ def main():
 
     forbid_cutscene = set(range(0x40, 0x60))
     enc_b10 = [
-        dp_encode_dialogue(s, static_tables, dict12, dict13, forbid_tiles=(forbid_cutscene if i == 123 else None))
+        dp_encode_dialogue(s, static_tables, dict12, dict13, forbid_tiles=(forbid_cutscene if i == 123 else None), split_2row=False)
         for i, s in enumerate(wrapped_b10)
     ]
     enc_b11 = [dp_encode_dialogue(s, static_tables, dict12, dict13, split_2row=False) for s in wrapped_b11]
