@@ -21,6 +21,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 import font_vi
 import pack_dialogues
 import bank7_vi
+import tactic_desc
+import item_desc
 
 SRC_ROM = ROOT / "Destiny of an Emperor (USA).nes"
 OUT_ROM = ROOT / "Destiny of an Emperor (VI).nes"
@@ -124,11 +126,11 @@ def build_menu_table(prg: bytes):
         + e("Túi") + b"\xff"
     )
 
-    # [23] $EB75: TP LEFT box (24 chars wide)
+    # [23] $EB75: TP LEFT box (24 chars wide; cols 12-13 hold 2-digit TP, cols 15-21 hold Sel►Xem)
     repl[23] = (
-        bytes.fromhex("02fc186d0c0c0c0c")
-        + e("Mưu lực    ")
-        + bytes.fromhex("0c0c0c0c0c0c0c6efaf89996f80eb7f80eb7faf80eb7f80eb7faf80eb7f80eb7ff")
+        bytes.fromhex("02fc186d0c0c")
+        + e("Mưu lực    ") + b"\x0c" + e("Sel") + b"\x70" + e("Xem")
+        + bytes.fromhex("0c6efaf89996f80eb7f80eb7faf80eb7f80eb7faf80eb7f80eb7ff")
     )
 
     # [24] $EBA9: Shop/Inn MONEY & FOOD box -> updated $923E -> $9239 for 'Lương'
@@ -499,6 +501,12 @@ def main():
         f"B10={dstats['b10_bytes']}/15384B (max={dstats['b10_max']}B), "
         f"B11={dstats['b11_bytes']}/13952B (max={dstats['b11_max']}B)"
     )
+
+    # 11. Patch Battle Tactic Description Viewer (Select in Menu 0x17)
+    tactic_desc.patch_tactic_descriptions(prg, dstats, 0xE9A2 + len(menu_buf))
+
+    # 12. Patch Item Description Viewer (Select in Battle Bag 0x16, Overworld Bag 0x06, Shop 0x1A)
+    item_desc.patch_item_descriptions(prg)
 
     OUT_ROM.write_bytes(bytes(hdr) + bytes(prg))
     print(f"SUCCESS: Wrote {OUT_ROM}")

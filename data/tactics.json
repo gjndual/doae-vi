@@ -3,186 +3,217 @@
     "id": "0x00",
     "addr": "$BE3F",
     "en": "Lian Huo",
-    "vi": "Liên Hỏa"
+    "vi": "Liên Hỏa",
+    "desc": "Đánh lửa nhẹ lên\n1 đội địch."
   },
   {
     "id": "0x01",
     "addr": "$BE3F",
     "en": "Lian Huo",
-    "vi": "Liên Hỏa"
+    "vi": "Liên Hỏa",
+    "desc": "Đánh lửa nhẹ lên\n1 đội địch."
   },
   {
     "id": "0x02",
     "addr": "$BE48",
     "en": "Ye Huo",
-    "vi": "Nghiệp Hỏa"
+    "vi": "Nghiệp Hỏa",
+    "desc": "Đánh lửa vừa lên\n1 đội địch."
   },
   {
     "id": "0x03",
     "addr": "$BE4F",
     "en": "Yan Re",
-    "vi": "Viêm Nhiệt"
+    "vi": "Viêm Nhiệt",
+    "desc": "Đánh lửa vừa lên\ntất cả quân địch."
   },
   {
     "id": "0x04",
     "addr": "$BE56",
     "en": "Da Re",
-    "vi": "Đại Nhiệt"
+    "vi": "Đại Nhiệt",
+    "desc": "Đánh lửa mạnh lên\n1 đội địch."
   },
   {
     "id": "0x05",
     "addr": "$BE5C",
     "en": "Huo Shen",
-    "vi": "Hỏa Thần"
+    "vi": "Hỏa Thần",
+    "desc": "Đánh lửa cực mạnh\nlên toàn bộ địch."
   },
   {
     "id": "0x06",
     "addr": "$BE65",
     "en": "Shui Tu",
-    "vi": "Thủy Đồ"
+    "vi": "Thủy Đồ",
+    "desc": "Gần sông. Đánh nước\nnhẹ 1 đội địch."
   },
   {
     "id": "0x07",
     "addr": "$BE6D",
     "en": "Shui Xing",
-    "vi": "Thủy Tinh"
+    "vi": "Thủy Tinh",
+    "desc": "Gần sông. Đánh nước\nvừa 1 đội địch."
   },
   {
     "id": "0x08",
     "addr": "$BE77",
     "en": "Shui Lei",
-    "vi": "Thủy Lôi"
+    "vi": "Thủy Lôi",
+    "desc": "Gần sông. Đánh nước\nmạnh 1 đội địch."
   },
   {
     "id": "0x09",
     "addr": "$BE80",
     "en": "Hong Shui",
-    "vi": "Hồng Thủy"
+    "vi": "Hồng Thủy",
+    "desc": "Gần sông. Đánh nước\nmạnh toàn bộ địch."
   },
   {
     "id": "0x0A",
     "addr": "$BE8A",
     "en": "Shui Long",
-    "vi": "Thủy Long"
+    "vi": "Thủy Long",
+    "desc": "Gần sông. Nước cực\nmạnh toàn bộ địch."
   },
   {
     "id": "0x0B",
     "addr": "$BE94",
     "en": "Chi Xin",
-    "vi": "Xích Tâm"
+    "vi": "Xích Tâm",
+    "desc": "Hồi 100 binh cho\n1 tướng ta."
   },
   {
     "id": "0x0C",
     "addr": "$BE9C",
     "en": "Tong Xian",
-    "vi": "Đồng Tiên"
+    "vi": "Đồng Tiên",
+    "desc": "Hồi 500 binh cho\n1 tướng ta."
   },
   {
     "id": "0x0D",
     "addr": "$BEA6",
     "en": "Yin Xian",
-    "vi": "Ngân Tiên"
+    "vi": "Ngân Tiên",
+    "desc": "Hồi 1000 binh cho\ntoàn đội ta."
   },
   {
     "id": "0x0E",
     "addr": "$BEAF",
     "en": "Jin Xian",
-    "vi": "Kim Tiên"
+    "vi": "Kim Tiên",
+    "desc": "Hồi rất nhiều binh\ncho toàn đội ta."
   },
   {
     "id": "0x0F",
     "addr": "$BEB8",
     "en": "Wan Fu",
-    "vi": "Hoàn Phục"
+    "vi": "Hoàn Phục",
+    "desc": "Hồi đầy binh cho\n1 tướng ta."
   },
   {
     "id": "0x10",
     "addr": "$BEBF",
     "en": "Ji Rou",
-    "vi": "Kích Nhu"
+    "vi": "Kích Nhu",
+    "desc": "Giảm nửa sát thương\nđánh thường vào ta."
   },
   {
     "id": "0x11",
     "addr": "$BEC6",
     "en": "Wuo Jian",
-    "vi": "Ngự Kiến"
+    "vi": "Ngự Kiến",
+    "desc": "Giảm nửa sát thương\nHỏa kế vào đội ta."
   },
   {
     "id": "0x12",
     "addr": "$BECF",
     "en": "Shui Jian",
-    "vi": "Thủy Gián"
+    "vi": "Thủy Gián",
+    "desc": "Gần sông. Giảm nửa\nsát thương Thủy kế."
   },
   {
     "id": "0x13",
     "addr": "$BED9",
     "en": "Ce Mian",
-    "vi": "Sách Miễn"
+    "vi": "Sách Miễn",
+    "desc": "Giúp toàn đội ta\nmiễn mọi mưu kế."
   },
   {
     "id": "0x14",
     "addr": "$BEE1",
     "en": "Ji Mian",
-    "vi": "Kế Miễn"
+    "vi": "Kế Miễn",
+    "desc": "Tăng khả năng tránh\nmưu kế cho đội ta."
   },
   {
     "id": "0x15",
     "addr": "$BEE9",
     "en": "Cheng Nei",
-    "vi": "Thành Nội"
+    "vi": "Thành Nội",
+    "desc": "Giảm thủ, tăng công\nđánh vào quân địch."
   },
   {
     "id": "0x16",
     "addr": "$BEF3",
     "en": "Yi Xin",
-    "vi": "Nghi Tâm"
+    "vi": "Nghi Tâm",
+    "desc": "Làm 1 địch tê liệt,\nkhông thể hành động."
   },
   {
     "id": "0x17",
     "addr": "$BEFA",
     "en": "Li Jian",
-    "vi": "Ly Gián"
+    "vi": "Ly Gián",
+    "desc": "Gây loạn 1 địch để\ntự đánh đồng đội."
   },
   {
     "id": "0x18",
     "addr": "$BF02",
     "en": "Qi Shou",
-    "vi": "Kì Thủ"
+    "vi": "Kì Thủ",
+    "desc": "Tăng mạnh sức đánh\ncho 1 tướng ta."
   },
   {
     "id": "0x19",
     "addr": "$BF0A",
     "en": "Jie Ce",
-    "vi": "Giải Sách"
+    "vi": "Giải Sách",
+    "desc": "Xóa mọi hiệu ứng\nmưu kế của ta."
   },
   {
     "id": "0x1A",
     "addr": "$BF11",
     "en": "An Sha",
-    "vi": "Hành Thích"
+    "vi": "Hành Thích",
+    "desc": "Hạ sát ngay 1 tướng\nđịch, tỉ lệ thấp."
   },
   {
     "id": "0x1B",
     "addr": "$BF18",
     "en": "Bei Ji",
-    "vi": "Bội Kích"
+    "vi": "Bội Kích",
+    "desc": "Nhân đôi sát thương\nđánh cho 1 tướng ta."
   },
   {
     "id": "0x1C",
     "addr": "$BF1F",
     "en": "Fu Bing",
-    "vi": "Phục Binh"
+    "vi": "Phục Binh",
+    "desc": "Giấu 1 tướng, giảm\nsát thương và úp."
   },
   {
     "id": "0x1D",
     "addr": "$BF27",
     "en": "Tui Lu",
-    "vi": "Thoái Lộ"
+    "vi": "Thoái Lộ",
+    "desc": "Rút lui ngay khỏi\ntrận đánh."
   },
   {
     "id": "0x1E",
     "addr": "$BF2E",
     "en": "Gui Huan",
-    "vi": "Quy Hoàn"
+    "vi": "Quy Hoàn",
+    "desc": "Thoát hang động\nhoặc về thành."
   }
 ]
