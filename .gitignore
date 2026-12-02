@@ -2,3 +2,12 @@
 *.cdl
 __pycache__/
 *.py[cod]
+
+# Android build & staged binaries (populated by CI or tools/prepare_android_assets.py)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/jniLibs/
+android/app/src/main/assets/rom/
+android/app/src/main/assets/HdPacks/

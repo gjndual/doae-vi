@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thôn Phệ Thiên Địa VI HD</string>
+    <string name="loading_assets">Đang giải nén HD Pack…</string>
+    <string name="rom_missing_title">Chưa có file ROM (.nes)</string>
+    <string name="rom_missing_desc">APK đã tích hợp sẵn bộ đồ họa HD Pack và lõi Mesen.\nHãy chọn file Destiny of an Emperor (VI).nes trên máy để bắt đầu chơi (chỉ cần chọn 1 lần).</string>
+    <string name="pick_rom_btn">Chọn file .nes</string>
+</resources>
