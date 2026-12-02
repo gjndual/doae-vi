@@ -20,6 +20,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import font_vi
+import hd_battle
+import hd_bg
 import hd_portraits
 import hd_sprites
 
@@ -573,6 +575,12 @@ def main():
     sprite_sheets, sprite_lines, s_stats = hd_sprites.build_sprites_hd(
         prg, ROOT / "data", HDPACK_DIR, img_start_idx=1 + len(portrait_sheets)
     )
+    bg_sheets, bg_lines, b_stats = hd_bg.build_bg_hd(
+        prg, HDPACK_DIR, img_start_idx=1 + len(portrait_sheets) + len(sprite_sheets)
+    )
+    battle_sheets, battle_lines, bt_stats = hd_battle.build_battle_hd(
+        prg, HDPACK_DIR, img_start_idx=1 + len(portrait_sheets) + len(sprite_sheets) + len(bg_sheets)
+    )
 
     lines = [
         "<ver>103",
@@ -580,8 +588,10 @@ def main():
         f"<img>{SHEET_NAME}",
         *[f"<img>{sname}" for sname in portrait_sheets],
         *[f"<img>{sname}" for sname in sprite_sheets],
+        *[f"<img>{sname}" for sname in bg_sheets],
+        *[f"<img>{sname}" for sname in battle_sheets],
         "",
-        "# Destiny of an Emperor (VI) - Mesen HD Font, UI, Officer Portraits & Sprites Pack (4x / 32x32 per tile)",
+        "# Destiny of an Emperor (VI) - Mesen HD Font, UI, Portraits, Sprites, Scenery & Battle Pack (4x / 32x32 per tile)",
         "# Conditional tileNearby rules merge 2-row fallback tones into 1-tile HD glyphs.",
         "",
     ]
@@ -654,6 +664,12 @@ def main():
     if sprite_lines:
         lines.append("")
         lines.extend(sprite_lines)
+    if bg_lines:
+        lines.append("")
+        lines.extend(bg_lines)
+    if battle_lines:
+        lines.append("")
+        lines.extend(battle_lines)
 
     hires_path = HDPACK_DIR / "hires.txt"
     hires_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -668,10 +684,19 @@ def main():
         print(
             f"Generated {len(sprite_sheets)} sprite sheet(s) ({s_stats['models']} overworld models x 8 frames)"
         )
+    if bg_sheets:
+        print(
+            f"Generated {len(bg_sheets)} BG scenery sheet(s) ({b_stats['unique_tiles']} unique tiles incl. {b_stats['water_frames']} animated water frames)"
+        )
+    if battle_sheets:
+        print(
+            f"Generated {len(battle_sheets)} battle VFX/UI sheet(s) ({bt_stats['unique_tiles']} unique tiles)"
+        )
     print(
         f"Generated {hires_path} ({cond_tile_rules} font cond + {uncond_rules} font base + "
         f"{p_stats['cond_rules']} portrait cond + {p_stats['uncond_rules']} portrait base + "
-        f"{s_stats['cond_rules']} sprite cond + {s_stats['uncond_rules']} sprite base <tile> rules, "
+        f"{s_stats['cond_rules']} sprite cond + {s_stats['uncond_rules']} sprite base + "
+        f"{b_stats['rules']} BG scenery + {bt_stats['rules']} battle VFX/UI <tile> rules, "
         f"{p_stats['conditions']} portrait conditions, {s_stats['conditions']} sprite conditions)"
     )
 

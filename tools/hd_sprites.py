@@ -126,10 +126,6 @@ def _render_pixel_hd_64(grid16: list, pal_idx: int) -> list:
             e = g[y][x + 1] if x < 63 else 0
 
             if v == 0:
-                adj = [c for c in (n, s, w, e) if c != 0]
-                if adj:
-                    deep = ramps[adj[0]][3]
-                    rgba[y][x] = (max(10, deep[0] * 2 // 5), max(10, deep[1] * 2 // 5), max(10, deep[2] * 2 // 5), 245)
                 continue
 
             hi, base, sh, _deep = ramps[v]
