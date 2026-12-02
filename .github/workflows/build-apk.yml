@@ -12,6 +12,11 @@ on:
       - 'tools/prepare_android_assets.py'
       - '.github/workflows/build-apk.yml'
   workflow_dispatch:
+    inputs:
+      rom_url:
+        description: 'Optional override URL to Destiny of an Emperor (VI).nes (defaults to secret ROM_URL)'
+        required: false
+        default: ''
 
 jobs:
   build-apk:
@@ -34,7 +39,9 @@ jobs:
 
       - name: Prepare Mesen cores, HD Pack, and optional ROM
         env:
-          ROM_BASE64: ${{ secrets.ROM_BASE64 }}
+          ROM_URL: ${{ github.event.inputs.rom_url || secrets.ROM_URL }}
+          ROM_TOKEN: ${{ secrets.ROM_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python tools/prepare_android_assets.py
 
       - name: Install Android SDK components
