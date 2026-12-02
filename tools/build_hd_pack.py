@@ -20,6 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import font_vi
+import hd_portraits
 
 ROM_PATH = ROOT / "Destiny of an Emperor (VI).nes"
 FONT_PRG_OFFSET = 0x27A00
@@ -565,12 +566,17 @@ def main():
         b8 = font_8[tid * 8 : (tid + 1) * 8]
         return (b8 + b"\x00" * 8).hex().upper()
 
+    portrait_sheets, portrait_lines, p_stats = hd_portraits.build_portraits_hd(
+        prg, ROOT / "data", HDPACK_DIR, img_start_idx=1
+    )
+
     lines = [
         "<ver>103",
         f"<scale>{SCALE}",
         f"<img>{SHEET_NAME}",
+        *[f"<img>{sname}" for sname in portrait_sheets],
         "",
-        "# Destiny of an Emperor (VI) - Mesen HD Font & UI Pack (4x / 32x32 per tile)",
+        "# Destiny of an Emperor (VI) - Mesen HD Font, UI & Officer Portraits Pack (4x / 32x32 per tile)",
         "# Conditional tileNearby rules merge 2-row fallback tones into 1-tile HD glyphs.",
         "",
     ]
@@ -638,12 +644,23 @@ def main():
             lines.append(f"<tile>0,{hex_p1},0F202111,{x},{y},1,Y")
             uncond_rules += 2
 
+    lines.append("")
+    lines.extend(portrait_lines)
+
     hires_path = HDPACK_DIR / "hires.txt"
     hires_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Generated {out_png} ({SHEET_W}x{SHEET_H})")
     if preview_png is not None:
         print(f"Generated {preview_png} (for visual inspection)")
-    print(f"Generated {hires_path} ({cond_tile_rules} conditional + {uncond_rules} base <tile> rules)")
+    print(
+        f"Generated {len(portrait_sheets)} portrait sheets ({p_stats['unique_images']} unique images, "
+        f"{p_stats['portraits']} portraits x2 = {p_stats['variants']} variants)"
+    )
+    print(
+        f"Generated {hires_path} ({cond_tile_rules} font cond + {uncond_rules} font base + "
+        f"{p_stats['cond_rules']} portrait cond + {p_stats['uncond_rules']} portrait base <tile> rules, "
+        f"{p_stats['conditions']} portrait conditions)"
+    )
 
 
 if __name__ == "__main__":
