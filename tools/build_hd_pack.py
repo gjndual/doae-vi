@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import font_vi
 import hd_portraits
+import hd_sprites
 
 ROM_PATH = ROOT / "Destiny of an Emperor (VI).nes"
 FONT_PRG_OFFSET = 0x27A00
@@ -569,14 +570,18 @@ def main():
     portrait_sheets, portrait_lines, p_stats = hd_portraits.build_portraits_hd(
         prg, ROOT / "data", HDPACK_DIR, img_start_idx=1
     )
+    sprite_sheets, sprite_lines, s_stats = hd_sprites.build_sprites_hd(
+        prg, ROOT / "data", HDPACK_DIR, img_start_idx=1 + len(portrait_sheets)
+    )
 
     lines = [
         "<ver>103",
         f"<scale>{SCALE}",
         f"<img>{SHEET_NAME}",
         *[f"<img>{sname}" for sname in portrait_sheets],
+        *[f"<img>{sname}" for sname in sprite_sheets],
         "",
-        "# Destiny of an Emperor (VI) - Mesen HD Font, UI & Officer Portraits Pack (4x / 32x32 per tile)",
+        "# Destiny of an Emperor (VI) - Mesen HD Font, UI, Officer Portraits & Sprites Pack (4x / 32x32 per tile)",
         "# Conditional tileNearby rules merge 2-row fallback tones into 1-tile HD glyphs.",
         "",
     ]
@@ -646,6 +651,9 @@ def main():
 
     lines.append("")
     lines.extend(portrait_lines)
+    if sprite_lines:
+        lines.append("")
+        lines.extend(sprite_lines)
 
     hires_path = HDPACK_DIR / "hires.txt"
     hires_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -656,10 +664,15 @@ def main():
         f"Generated {len(portrait_sheets)} portrait sheets ({p_stats['unique_images']} unique images, "
         f"{p_stats['portraits']} portraits x2 = {p_stats['variants']} variants)"
     )
+    if sprite_sheets:
+        print(
+            f"Generated {len(sprite_sheets)} sprite sheet(s) ({s_stats['models']} overworld models x 8 frames)"
+        )
     print(
         f"Generated {hires_path} ({cond_tile_rules} font cond + {uncond_rules} font base + "
-        f"{p_stats['cond_rules']} portrait cond + {p_stats['uncond_rules']} portrait base <tile> rules, "
-        f"{p_stats['conditions']} portrait conditions)"
+        f"{p_stats['cond_rules']} portrait cond + {p_stats['uncond_rules']} portrait base + "
+        f"{s_stats['cond_rules']} sprite cond + {s_stats['uncond_rules']} sprite base <tile> rules, "
+        f"{p_stats['conditions']} portrait conditions, {s_stats['conditions']} sprite conditions)"
     )
 
 
