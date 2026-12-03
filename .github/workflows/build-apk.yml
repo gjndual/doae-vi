@@ -57,9 +57,15 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '7.6.4'
+          cache-read-only: false
 
       - name: Build Release APK
-        run: gradle -p android :app:assembleRelease --no-daemon
+        uses: nick-fields/retry@v3
+        with:
+          timeout_minutes: 20
+          max_attempts: 3
+          retry_wait_seconds: 60
+          command: gradle -p android :app:assembleRelease --no-daemon
 
       - name: Rename and stage output APK
         run: |
