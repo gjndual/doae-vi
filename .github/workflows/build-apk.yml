@@ -10,6 +10,7 @@ on:
       - 'android/**'
       - 'hdpack/**'
       - 'tools/prepare_android_assets.py'
+      - 'tools/patch_mesen_core.py'
       - '.github/workflows/build-apk.yml'
   workflow_dispatch:
     inputs:
@@ -21,6 +22,9 @@ on:
 concurrency:
   group: android-apk-${{ github.ref }}
   cancel-in-progress: true
+
+env:
+  MESEN_COMMIT: db07fcfce6
 
 jobs:
   build-apk:
@@ -40,6 +44,29 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      - name: Cache patched Mesen core
+        id: mesen-cache
+        uses: actions/cache@v4
+        with:
+          path: android/app/src/main/jniLibs
+          key: mesen-core-${{ env.MESEN_COMMIT }}-${{ hashFiles('tools/patch_mesen_core.py') }}
+
+      - name: Build patched Mesen core
+        if: steps.mesen-cache.outputs.cache-hit != 'true'
+        run: |
+          git clone --filter=blob:none https://github.com/libretro/Mesen.git "$RUNNER_TEMP/mesen"
+          cd "$RUNNER_TEMP/mesen"
+          git checkout "$MESEN_COMMIT"
+          python "$GITHUB_WORKSPACE/tools/patch_mesen_core.py" Libretro/libretro.cpp
+          cd Libretro/jni
+          "$ANDROID_NDK_HOME/ndk-build" -j"$(nproc)" APP_ABI="arm64-v8a armeabi-v7a"
+          for abi in arm64-v8a armeabi-v7a; do
+            mkdir -p "$GITHUB_WORKSPACE/android/app/src/main/jniLibs/$abi"
+            cp "../libs/$abi/libretro.so" \
+               "$GITHUB_WORKSPACE/android/app/src/main/jniLibs/$abi/libmesen_libretro_android.so"
+          done
+          ls -lh "$GITHUB_WORKSPACE"/android/app/src/main/jniLibs/*/
 
       - name: Prepare Mesen cores, HD Pack, and optional ROM
         env:
