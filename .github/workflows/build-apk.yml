@@ -12,6 +12,7 @@ on:
       - 'tools/prepare_android_assets.py'
       - 'tools/patch_mesen_core.py'
       - '.github/workflows/build-apk.yml'
+      - 'tools/build_app_icon.py'
   workflow_dispatch:
     inputs:
       rom_url:
@@ -39,6 +40,11 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+          
+      - name: Build app icon (original NES Liu Bei portrait)
+        run: |
+          pip install pillow
+          python tools/build_app_icon.py --officer "Liu Bei"
 
       - name: Set up Python
         uses: actions/setup-python@v5
