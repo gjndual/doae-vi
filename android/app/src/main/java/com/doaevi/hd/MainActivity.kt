@@ -10,6 +10,7 @@ import android.widget.Button
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.Toast
+import android.util.Log
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.WindowCompat
@@ -45,6 +46,7 @@ class MainActivity : AppCompatActivity() {
         private const val ASSET_MARKER = "assets_sync_version.txt"
         private const val SRAM_FILE = "doae_vi.srm"
         private const val STATE_FILE = "quick_slot0.bin"
+        private const val TAG_SYNC = "DoaeSync"
     }
 
     private lateinit var gameContainer: FrameLayout
@@ -111,10 +113,17 @@ class MainActivity : AppCompatActivity() {
         }
 
         lifecycleScope.launch {
-            withContext(Dispatchers.IO) {
+            val syncError = withContext(Dispatchers.IO) {
                 syncBundledAssetsIfNeeded()
             }
             loadingOverlay.visibility = View.GONE
+            if (syncError != null) {
+                Toast.makeText(
+                    this@MainActivity,
+                    "Lỗi chép HD pack: $syncError",
+                    Toast.LENGTH_LONG
+                ).show()
+            }
             if (romFile.exists() && romFile.length() > 16) {
                 startEmulator()
             } else {
@@ -139,30 +148,42 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun syncBundledAssetsIfNeeded() {
-        val pkgInfo = packageManager.getPackageInfo(packageName, 0)
-        @Suppress("DEPRECATION")
-        val versionStamp = "${pkgInfo.versionCode}-${pkgInfo.lastUpdateTime}"
-        val markerFile = File(filesDir, ASSET_MARKER)
-        val hdDestDir = File(systemDir, "HdPacks/$HD_PACK_DIR_NAME")
+    // Trả về null nếu thành công, hoặc thông báo lỗi.
+    private fun syncBundledAssetsIfNeeded(): String? {
+        return try {
+            val pkgInfo = packageManager.getPackageInfo(packageName, 0)
+            @Suppress("DEPRECATION")
+            val versionStamp = "${pkgInfo.versionCode}-${pkgInfo.lastUpdateTime}"
+            val markerFile = File(filesDir, ASSET_MARKER)
+            val hdDestDir = File(systemDir, "HdPacks/$HD_PACK_DIR_NAME")
 
-        val needsSync = !markerFile.exists() ||
-            markerFile.readText().trim() != versionStamp ||
-            !File(hdDestDir, "hires.txt").exists()
+            val needsSync = !markerFile.exists() ||
+                markerFile.readText().trim() != versionStamp ||
+                !File(hdDestDir, "hires.txt").exists()
 
-        if (!needsSync) return
+            if (!needsSync) return null
 
-        val hdAssets = assets.list("HdPacks/$HD_PACK_DIR_NAME")
-        if (!hdAssets.isNullOrEmpty()) {
-            copyAssetTree("HdPacks/$HD_PACK_DIR_NAME", hdDestDir)
+            val hdAssets = assets.list("HdPacks/$HD_PACK_DIR_NAME")
+            if (!hdAssets.isNullOrEmpty()) {
+                hdDestDir.deleteRecursively()
+                copyAssetTree("HdPacks/$HD_PACK_DIR_NAME", hdDestDir)
+            } else {
+                Log.w(TAG_SYNC, "HD pack không có trong APK")
+            }
+
+            val romAssets = assets.list("rom")
+            if (!romAssets.isNullOrEmpty() && romAssets.contains(ROM_NAME)) {
+                copyAssetFile("rom/$ROM_NAME", romFile)
+            }
+
+            markerFile.writeText(versionStamp)
+            null
+        } catch (t: Throwable) {
+            Log.e(TAG_SYNC, "Chép asset lỗi", t)
+            File(systemDir, "HdPacks/$HD_PACK_DIR_NAME").deleteRecursively()
+            File(filesDir, ASSET_MARKER).delete()
+            "${t.javaClass.simpleName}: ${t.message}"
         }
-
-        val romAssets = assets.list("rom")
-        if (!romAssets.isNullOrEmpty() && romAssets.contains(ROM_NAME)) {
-            copyAssetFile("rom/$ROM_NAME", romFile)
-        }
-
-        markerFile.writeText(versionStamp)
     }
 
     private fun copyAssetTree(assetPath: String, destDir: File) {
